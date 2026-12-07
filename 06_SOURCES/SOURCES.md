@@ -176,3 +176,24 @@
 - “Lake Ritsa: an Abkhazian legend”: https://abkhazworld.com/aw/abkhazians/culture/650-the-lake-ritsa-an-abkhazian-legend
 - Перевод Людмилы Кацба, 2010. Вариант предания о вдове, бедных детях, старике-госте и затоплении долины.
 - Ограничение: доступная публикация не приводит полный паспорт первичной записи (место, дата, сказитель).
+
+
+### 21. Археология античного и римского Питиунта
+- Trebeleva, Galina; Glazov, Konstantin; Kizilov, Andrey; Sakania, Suram; Yurkov, Vladlen; Yurkov, Gleb. “Roman Fortress Pitiunt: 3D-Reconstruction of the Monument Based on the Materials of Archaeological Research and Geological Paleoreconstructions.” *Applied Sciences* 11(11), 4814 (2021). https://doi.org/10.3390/app11114814
+- Использовано: этапы строительства и перестройки римской крепости, археологические данные о гарнизоне, canaba, кирпичные клейма XV легиона Аполлинария, геоморфология древней береговой линии.
+- Ограничение: часть реконструкции, включая численность гарнизона и отдельные нераскопанные зоны, основана на аналогиях и моделировании.
+
+### 22. Раннехристианские храмы Питиунта
+- Trebeleva et al. “Three-Dimensional Reconstruction of the Early Christian Temples of the Roman Fortress of Pitiunt.” *Applied Sciences* 14(11), 4624 (2024). https://doi.org/10.3390/app14114624
+- Использовано: планы и реконструкция храмов № 1–4, фотограмметрия, анализ строительных решений и мозаичного пола храма № 2.
+- Ограничение: 3D-модель — научная реконструкция на основе археологических остатков, а не непосредственное изображение первоначального здания.
+
+### 23. Хрушкова Л. Г. — Питиунт как раннехристианский центр
+- Khrushkova, Liudmila G. “Pityous, the Ancient Christian Center of the Caucasus.” *Deltion of the Christian Archaeological Society*, Series 4, Vol. 43 (2022), pp. 45–55.
+- URL: https://www.academia.edu/97201608/L_KHRUSHKOVA_Pityous_the_Ancient_Christian_Center_on_the_Caucasus_in_Deltion_of_the_Christian_Archaeological_Society_DChAE_Series_4_Vol_43_2022_pp_45_56
+- Использовано: ранние церковные сооружения вне крепости, позднеантичный жилой комплекс, купольный кафедральный храм начала X века, последовательность церковных комплексов V–X веков.
+
+### 24. Лордкипанидзе Г. — торговые связи Питиунта
+- Lordkipanidze, Guram. “Sinopian Amphorae and Trapezuntine Coins from Pityus.” *Varia Anatolica* 21 (2010), pp. 149–150.
+- URL: https://www.persee.fr/doc/anatv_1013-9559_2010_act_21_1_1196
+- Использовать для материальных свидетельств торговли и контактов с Синопой и Трапезунтом; краткая публикация, не заменяет полный археологический каталог.
