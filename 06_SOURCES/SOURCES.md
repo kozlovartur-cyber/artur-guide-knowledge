@@ -93,3 +93,17 @@
 ## Принцип использования
 
 Ни один источник не считается автоматически окончательным. Для спорного утверждения указывать, кто именно его выдвигает, на каких свидетельствах оно основано и существуют ли альтернативные прочтения.
+
+
+### 16. «Записки Гагроведа»: пообъектные карточки старой Гагры
+- [Дача Фёдорова](https://gagraved.ru/index/dacha-fjodorova/0-36)
+- [Дача Федюшиной](https://gagraved.ru/index/dacha-fedjushinoj/0-37)
+- [Дача Эрна](https://gagraved.ru/index/dacha-erna/0-38)
+- [Дача Силина](https://gagraved.ru/index/dacha-silina/0-39)
+- [Дача Брауна](https://gagraved.ru/index/dacha-brauna/0-46)
+- [Дом Аббаса](https://gagraved.ru/index/dom_abbasa/0-47)
+- [Дом Долидзе](https://gagraved.ru/index/dom_dolidze/0-48)
+- [Дача Картуковой / Лакобы](https://gagraved.ru/index/dacha_kartukovoj_chast_ii/0-53)
+- [Дача Чарковской](https://gagraved.ru/index/dacha_charkovskoj/0-44) и [дача Булацель](https://gagraved.ru/index/dacha-bulacel/0-45) — страницы были обнаружены, но не открылись при текущей проверке.
+- [Дача Андреева](https://gagraved.ru/index/dacha-andreeva/0-43) — страница временно недоступна.
+- Использовать вместе с вводной статьёй «Дачный вопрос» и сводкой по дореволюционной застройке. Даты и атрибуции сверять с первичными материалами, если они доступны.
