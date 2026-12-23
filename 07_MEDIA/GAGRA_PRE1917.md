@@ -1,10 +1,12 @@
 # Гагра до 1917 года — историческая фотогалерея
 
-**Первая партия: 20 изображений с датировкой до 1917 года и 2 снимка с диапазоном, захватывающим 1917 год.** Файлы действительно скачаны в полном размере, предоставленном PastVu, без изменения изображения. Размеры файлов проверены; архивная точность подписей и дат не гарантируется. Например, нижняя граница датировки некоторых фотографий Гагрипша и дворца может предшествовать строительству — её нельзя считать точным годом съёмки.
+**52 изображений с датировкой до 1917 года; ещё 5 с диапазоном, захватывающим 1917 год или позднее.** Файлы действительно скачаны в полном размере, предоставленном PastVu, без изменения изображения. Размеры файлов проверены; архивная точность подписей и дат не гарантируется. Например, нижняя граница датировки некоторых фотографий Гагрипша и дворца может предшествовать строительству — её нельзя считать точным годом съёмки.
 
-[Посмотреть все фотографии на PastVu (фильтр Гагра, 1826–1916)](https://pastvu.com/ps?f=r!1736_y!1826!1916_t!1) — на 23.12.2026 показывал 206 карточек; некоторые диапазоны выходят за 1916 год. [Папка оригиналов](images/pastvu/gagra/pre1917/) · [Метаданные](images/pastvu/manifest.json) · [Общий каталог](PASTVU_CATALOG.md).
+[Посмотреть все фотографии на PastVu (фильтр Гагра, 1826–1916)](https://pastvu.com/ps?f=r!1736_y!1826!1916_t!1) — на 23.12.2026 показывал 206 карточек; все семь страниц просмотрены и CID внесены в реестр. Загружено 57 из 206 кандидатов. Некоторые диапазоны выходят за 1916 год. [Папка оригиналов](images/pastvu/gagra/pre1917/) · [Метаданные](images/pastvu/manifest.json) · [Общий каталог](PASTVU_CATALOG.md).
 
 Личный закрытый архив. [Правила PastVu](https://docs.pastvu.com/rules), пп. 1.15–1.16; для коммерческой или публичной публикации проверить права отдельно.
+
+Одинаковые фотографии отбираются по качеству; существенные разные ракурсы сохраняются. Контрольные хеши и сравнение перцептивных признаков первой и второй партии не обнаружили близких совпадений; визуальный отбор продолжается по мере загрузки.
 
 ## Дореволюционная Гагра (до 1917 года)
 
@@ -44,6 +46,48 @@
 
 Автор: Неизвестен. Источник: https://philatelist.ru/product/Goroda_1_Gagry020/. [Карточка PastVu №947370](https://pastvu.com/p/947370). 1288×802 пикселей.
 
+### 1900–1910 — Берег моря
+
+[![Берег моря](images/pastvu/gagra/pre1917/1010613.png)](images/pastvu/gagra/pre1917/1010613.png)
+
+Автор: И. Юнак. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010613](https://pastvu.com/p/1010613). 1024×671 пикселей.
+
+### 1900–1910 — Ресторан и Новая гостиница
+
+[![Ресторан и Новая гостиница](images/pastvu/gagra/pre1917/1010964.png)](images/pastvu/gagra/pre1917/1010964.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010964](https://pastvu.com/p/1010964). 1024×674 пикселей.
+
+### 1900–1915 — Интернат реального училища и женской гимназии Гагринского отделения приюта принца Ольденбургского
+
+[![Интернат реального училища и женской гимназии Гагринского отделения приюта принца Ольденбургского](images/pastvu/gagra/pre1917/1010591.png)](images/pastvu/gagra/pre1917/1010591.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010591](https://pastvu.com/p/1010591). 589×921 пикселей.
+
+### 1900–1915 — Общий вид с дворца
+
+[![Общий вид с дворца](images/pastvu/gagra/pre1917/1010609.png)](images/pastvu/gagra/pre1917/1010609.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010609](https://pastvu.com/p/1010609). 1024×670 пикселей.
+
+### 1900–1915 — Временный дворец
+
+[![Временный дворец](images/pastvu/gagra/pre1917/1010612.png)](images/pastvu/gagra/pre1917/1010612.png)
+
+Автор: Л.И. Пименидис. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010612](https://pastvu.com/p/1010612). 1013×570 пикселей.
+
+### 1900–1915 — Древняя церковь в крепости
+
+[![Древняя церковь в крепости](images/pastvu/gagra/pre1917/1010614.png)](images/pastvu/gagra/pre1917/1010614.png)
+
+Автор: И. Юнак. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010614](https://pastvu.com/p/1010614). 1024×669 пикселей.
+
+### 1900–1915 — Гагрский Храм Покрова Пресвятой Богородицы
+
+[![Гагрский Храм Покрова Пресвятой Богородицы](images/pastvu/gagra/pre1917/1010778.png)](images/pastvu/gagra/pre1917/1010778.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010778](https://pastvu.com/p/1010778). 1024×661 пикселей.
+
 ### 1900–1915 — Гостиница
 
 [![Гостиница](images/pastvu/gagra/pre1917/1010967.png)](images/pastvu/gagra/pre1917/1010967.png)
@@ -55,6 +99,12 @@
 [![Купальня](images/pastvu/gagra/pre1917/1011920.png)](images/pastvu/gagra/pre1917/1011920.png)
 
 Автор: Неизвестен. Источник: http://andcvet.narod.ru/Kutais/02/sam.html. [Карточка PastVu №1011920](https://pastvu.com/p/1011920). 1200×800 пикселей.
+
+### 1900–1915 — Парк
+
+[![Парк](images/pastvu/gagra/pre1917/1671260.jpg)](images/pastvu/gagra/pre1917/1671260.jpg)
+
+Автор: И. Сутковой. Источник: https://meshok.net/pic.php?id=264667250. [Карточка PastVu №1671260](https://pastvu.com/p/1671260). 816×534 пикселей.
 
 ### 1901–1902 — Старые постройки в крепости в начале строительства Климатической станции
 
@@ -68,11 +118,89 @@
 
 Автор: Не указан. Источник: https://dzen.ru/a/Yuam0EYlxCAtGm1g. [Карточка PastVu №2082506](https://pastvu.com/p/2082506). 976×632 пикселей.
 
+### 1905–1910 — Аквариум
+
+[![Аквариум](images/pastvu/gagra/pre1917/1011103.png)](images/pastvu/gagra/pre1917/1011103.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011103](https://pastvu.com/p/1011103). 1024×678 пикселей.
+
+### 1905–1910 — Парк, вид с гостиницы
+
+[![Парк, вид с гостиницы](images/pastvu/gagra/pre1917/1011127.png)](images/pastvu/gagra/pre1917/1011127.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011127](https://pastvu.com/p/1011127). 1024×665 пикселей.
+
+### 1905–1915 — Ресторан
+
+[![Ресторан](images/pastvu/gagra/pre1917/1010969.png)](images/pastvu/gagra/pre1917/1010969.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010969](https://pastvu.com/p/1010969). 564×921 пикселей.
+
+### 1905–1915 — Финиковая пальма и хамеронсы
+
+[![Финиковая пальма и хамеронсы](images/pastvu/gagra/pre1917/1011068.png)](images/pastvu/gagra/pre1917/1011068.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011068](https://pastvu.com/p/1011068). 1024×662 пикселей.
+
+### 1905–1915 — Лебединное озеро
+
+[![Лебединное озеро](images/pastvu/gagra/pre1917/1011094.png)](images/pastvu/gagra/pre1917/1011094.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011094](https://pastvu.com/p/1011094). 1024×669 пикселей.
+
+### 1905–1915 — Парк и озеро
+
+[![Парк и озеро](images/pastvu/gagra/pre1917/1011102.png)](images/pastvu/gagra/pre1917/1011102.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011102](https://pastvu.com/p/1011102). 1024×678 пикселей.
+
+### 1905–1915 — Парк, аллея
+
+[![Парк, аллея](images/pastvu/gagra/pre1917/1011106.png)](images/pastvu/gagra/pre1917/1011106.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011106](https://pastvu.com/p/1011106). 1024×691 пикселей.
+
+### 1905–1915 — Приморский бульвар
+
+[![Приморский бульвар](images/pastvu/gagra/pre1917/1011112.png)](images/pastvu/gagra/pre1917/1011112.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011112](https://pastvu.com/p/1011112). 1024×676 пикселей.
+
+### 1905–1915 — Гагринский мост (На Новороссийском шоссе)
+
+[![Гагринский мост (На Новороссийском шоссе)](images/pastvu/gagra/pre1917/1011117.png)](images/pastvu/gagra/pre1917/1011117.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011117](https://pastvu.com/p/1011117). 1024×662 пикселей.
+
+### 1905–1915 — Пальмовая аллея
+
+[![Пальмовая аллея](images/pastvu/gagra/pre1917/1011120.png)](images/pastvu/gagra/pre1917/1011120.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011120](https://pastvu.com/p/1011120). 996×640 пикселей.
+
+### 1905–1915 — Парк, аллеи
+
+[![Парк, аллеи](images/pastvu/gagra/pre1917/1011123.png)](images/pastvu/gagra/pre1917/1011123.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011123](https://pastvu.com/p/1011123). 1118×716 пикселей.
+
 ### 1905–1915 — Пристань
 
 [![Пристань](images/pastvu/gagra/pre1917/1011124.png)](images/pastvu/gagra/pre1917/1011124.png)
 
 Автор: Неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011124](https://pastvu.com/p/1011124). 1024×683 пикселей.
+
+### 1905–1915 — Общий вид
+
+[![Общий вид](images/pastvu/gagra/pre1917/1011125.png)](images/pastvu/gagra/pre1917/1011125.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011125](https://pastvu.com/p/1011125). 1024×699 пикселей.
+
+### 1905–1915 — Гостиница
+
+[![Гостиница](images/pastvu/gagra/pre1917/1011126.png)](images/pastvu/gagra/pre1917/1011126.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/asd45.html. [Карточка PastVu №1011126](https://pastvu.com/p/1011126). 1024×653 пикселей.
 
 ### 1905–1915 — Общий вид гостиниц
 
@@ -80,11 +208,59 @@
 
 Автор: Неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011132](https://pastvu.com/p/1011132). 1006×643 пикселей.
 
+### 1905–1915 — Набережная
+
+[![Набережная](images/pastvu/gagra/pre1917/1011139.png)](images/pastvu/gagra/pre1917/1011139.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011139](https://pastvu.com/p/1011139). 1024×684 пикселей.
+
+### 1905–1915 — Дворец принца Ольденбургского и общий вид
+
+[![Дворец принца Ольденбургского и общий вид](images/pastvu/gagra/pre1917/1011140.png)](images/pastvu/gagra/pre1917/1011140.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011140](https://pastvu.com/p/1011140). 1024×663 пикселей.
+
+### 1908–1915 — Дворец Е.В. принца А.П. Ольденбургского
+
+[![Дворец Е.В. принца А.П. Ольденбургского](images/pastvu/gagra/pre1917/1010970.png)](images/pastvu/gagra/pre1917/1010970.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010970](https://pastvu.com/p/1010970). 1024×681 пикселей.
+
+### 1910 — Снимок в журнале
+
+[![Снимок в журнале](images/pastvu/gagra/pre1917/1743735.jpg)](images/pastvu/gagra/pre1917/1743735.jpg)
+
+Автор: неизвестен. Источник: https://logik-logik.livejournal.com/9504432.html?view=comments. [Карточка PastVu №1743735](https://pastvu.com/p/1743735). 1156×778 пикселей.
+
+### 1910–1915 — Парк, лебеди на озере
+
+[![Парк, лебеди на озере](images/pastvu/gagra/pre1917/1011081.png)](images/pastvu/gagra/pre1917/1011081.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011081](https://pastvu.com/p/1011081). 1024×665 пикселей.
+
 ### 1911 — Ресторан и гостиница зимой
 
 [![Ресторан и гостиница зимой](images/pastvu/gagra/pre1917/950936.jpg)](images/pastvu/gagra/pre1917/950936.jpg)
 
 Автор: Неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/as_du_devjatnadcat_odinnadcat_gagrinskoe_sidenie/2-1-0-83. [Карточка PastVu №950936](https://pastvu.com/p/950936). 1024×686 пикселей.
+
+### 1911 — Гагра, вид на ресторан Гагрипш
+
+[![Гагра, вид на ресторан Гагрипш](images/pastvu/gagra/pre1917/1101170.jpg)](images/pastvu/gagra/pre1917/1101170.jpg)
+
+Автор: Жуков Н.В.. Источник: Не указан. [Карточка PastVu №1101170](https://pastvu.com/p/1101170). 1299×545 пикселей.
+
+### 1911 — Берег на севере Гагры
+
+[![Берег на севере Гагры](images/pastvu/gagra/pre1917/1101180.jpg)](images/pastvu/gagra/pre1917/1101180.jpg)
+
+Автор: Жуков Н.В.. Источник: Не указан. [Карточка PastVu №1101180](https://pastvu.com/p/1101180). 1299×545 пикселей.
+
+### 1911 — В парке в Старых Гаграх
+
+[![В парке в Старых Гаграх](images/pastvu/gagra/pre1917/1108005.jpg)](images/pastvu/gagra/pre1917/1108005.jpg)
+
+Автор: Жуков Н.В.. Источник: Домашний архив.. [Карточка PastVu №1108005](https://pastvu.com/p/1108005). 1299×545 пикселей.
 
 ### 1911–1914 — Кавказ. На черноморском побережье у беседки в парке в Гаграх
 
@@ -122,19 +298,55 @@
 
 Автор: Не указан. Источник: Альбом Общества Черноморской железной дороги к выставке «Русская Ривьера» 1913 года; https://humus.livejournal.com/6840050.html. [Карточка PastVu №2087264](https://pastvu.com/p/2087264). 1530×1034 пикселей.
 
+### 1913 — Гагры
+
+[![Гагры](images/pastvu/gagra/pre1917/2088101.jpg)](images/pastvu/gagra/pre1917/2088101.jpg)
+
+Автор: Не указан. Источник: Альбом строящейся Черноморской железной дороги к выставке «Русская Ривьера» 1913; https://humus.livejournal.com/6840050.html. [Карточка PastVu №2088101](https://pastvu.com/p/2088101). 1076×912 пикселей.
+
+### 1914 — Вид из крайнего номера третьего этажа гостиницы «Приморская»
+
+[![Вид из крайнего номера третьего этажа гостиницы «Приморская»](images/pastvu/gagra/pre1917/2080173.jpg)](images/pastvu/gagra/pre1917/2080173.jpg)
+
+Автор: Саладин Алексей Тимофеевич. Источник: Раменский историко-художественный музей; https://goskatalog.ru/portal/#/collections?id=48304432. [Карточка PastVu №2080173](https://pastvu.com/p/2080173). 700×500 пикселей.
+
+### 1914 — Где то у Гагр
+
+[![Где то у Гагр](images/pastvu/gagra/pre1917/2080213.jpg)](images/pastvu/gagra/pre1917/2080213.jpg)
+
+Автор: Саладин Алексей Тимофеевич. Источник: Раменский историко-художественный музей; https://goskatalog.ru/portal/#/collections?id=48304345. [Карточка PastVu №2080213](https://pastvu.com/p/2080213). 442×716 пикселей.
+
 ### 1914 — Фонтан в парке
 
 [![Фонтан в парке](images/pastvu/gagra/pre1917/2087234.jpg)](images/pastvu/gagra/pre1917/2087234.jpg)
 
 Автор: Саладин Алексей Тимофеевич. Источник: Раменский историко-художественный музей; https://goskatalog.ru/portal/#/collections?id=48304402. [Карточка PastVu №2087234](https://pastvu.com/p/2087234). 700×485 пикселей.
 
-## Даты требуют уточнения (диапазон включает 1917 год)
+## Даты требуют уточнения (диапазон включает 1917 год или позднее)
+
+### 1900–1918 — У пирса
+
+[![У пирса](images/pastvu/gagra/date_uncertain/2005953.jpg)](images/pastvu/gagra/date_uncertain/2005953.jpg)
+
+Автор: Лоидис Александр Платонович. Источник: Феодосийский литературно-мемориальный музей А.С. Грина; https://goskatalog.ru/portal/#/collections?id=37826736. [Карточка PastVu №2005953](https://pastvu.com/p/2005953). 766×566 пикселей.
 
 ### 1903–1917 — Гагры. Дача Брауна.
 
 [![Гагры. Дача Брауна.](images/pastvu/gagra/date_uncertain/1994935.jpg)](images/pastvu/gagra/date_uncertain/1994935.jpg)
 
 Автор: Неизвестен. Источник: Открытка; на обороте ничего не указано. [Карточка PastVu №1994935](https://pastvu.com/p/1994935). 1842×3061 пикселей.
+
+### 1910–1917 — Пальмовая аллея
+
+[![Пальмовая аллея](images/pastvu/gagra/date_uncertain/1011109.png)](images/pastvu/gagra/date_uncertain/1011109.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011109](https://pastvu.com/p/1011109). 1077×711 пикселей.
+
+### 1910–1917 — Ресторан
+
+[![Ресторан](images/pastvu/gagra/date_uncertain/1011129.png)](images/pastvu/gagra/date_uncertain/1011129.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011129](https://pastvu.com/p/1011129). 1024×689 пикселей.
 
 ### 1911–1917 — Индо-Европейская телеграфная линия
 
