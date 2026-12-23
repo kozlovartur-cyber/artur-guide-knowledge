@@ -1,12 +1,12 @@
 # Гагра до 1917 года — историческая фотогалерея
 
-**52 изображений с датировкой до 1917 года; ещё 5 с диапазоном, захватывающим 1917 год или позднее.** Файлы действительно скачаны в полном размере, предоставленном PastVu, без изменения изображения. Размеры файлов проверены; архивная точность подписей и дат не гарантируется. Например, нижняя граница датировки некоторых фотографий Гагрипша и дворца может предшествовать строительству — её нельзя считать точным годом съёмки.
+**90 изображений с датировкой до 1917 года; ещё 7 с диапазоном, захватывающим 1917 год или позднее.** Файлы действительно скачаны в полном размере, предоставленном PastVu, без изменения изображения. Размеры файлов проверены; архивная точность подписей и дат не гарантируется. Например, нижняя граница датировки некоторых фотографий Гагрипша и дворца может предшествовать строительству — её нельзя считать точным годом съёмки.
 
-[Посмотреть все фотографии на PastVu (фильтр Гагра, 1826–1916)](https://pastvu.com/ps?f=r!1736_y!1826!1916_t!1) — на 23.12.2026 показывал 206 карточек; все семь страниц просмотрены и CID внесены в реестр. Загружено 57 из 206 кандидатов. Некоторые диапазоны выходят за 1916 год. [Папка оригиналов](images/pastvu/gagra/pre1917/) · [Метаданные](images/pastvu/manifest.json) · [Общий каталог](PASTVU_CATALOG.md).
+[Посмотреть все фотографии на PastVu (фильтр Гагра, 1826–1916)](https://pastvu.com/ps?f=r!1736_y!1826!1916_t!1) — на 23.12.2026 показывал 206 карточек; все семь страниц просмотрены и CID внесены в реестр. Загружено 97 из 206 кандидатов. Некоторые диапазоны выходят за 1916 год. [Папка оригиналов](images/pastvu/gagra/pre1917/) · [Метаданные](images/pastvu/manifest.json) · [Общий каталог](PASTVU_CATALOG.md).
 
 Личный закрытый архив. [Правила PastVu](https://docs.pastvu.com/rules), пп. 1.15–1.16; для коммерческой или публичной публикации проверить права отдельно.
 
-Одинаковые фотографии отбираются по качеству; существенные разные ракурсы сохраняются. Контрольные хеши и сравнение перцептивных признаков первой и второй партии не обнаружили близких совпадений; визуальный отбор продолжается по мере загрузки.
+Одинаковые фотографии отбираются по качеству; существенные разные ракурсы сохраняются. Контрольные хеши и сравнение перцептивных признаков первых трёх партий не обнаружили близких совпадений; визуальный отбор продолжается по мере загрузки.
 
 ## Дореволюционная Гагра (до 1917 года)
 
@@ -46,6 +46,12 @@
 
 Автор: Неизвестен. Источник: https://philatelist.ru/product/Goroda_1_Gagry020/. [Карточка PastVu №947370](https://pastvu.com/p/947370). 1288×802 пикселей.
 
+### 1900–1910 — Гагры. Гостиница
+
+[![Гагры. Гостиница](images/pastvu/gagra/pre1917/967777.jpg)](images/pastvu/gagra/pre1917/967777.jpg)
+
+Автор: Ермаков Дмитрий Иванович. Источник: http://dspace.nplg.gov.ge/handle/1234/245383. [Карточка PastVu №967777](https://pastvu.com/p/967777). 986×819 пикселей.
+
 ### 1900–1910 — Берег моря
 
 [![Берег моря](images/pastvu/gagra/pre1917/1010613.png)](images/pastvu/gagra/pre1917/1010613.png)
@@ -58,11 +64,35 @@
 
 Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010964](https://pastvu.com/p/1010964). 1024×674 пикселей.
 
+### 1900–1915 — Общий вид на город и купальню
+
+[![Общий вид на город и купальню](images/pastvu/gagra/pre1917/1010579.png)](images/pastvu/gagra/pre1917/1010579.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010579](https://pastvu.com/p/1010579). 1024×669 пикселей.
+
+### 1900–1915 — Старая гостиница
+
+[![Старая гостиница](images/pastvu/gagra/pre1917/1010581.png)](images/pastvu/gagra/pre1917/1010581.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010581](https://pastvu.com/p/1010581). 1024×675 пикселей.
+
+### 1900–1915 — Древняя церковь в крепости
+
+[![Древняя церковь в крепости](images/pastvu/gagra/pre1917/1010583.png)](images/pastvu/gagra/pre1917/1010583.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/asd4.html. [Карточка PastVu №1010583](https://pastvu.com/p/1010583). 1024×695 пикселей.
+
 ### 1900–1915 — Интернат реального училища и женской гимназии Гагринского отделения приюта принца Ольденбургского
 
 [![Интернат реального училища и женской гимназии Гагринского отделения приюта принца Ольденбургского](images/pastvu/gagra/pre1917/1010591.png)](images/pastvu/gagra/pre1917/1010591.png)
 
 Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010591](https://pastvu.com/p/1010591). 589×921 пикселей.
+
+### 1900–1915 — Купальня
+
+[![Купальня](images/pastvu/gagra/pre1917/1010596.png)](images/pastvu/gagra/pre1917/1010596.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1010596](https://pastvu.com/p/1010596). 1024×694 пикселей.
 
 ### 1900–1915 — Общий вид с дворца
 
@@ -112,11 +142,185 @@
 
 Автор: Не указан. Источник: http://spupper.livejournal.com/20012.html. [Карточка PastVu №609208](https://pastvu.com/p/609208). 800×547 пикселей.
 
+### 1902–1903 — Извозчик
+
+[![Извозчик](images/pastvu/gagra/pre1917/1010402.png)](images/pastvu/gagra/pre1917/1010402.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010402](https://pastvu.com/p/1010402). 906×910 пикселей.
+
+### 1902–1903 — Опильщик деревьев
+
+[![Опильщик деревьев](images/pastvu/gagra/pre1917/1010403.png)](images/pastvu/gagra/pre1917/1010403.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010403](https://pastvu.com/p/1010403). 1127×970 пикселей.
+
+### 1902–1903 — Старые Гагры. Ущелье Жоэквары
+
+[![Старые Гагры. Ущелье Жоэквары](images/pastvu/gagra/pre1917/1010417.png)](images/pastvu/gagra/pre1917/1010417.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010417](https://pastvu.com/p/1010417). 897×924 пикселей.
+
+### 1902–1903 — Дворец принца Ольденбургского
+
+[![Дворец принца Ольденбургского](images/pastvu/gagra/pre1917/1010418.png)](images/pastvu/gagra/pre1917/1010418.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010418](https://pastvu.com/p/1010418). 887×913 пикселей.
+
+### 1902–1903 — Мальчик готовящий обед
+
+[![Мальчик готовящий обед](images/pastvu/gagra/pre1917/1010424.png)](images/pastvu/gagra/pre1917/1010424.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010424](https://pastvu.com/p/1010424). 892×913 пикселей.
+
+### 1902–1903 — Баркас и рыбаки на берегу
+
+[![Баркас и рыбаки на берегу](images/pastvu/gagra/pre1917/1010425.png)](images/pastvu/gagra/pre1917/1010425.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010425](https://pastvu.com/p/1010425). 883×917 пикселей.
+
+### 1902–1903 — Торговец на пляже
+
+[![Торговец на пляже](images/pastvu/gagra/pre1917/1010426.png)](images/pastvu/gagra/pre1917/1010426.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010426](https://pastvu.com/p/1010426). 897×925 пикселей.
+
+### 1902–1903 — Абхазская семья
+
+[![Абхазская семья](images/pastvu/gagra/pre1917/1010427.png)](images/pastvu/gagra/pre1917/1010427.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010427](https://pastvu.com/p/1010427). 884×933 пикселей.
+
+### 1902–1903 — Гагринский базар. Торговец
+
+[![Гагринский базар. Торговец](images/pastvu/gagra/pre1917/1010429.png)](images/pastvu/gagra/pre1917/1010429.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010429](https://pastvu.com/p/1010429). 915×932 пикселей.
+
+### 1902–1903 — Гагринский базар
+
+[![Гагринский базар](images/pastvu/gagra/pre1917/1010431.png)](images/pastvu/gagra/pre1917/1010431.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010431](https://pastvu.com/p/1010431). 1119×971 пикселей.
+
+### 1902–1903 — Вид на дворец
+
+[![Вид на дворец](images/pastvu/gagra/pre1917/1010433.png)](images/pastvu/gagra/pre1917/1010433.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010433](https://pastvu.com/p/1010433). 1124×971 пикселей.
+
+### 1902–1903 — Высокопоставленные персоны
+
+[![Высокопоставленные персоны](images/pastvu/gagra/pre1917/1010506.png)](images/pastvu/gagra/pre1917/1010506.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010506](https://pastvu.com/p/1010506). 887×918 пикселей.
+
+### 1902–1903 — Высокопоставленные персоны
+
+[![Высокопоставленные персоны](images/pastvu/gagra/pre1917/1010516.png)](images/pastvu/gagra/pre1917/1010516.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010516](https://pastvu.com/p/1010516). 891×916 пикселей.
+
+### 1902–1903 — Ресторан «Гагрипш»
+
+[![Ресторан «Гагрипш»](images/pastvu/gagra/pre1917/1010556.png)](images/pastvu/gagra/pre1917/1010556.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010556](https://pastvu.com/p/1010556). 1118×972 пикселей.
+
+### 1902–1903 — Временная гостиница
+
+[![Временная гостиница](images/pastvu/gagra/pre1917/1010558.png)](images/pastvu/gagra/pre1917/1010558.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010558](https://pastvu.com/p/1010558). 1129×963 пикселей.
+
+### 1902–1903 — Набережная
+
+[![Набережная](images/pastvu/gagra/pre1917/1010560.png)](images/pastvu/gagra/pre1917/1010560.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010560](https://pastvu.com/p/1010560). 1135×966 пикселей.
+
+### 1902–1903 — Сухумское шоссе
+
+[![Сухумское шоссе](images/pastvu/gagra/pre1917/1010561.png)](images/pastvu/gagra/pre1917/1010561.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010561](https://pastvu.com/p/1010561). 1122×971 пикселей.
+
+### 1902–1903 — Вид на Временную гостиницу и ресторан «Гагрипш»
+
+[![Вид на Временную гостиницу и ресторан «Гагрипш»](images/pastvu/gagra/pre1917/1010570.png)](images/pastvu/gagra/pre1917/1010570.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010570](https://pastvu.com/p/1010570). 1141×967 пикселей.
+
+### 1902–1903 — Сухумское шоссе
+
+[![Сухумское шоссе](images/pastvu/gagra/pre1917/1010574.png)](images/pastvu/gagra/pre1917/1010574.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010574](https://pastvu.com/p/1010574). 899×922 пикселей.
+
+### 1903 — Идёт строительство северного корпуса Приморской гостиницы
+
+[![Идёт строительство северного корпуса Приморской гостиницы](images/pastvu/gagra/pre1917/1010434.png)](images/pastvu/gagra/pre1917/1010434.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010434](https://pastvu.com/p/1010434). 1120×968 пикселей.
+
+### 1903 — Древняя церковь (Храм святого Ипатия)
+
+[![Древняя церковь (Храм святого Ипатия)](images/pastvu/gagra/pre1917/1010442.png)](images/pastvu/gagra/pre1917/1010442.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010442](https://pastvu.com/p/1010442). 1115×973 пикселей.
+
+### 1903 — Древняя церковь (Храм святого Ипатия)
+
+[![Древняя церковь (Храм святого Ипатия)](images/pastvu/gagra/pre1917/1010445.png)](images/pastvu/gagra/pre1917/1010445.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010445](https://pastvu.com/p/1010445). 893×928 пикселей.
+
+### 1903 — Гагры. Интерьер Временной гостиницы
+
+[![Гагры. Интерьер Временной гостиницы](images/pastvu/gagra/pre1917/1010550.png)](images/pastvu/gagra/pre1917/1010550.png)
+
+Автор: Жозеф де Бай. Источник: Не указан. [Карточка PastVu №1010550](https://pastvu.com/p/1010550). 906×911 пикселей.
+
+### 1903 — Дворец строится
+
+[![Дворец строится](images/pastvu/gagra/pre1917/1010555.png)](images/pastvu/gagra/pre1917/1010555.png)
+
+Автор: Жозеф де Бай. Источник: http://andcvet.narod.ru/DR/10/asd236.html. [Карточка PastVu №1010555](https://pastvu.com/p/1010555). 885×921 пикселей.
+
+### 1903–1904 — Новая (железобетонная) гостиница Строительство
+
+[![Новая (железобетонная) гостиница Строительство](images/pastvu/gagra/pre1917/950542.jpg)](images/pastvu/gagra/pre1917/950542.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950542](https://pastvu.com/p/950542). 720×614 пикселей.
+
+### 1903–1904 — Новая (железобетонная) гостиница в Гаграх
+
+[![Новая (железобетонная) гостиница в Гаграх](images/pastvu/gagra/pre1917/950543.jpg)](images/pastvu/gagra/pre1917/950543.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950543](https://pastvu.com/p/950543). 800×608 пикселей.
+
+### 1903–1904 — Новая (железобетонная) гостиница
+
+[![Новая (железобетонная) гостиница](images/pastvu/gagra/pre1917/950544.jpg)](images/pastvu/gagra/pre1917/950544.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950544](https://pastvu.com/p/950544). 488×809 пикселей.
+
 ### 1903–1905 — Вид на парк от ресторана
 
 [![Вид на парк от ресторана](images/pastvu/gagra/pre1917/2082506.jpg)](images/pastvu/gagra/pre1917/2082506.jpg)
 
 Автор: Не указан. Источник: https://dzen.ru/a/Yuam0EYlxCAtGm1g. [Карточка PastVu №2082506](https://pastvu.com/p/2082506). 976×632 пикселей.
+
+### 1904 — Гагры. Новая (железобетонная) гостиница
+
+[![Гагры. Новая (железобетонная) гостиница](images/pastvu/gagra/pre1917/950546.jpg)](images/pastvu/gagra/pre1917/950546.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950546](https://pastvu.com/p/950546). 589×928 пикселей.
+
+### 1905–1910 — Новая гостиница
+
+[![Новая гостиница](images/pastvu/gagra/pre1917/950551.jpg)](images/pastvu/gagra/pre1917/950551.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950551](https://pastvu.com/p/950551). 650×1048 пикселей.
 
 ### 1905–1910 — Аквариум
 
@@ -129,6 +333,12 @@
 [![Парк, вид с гостиницы](images/pastvu/gagra/pre1917/1011127.png)](images/pastvu/gagra/pre1917/1011127.png)
 
 Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка PastVu №1011127](https://pastvu.com/p/1011127). 1024×665 пикселей.
+
+### 1905–1915 — Ресторан и Новая гостиница
+
+[![Ресторан и Новая гостиница](images/pastvu/gagra/pre1917/950540.jpg)](images/pastvu/gagra/pre1917/950540.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950540](https://pastvu.com/p/950540). 1024×645 пикселей.
 
 ### 1905–1915 — Ресторан
 
@@ -244,6 +454,12 @@
 
 Автор: Неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/as_du_devjatnadcat_odinnadcat_gagrinskoe_sidenie/2-1-0-83. [Карточка PastVu №950936](https://pastvu.com/p/950936). 1024×686 пикселей.
 
+### 1911 — Вид на гостиницу. Зима
+
+[![Вид на гостиницу. Зима](images/pastvu/gagra/pre1917/950938.jpg)](images/pastvu/gagra/pre1917/950938.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/as_du_devjatnadcat_odinnadcat_gagrinskoe_sidenie/2-1-0-83. [Карточка PastVu №950938](https://pastvu.com/p/950938). 710×470 пикселей.
+
 ### 1911 — Гагра, вид на ресторан Гагрипш
 
 [![Гагра, вид на ресторан Гагрипш](images/pastvu/gagra/pre1917/1101170.jpg)](images/pastvu/gagra/pre1917/1101170.jpg)
@@ -273,6 +489,18 @@
 [![Птичий уголок в парке в Гаграх](images/pastvu/gagra/pre1917/1124597.jpg)](images/pastvu/gagra/pre1917/1124597.jpg)
 
 Автор: Жуков Н.В.. Источник: Домашний архив. [Карточка PastVu №1124597](https://pastvu.com/p/1124597). 1299×545 пикселей.
+
+### 1912 — Вид на гостиницы. Общий вид
+
+[![Вид на гостиницы. Общий вид](images/pastvu/gagra/pre1917/950553.jpg)](images/pastvu/gagra/pre1917/950553.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950553](https://pastvu.com/p/950553). 774×530 пикселей.
+
+### 1912 — Гагры. С пристани
+
+[![Гагры. С пристани](images/pastvu/gagra/pre1917/1005932.jpg)](images/pastvu/gagra/pre1917/1005932.jpg)
+
+Автор: С.М. Прокудин-Горский. Источник: http://prokudin-gorsky.org/arcs.php?lang=ru&photos_id=340&type=2. [Карточка PastVu №1005932](https://pastvu.com/p/1005932). 3365×3163 пикселей.
 
 ### 1912 — Пристань Гагры и побережье
 
@@ -353,3 +581,15 @@
 [![Индо-Европейская телеграфная линия](images/pastvu/gagra/date_uncertain/1304895.jpg)](images/pastvu/gagra/date_uncertain/1304895.jpg)
 
 Автор: Неизвестен. Источник: Открытка. [Карточка PastVu №1304895](https://pastvu.com/p/1304895). 3000×1985 пикселей.
+
+### 1913–1917 — Гагры. Новая гостиница
+
+[![Гагры. Новая гостиница](images/pastvu/gagra/date_uncertain/950541.jpg)](images/pastvu/gagra/date_uncertain/950541.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка PastVu №950541](https://pastvu.com/p/950541). 666×1048 пикселей.
+
+### 1915–1925 — Гагры. Новая гостиница (надстроенная)
+
+[![Гагры. Новая гостиница (надстроенная)](images/pastvu/gagra/date_uncertain/950549.jpg)](images/pastvu/gagra/date_uncertain/950549.jpg)
+
+Автор: неизвестен. Источник: Не указан. [Карточка PastVu №950549](https://pastvu.com/p/950549). 503×819 пикселей.
