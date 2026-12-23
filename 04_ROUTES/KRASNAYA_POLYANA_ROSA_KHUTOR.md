@@ -17,7 +17,7 @@
 Если день выходит за пределы 10 часов, убрать внутреннее посещение музея либо ограничить подъём первой ступенью, согласовать с гостями. Прогулка по вершине Каменный Столб не входит в основной автомобильный маршрут. Сумма приведённых интервалов составляет 360–600 минут (6–10 часов) без незапланированных задержек. Шесть часов — сокращённая программа; для полноценной экскурсии закладывать 8–10 часов.
 
 ## Материалы
-- [Разговорный сценарий 45–60 минут с паузами и вопросами](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
+- [Разговорный сценарий 40–54 минуты, с панорамой 45–61 минута, плюс завершение](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
 - [Ахштырская пещера](../02_SOCHI/01_PREHISTORY/AKHSHTYRSKAYA_CAVE.md), [дольмены](../02_SOCHI/02_DOLMENS/WESTERN_CAUCASUS_DOLMENS.md), [Ачипсе](../02_SOCHI/05_MEDIEVAL/ACHIPSE_AND_PSEASHKHO_ROUTE.md), [дорога](../02_SOCHI/15_ENGINEERING/ADLER_KRASNAYA_POLYANA_ROAD.md).
 - [Красная Поляна](../02_SOCHI/11_KRASNAYA_POLYANA/SETTLEMENT_HISTORY.md), [Эстосадок](../02_SOCHI/11_KRASNAYA_POLYANA/ESTOSADOK_TAMMSAARE.md), [Рооса](../02_SOCHI/11_KRASNAYA_POLYANA/ROOSA_TOPONYM.md), [Роза Долина](../02_SOCHI/11_KRASNAYA_POLYANA/ROSA_DOLINA_TOWN_HALL.md), [курорты и высоты](../02_SOCHI/11_KRASNAYA_POLYANA/RESORTS_AND_ALTITUDES.md), [горный олимпийский кластер](../02_SOCHI/12_OLYMPICS/MOUNTAIN_CLUSTER.md).
 
