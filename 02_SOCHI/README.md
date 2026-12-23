@@ -61,3 +61,7 @@
 
 ## Архитектура Сочи: четыре экзаменационных объекта (23.12.2026)
 - [Библиотека Пушкина](09_RUSSIAN_EMPIRE/PUSHKIN_LIBRARY.md), [железнодорожный вокзал](10_SOVIET_SOCHI/RAILWAY_STATION.md), [морской вокзал](10_SOVIET_SOCHI/MARINE_STATION.md), [Зимний театр](10_SOVIET_SOCHI/WINTER_THEATRE.md).
+
+
+## Храмы Сочи и Сириуса (23.12.2026)
+- [Лоо](05_MEDIEVAL/LOO_CHURCH.md), [кафедральный собор князя Владимира](07_CHURCHES/VLADIMIR_CATHEDRAL.md), [собор Архистратига Михаила](07_CHURCHES/MICHAEL_CATHEDRAL.md), [Олимпийский храм](13_SIRIUS/OLYMPIC_SAVIOUR_CHURCH.md). Досье, даты и рассказы для экзамена №4,10,25,30.
