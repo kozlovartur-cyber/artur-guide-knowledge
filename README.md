@@ -68,5 +68,5 @@
 
 ## Продолжение работы с 23.12.2026
 - [Текущее состояние и следующий шаг](PROJECT_STATE.md)
-- [Рабочие правила](AGENTS.md) · [Журнал изменений](CHANGELOG.md) · [Вопросы Артуру](QUESTIONS_FOR_ARTUR.md)
+- [Рабочие правила](AGENTS.md) · [Журнал изменений](CHANGELOG.md)
 - [Маршрут Гагра — Рица](04_ROUTES/GAGRA_RITSA.md) и [живой сценарий](05_GUIDE_SCRIPTS/GAGRA_RITSA.md).
