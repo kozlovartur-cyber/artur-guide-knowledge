@@ -65,3 +65,7 @@
 
 ## Храмы Сочи и Сириуса (23.12.2026)
 - [Лоо](05_MEDIEVAL/LOO_CHURCH.md), [кафедральный собор князя Владимира](07_CHURCHES/VLADIMIR_CATHEDRAL.md), [собор Архистратига Михаила](07_CHURCHES/MICHAEL_CATHEDRAL.md), [Олимпийский храм](13_SIRIUS/OLYMPIC_SAVIOUR_CHURCH.md). Досье, даты и рассказы для экзамена №4,10,25,30.
+
+
+## Ботаника, парки и чай (23.12.2026)
+- [Дерево Дружбы](10_SOVIET_SOCHI/FRIENDSHIP_TREE.md), [Дендрарий](09_RUSSIAN_EMPIRE/DENDRARIUM.md), [чайные плантации](14_NATURE/TEA_CULTURE.md), [Солохаул и Кошман](09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md): №3,6,9,26, датированные исследования и рассказы.
