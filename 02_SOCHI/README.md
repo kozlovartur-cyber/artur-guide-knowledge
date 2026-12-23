@@ -48,3 +48,8 @@
 - [Орнитологический парк](13_SIRIUS/ORNITHOLOGICAL_PARK.md)
 - [Археология и храм Весёлого](13_SIRIUS/VESELOE_ARCHAEOLOGY.md)
 - [Образование, наука и культура](13_SIRIUS/EDUCATION_SCIENCE_CULTURE.md)
+
+
+## Аттестация экскурсоводов (23.12.2026)
+- [Справочник](20_GUIDE_ATTESTATION/README.md): нормативы, 105 номеров теории, 30 объектов практики по муниципалитету Сочи, разбор и очередь углубления.
+- [Порядок аттестации и допуск на объекты](20_GUIDE_ATTESTATION/PROCEDURE.md), [ответы](20_GUIDE_ATTESTATION/QUESTIONS_AND_ANSWERS.md), [перечень и мини-карточки](20_GUIDE_ATTESTATION/SOCHI_OBJECTS.md).
