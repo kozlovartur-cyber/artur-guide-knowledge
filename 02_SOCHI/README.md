@@ -32,3 +32,11 @@
 - [История заселения Красной Поляны](11_KRASNAYA_POLYANA/SETTLEMENT_HISTORY.md), [дорога](15_ENGINEERING/ADLER_KRASNAYA_POLYANA_ROAD.md).
 - [Маршрут Олимпийский парк](../04_ROUTES/SIRIUS_OLYMPIC_PARK.md) и [сценарий](../05_GUIDE_SCRIPTS/SIRIUS_OLYMPIC_PARK.md).
 Следующий пакет: Красная Поляна, Эсто-Садок, Роза Хутор; затем углубить Сириус и историю Сочи. Исторический чек-лист выше не означает отсутствие всех перечисленных материалов.
+
+
+## Новые главы Красной Поляны (23.12.2026)
+- [Эстосадок и Таммсааре](11_KRASNAYA_POLYANA/ESTOSADOK_TAMMSAARE.md)
+- [Происхождение Розы Хутор](11_KRASNAYA_POLYANA/ROOSA_TOPONYM.md)
+- [Роза Долина, Ратуша, Аллея славы](11_KRASNAYA_POLYANA/ROSA_DOLINA_TOWN_HALL.md)
+- [Три курорта и высоты](11_KRASNAYA_POLYANA/RESORTS_AND_ALTITUDES.md)
+- [Маршрут большой Красной Поляны](../04_ROUTES/KRASNAYA_POLYANA_ROSA_KHUTOR.md) · [Разговорный сценарий](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
