@@ -20,7 +20,7 @@
 ## Логика рассказа и связи
 1. Репруа: [досье](../03_LOCATIONS/REPRUA.md), [легенды Гагры](../03_LOCATIONS/GAGRA_LEGENDS_AND_NATURAL_PHENOMENA.md).
 2. Старая Гагра: [история](../03_LOCATIONS/GAGRA.md), [дореволюционные здания](../03_LOCATIONS/GAGRA_PRE_REVOLUTIONARY_BUILDINGS.md), [реестр дач](../03_LOCATIONS/GAGRA_DACHA_REGISTER.md).
-3. Бзыбское ущелье, Голубое озеро, Юпшара: [Рица, §§ 9, 14, 16](../03_LOCATIONS/RITSA.md).
+3. [Бзыбь и Бзыбское ущелье](../03_LOCATIONS/BZYB_GORGE.md), [Бзыбская крепость и храм](../03_LOCATIONS/BZYB_FORTRESS.md), [Голубое озеро](../03_LOCATIONS/BLUE_LAKE.md), [Юпшарский каньон](../03_LOCATIONS/YUPSHARA_CANYON.md). Крепость можно объяснить по пути при прямой видимости; выделять остановку/подъём только при подтверждённом доступе, безопасном месте и запасе времени.
 4. Рица: [основное досье](../03_LOCATIONS/RITSA.md), [фольклор](../03_LOCATIONS/RITSA_FOLKLORE.md).
 5. [Устный сценарий с переходами и вопросами](../05_GUIDE_SCRIPTS/GAGRA_RITSA.md). Исторические фотографии: [PastVu](../07_MEDIA/PASTVU_CATALOG.md).
 
