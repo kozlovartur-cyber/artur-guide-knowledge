@@ -390,3 +390,9 @@
 - Собор Владимира: приход https://xn----btbtxcbobd1d.xn--p1ai/%D0%BE-%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D0%B5/ ; Д.С. Соколов, проектная статья https://mdmas.ru/smi_127.html .
 - Михаил: музей https://sochimuseum-history.ru/blog/5/3193 ; приход https://sobormihailsochi.ru/about ; архивное изложение https://arch-sochi.ru/2009/10/sobor/ .
 - Олимпийский храм: Патриархия https://patriarchia.ru/db/text/3557548 ; ЖМП https://e-vestnik.ru/news/sochinskiy_moleben_7662/ ; закладка https://e-vestnik.ru/interviews/olimpiada_duhovnik/ ; администрация https://sirius-ft.ru/tpost/k-yubileyu-khrama-nerukotvornogo-obraza-v-siriuse-otkrylis-dve-vystavki ; мастерская https://aspro.ortox.ru/main-page/ ; архитектура https://archi.ru/projects/russia/8757/hram-nerukotvornogo-obraza-hrista-spasitelya .
+
+
+## 23.12.2026 — абхазский язык для туристов
+- ИЯз РАН, https://minlang.iling-ran.ru/lang/abkhazskiy-yazyk ; полевые исследования диаспоры Турции, https://iling-ran.ru/web/sites/default/files/books/2023/aak60/aak60_36.pdf#page=1 .
+- В.А. Касландзия, Б.Г. Джонуа, словарь 2011 https://apsnyteka.org/file/kaslandzia_dzhonua_kratkiy_abkhazsko-russkiy_russko-abkhazskiy_slovar_2011_all.pdf ; Б.Г. Джонуа, А.Н. Киут, самоучитель 2003, электронная версия https://www.learn-abkhazian.com/about-ru/ , уроки 1 и 19, словарь.
+- Е.Э. Шишлова, Л.Р. Тванба, 2023 https://journals.rudn.ru/polylinguality/article/view/34397/ru_RU ; Кварчия, 2015 https://inozmi.spilnotv.com/books/sprak/Adyge/kvarchia_v_iz_etnicheskoi_istorii_abhazskogo_naroda_2015.pdf#page=66 ; Гублиа, 2013 https://apsnyteka.org/file/gublia_r_ocherki_po_abkhazskoi_etimologii_2013.pdf#page=161 . Конституция ст.6 https://vs-ra.org/media/k2/attachments/konsituzia_ra.pdf#page=2 ; интерактивная азбука https://sputnik-abkhazia.ru/20160831/1019421026.html ; видеоуроки ВААК https://www.abaza.org/en/category/projects/lang .
