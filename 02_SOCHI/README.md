@@ -78,3 +78,6 @@
 
 ## Современные объекты и Олимпиада (23.12.2026)
 - [Моя Россия](11_KRASNAYA_POLYANA/MY_RUSSIA_ETHNOPARK.md), [РМОУ](12_OLYMPICS/OLYMPIC_UNIVERSITY.md), [Скайпарк](11_KRASNAYA_POLYANA/SKYPARK.md). Все 30 объектов практической аттестации имеют углублённые материалы или полный сценарий; [индекс](20_GUIDE_ATTESTATION/SOCHI_OBJECTS.md).
+
+## Олимпийское наследие: цифры, экология, транспорт, деревни (23.12.2026)
+- [Сколько стоили Игры](12_OLYMPICS/OLYMPIC_COSTS.md), [экологические последствия](12_OLYMPICS/OLYMPIC_ECOLOGY.md), [транспортные узлы](12_OLYMPICS/OLYMPIC_TRANSPORT.md), [три олимпийские деревни](12_OLYMPICS/OLYMPIC_VILLAGES.md).

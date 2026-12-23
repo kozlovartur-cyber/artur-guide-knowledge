@@ -46,3 +46,6 @@
 6. Администрация Сириуса, фонтан: https://sirius.gov.ru/tpost/poyushchiy-fontan-na-medalnoy-ploshchadi-zakryvaetsya-na-profilaktiku
 7. Высота, специальная программа 2024: https://sirius.gov.ru/tpost/poyushchiy-fontan-v-siriuse-sygraet-afrikanskie-kompozitsii
 8. Схема движения: https://sirius.gov.ru/tpost/v-siriuse-izmenilas-skhema-dvizheniya-k-sportivnym-obektam
+
+
+Дополнение: [Олимпийские деревни](OLYMPIC_VILLAGES.md) — 47 корпусов, 72 га, разные плановые вместимости (2000/3000) и дальнейшее использование. Отдельно [транспортные узлы](OLYMPIC_TRANSPORT.md), [расходы](OLYMPIC_COSTS.md), [экология](OLYMPIC_ECOLOGY.md).
