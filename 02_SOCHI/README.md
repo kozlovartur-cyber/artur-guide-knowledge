@@ -40,3 +40,11 @@
 - [Роза Долина, Ратуша, Аллея славы](11_KRASNAYA_POLYANA/ROSA_DOLINA_TOWN_HALL.md)
 - [Три курорта и высоты](11_KRASNAYA_POLYANA/RESORTS_AND_ALTITUDES.md)
 - [Маршрут большой Красной Поляны](../04_ROUTES/KRASNAYA_POLYANA_ROSA_KHUTOR.md) · [Разговорный сценарий](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
+
+
+## Углублённый Сириус (23.12.2026)
+- [Старообрядцы, Марлинский и Некрасовское](13_SIRIUS/OLD_BELIEVERS_MARLINSKY.md)
+- [Южные культуры](13_SIRIUS/SOUTHERN_CULTURES_PARK.md)
+- [Орнитологический парк](13_SIRIUS/ORNITHOLOGICAL_PARK.md)
+- [Археология и храм Весёлого](13_SIRIUS/VESELOE_ARCHAEOLOGY.md)
+- [Образование, наука и культура](13_SIRIUS/EDUCATION_SCIENCE_CULTURE.md)
