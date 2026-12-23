@@ -72,3 +72,6 @@
 
 ## Водопады и скалы (23.12.2026)
 - [Агура](14_NATURE/AGURA_WATERFALLS.md), [33 водопада](14_NATURE/THIRTY_THREE_WATERFALLS.md), [Змейковские](14_NATURE/ZMEYKOVSKIE_WATERFALLS.md), [Орлиные скалы](14_NATURE/EAGLE_ROCKS.md): природные особенности, история экскурсионных троп, предания, рассказы и проверенные паспортные данные (№1,15,16,17).
+
+## Ахун, Волконка и охраняемые территории (23.12.2026)
+- [Волконское ущелье](14_NATURE/VOLKONSKOE_GORGE.md), [башня Большой Ахун](14_NATURE/AKHUN_TOWER.md), [Тисо-самшитовая роща](14_NATURE/YEW_BOXWOOD_GROVE.md), [Сочинский национальный парк и новое положение №510](14_NATURE/SOCHI_NATIONAL_PARK.md).
