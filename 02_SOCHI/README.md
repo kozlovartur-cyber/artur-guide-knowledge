@@ -75,3 +75,6 @@
 
 ## Ахун, Волконка и охраняемые территории (23.12.2026)
 - [Волконское ущелье](14_NATURE/VOLKONSKOE_GORGE.md), [башня Большой Ахун](14_NATURE/AKHUN_TOWER.md), [Тисо-самшитовая роща](14_NATURE/YEW_BOXWOOD_GROVE.md), [Сочинский национальный парк и новое положение №510](14_NATURE/SOCHI_NATIONAL_PARK.md).
+
+## Современные объекты и Олимпиада (23.12.2026)
+- [Моя Россия](11_KRASNAYA_POLYANA/MY_RUSSIA_ETHNOPARK.md), [РМОУ](12_OLYMPICS/OLYMPIC_UNIVERSITY.md), [Скайпарк](11_KRASNAYA_POLYANA/SKYPARK.md). Все 30 объектов практической аттестации имеют углублённые материалы или полный сценарий; [индекс](20_GUIDE_ATTESTATION/SOCHI_OBJECTS.md).
