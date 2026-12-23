@@ -53,3 +53,7 @@
 ## Аттестация экскурсоводов (23.12.2026)
 - [Справочник](20_GUIDE_ATTESTATION/README.md): нормативы, 105 номеров теории, 30 объектов практики по муниципалитету Сочи, разбор и очередь углубления.
 - [Порядок аттестации и допуск на объекты](20_GUIDE_ATTESTATION/PROCEDURE.md), [ответы](20_GUIDE_ATTESTATION/QUESTIONS_AND_ANSWERS.md), [перечень и мини-карточки](20_GUIDE_ATTESTATION/SOCHI_OBJECTS.md).
+
+
+## История курорта: четыре экзаменационных объекта (23.12.2026)
+- [Мацеста](09_RUSSIAN_EMPIRE/MATSESTA.md), [парк Ривьера](09_RUSSIAN_EMPIRE/RIVIERA_PARK.md), [дача Сталина](10_SOVIET_SOCHI/STALIN_DACHA_SOCHI.md), [город-госпиталь и мемориал](10_SOVIET_SOCHI/CITY_HOSPITAL.md).
