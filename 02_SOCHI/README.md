@@ -57,3 +57,7 @@
 
 ## История курорта: четыре экзаменационных объекта (23.12.2026)
 - [Мацеста](09_RUSSIAN_EMPIRE/MATSESTA.md), [парк Ривьера](09_RUSSIAN_EMPIRE/RIVIERA_PARK.md), [дача Сталина](10_SOVIET_SOCHI/STALIN_DACHA_SOCHI.md), [город-госпиталь и мемориал](10_SOVIET_SOCHI/CITY_HOSPITAL.md).
+
+
+## Архитектура Сочи: четыре экзаменационных объекта (23.12.2026)
+- [Библиотека Пушкина](09_RUSSIAN_EMPIRE/PUSHKIN_LIBRARY.md), [железнодорожный вокзал](10_SOVIET_SOCHI/RAILWAY_STATION.md), [морской вокзал](10_SOVIET_SOCHI/MARINE_STATION.md), [Зимний театр](10_SOVIET_SOCHI/WINTER_THEATRE.md).
