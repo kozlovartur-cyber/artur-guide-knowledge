@@ -69,3 +69,6 @@
 
 ## Ботаника, парки и чай (23.12.2026)
 - [Дерево Дружбы](10_SOVIET_SOCHI/FRIENDSHIP_TREE.md), [Дендрарий](09_RUSSIAN_EMPIRE/DENDRARIUM.md), [чайные плантации](14_NATURE/TEA_CULTURE.md), [Солохаул и Кошман](09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md): №3,6,9,26, датированные исследования и рассказы.
+
+## Водопады и скалы (23.12.2026)
+- [Агура](14_NATURE/AGURA_WATERFALLS.md), [33 водопада](14_NATURE/THIRTY_THREE_WATERFALLS.md), [Змейковские](14_NATURE/ZMEYKOVSKIE_WATERFALLS.md), [Орлиные скалы](14_NATURE/EAGLE_ROCKS.md): природные особенности, история экскурсионных троп, предания, рассказы и проверенные паспортные данные (№1,15,16,17).
