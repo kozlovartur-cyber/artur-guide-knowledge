@@ -37,7 +37,7 @@
 ## Новые главы Красной Поляны (23.12.2026)
 - [Эстосадок и Таммсааре](11_KRASNAYA_POLYANA/ESTOSADOK_TAMMSAARE.md)
 - [Происхождение Розы Хутор](11_KRASNAYA_POLYANA/ROOSA_TOPONYM.md)
-- [Роза Долина, Ратуша, Аллея славы](11_KRASNAYA_POLYANA/ROSA_DOLINA_TOWN_HALL.md)
+- [Роза Долина, Ратуша, Аллея славы](11_KRASNAYA_POLYANA/ROSA_DOLINA_TOWN_HALL.md) — Live Site, паралимпийская Медаль-Плаза, эстафета и награждения
 - [Три курорта и высоты](11_KRASNAYA_POLYANA/RESORTS_AND_ALTITUDES.md)
 - [Маршрут большой Красной Поляны](../04_ROUTES/KRASNAYA_POLYANA_ROSA_KHUTOR.md) · [Разговорный сценарий](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
 
