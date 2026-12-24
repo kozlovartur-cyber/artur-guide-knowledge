@@ -28,6 +28,14 @@
 
 Автор: C.М. Ермаков. Источник: https://asta-awi.livejournal.com/62566.html. [Карточка](https://pastvu.com/p/1970431) · [Файл](../images/pastvu/gagra/later/1970431.jpg) · 800×567.
 
+### 1958 — Кинотеатр «Гагра»
+
+[![Кинотеатр «Гагра» (1958)](../images/pastvu/gagra/later/237827.jpg)](../images/pastvu/gagra/later/237827.jpg)
+
+Автор: Семён Фридлянд. Источник: https://specialcollections.du.edu/islandora/object/codu%3A14911. [Карточка](https://pastvu.com/p/237827) · [Файл](../images/pastvu/gagra/later/237827.jpg) · 2006×1315.
+
+Атрибуция к архивной коллекции Семёна Фридлянда в Университете Денвера по карточке PastVu; сохранён цветной вид.
+
 ### 1961–1962 — Кинотеатр "Гагра"
 
 [![Кинотеатр "Гагра" (1961–1962)](../images/pastvu/gagra/later/2234167.jpg)](../images/pastvu/gagra/later/2234167.jpg)
