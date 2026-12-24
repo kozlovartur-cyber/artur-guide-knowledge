@@ -26,11 +26,57 @@
 
 Школа № 2 имени В. И. Попкова; история учебного заведения с 1904 года по сайту администрации. Дата изображения 1950–1955 по PastVu.
 
+### 1960 — В приморском парке
+
+[![В приморском парке (1960)](../images/pastvu/gagra/later/2369674.jpg)](../images/pastvu/gagra/later/2369674.jpg)
+
+Автор: Виктор Трофимович Лаптев. Источник: https://disk.yandex.ru/a/PzaZyIlG3ZPySY. [Карточка](https://pastvu.com/p/2369674) · [Файл](../images/pastvu/gagra/later/2369674.jpg) · 683×1048.
+
+На фотографии над аллеей видна подвесная кабина, датировка 1960 по карточке. Точная линия и дата её ввода требуют проверки.
+
+### 1960 — Платформа "Павильон"
+
+[![Платформа "Павильон" (1960)](../images/pastvu/gagra/later/2369677.jpg)](../images/pastvu/gagra/later/2369677.jpg)
+
+Автор: Виктор Трофимович Лаптев. Источник: https://disk.yandex.ru/a/PzaZyIlG3ZPySY. [Карточка](https://pastvu.com/p/2369677) · [Файл](../images/pastvu/gagra/later/2369677.jpg) · 683×1048.
+
+Часть здания платформы и автомобиль, 1960.
+
+### 1961–1962 — Курортное управление
+
+[![Курортное управление (1961–1962)](../images/pastvu/gagra/later/2234809.jpg)](../images/pastvu/gagra/later/2234809.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2234809) · [Файл](../images/pastvu/gagra/later/2234809.jpg) · 3344×2210.
+
+### 1961–1962 — Сухумское шоссе
+
+[![Сухумское шоссе (1961–1962)](../images/pastvu/gagra/later/2234225.jpg)](../images/pastvu/gagra/later/2234225.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2234225) · [Файл](../images/pastvu/gagra/later/2234225.jpg) · 3327×2251.
+
 ### 1963 — Платформа Гагра
 
 [![Платформа Гагра (1963)](../images/pastvu/gagra/later/2525488.jpg)](../images/pastvu/gagra/later/2525488.jpg)
 
 Автор: Adam_K. Источник: Личный архив. [Карточка](https://pastvu.com/p/2525488) · [Файл](../images/pastvu/gagra/later/2525488.jpg) · 1588×1083.
+
+### 1964 — Курортный проспект
+
+[![Курортный проспект (1964)](../images/pastvu/gagra/later/2242679.jpg)](../images/pastvu/gagra/later/2242679.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2242679) · [Файл](../images/pastvu/gagra/later/2242679.jpg) · 3110×2063.
+
+### 1964 — Курортный проспект
+
+[![Курортный проспект (1964)](../images/pastvu/gagra/later/2238787.jpg)](../images/pastvu/gagra/later/2238787.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238787) · [Файл](../images/pastvu/gagra/later/2238787.jpg) · 3368×2251.
+
+### 1964 — Гагра
+
+[![Гагра (1964)](../images/pastvu/gagra/later/2238767.jpg)](../images/pastvu/gagra/later/2238767.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238767) · [Файл](../images/pastvu/gagra/later/2238767.jpg) · 3193×2179.
 
 ### 1966 — Штаб народной дружины в здании морвокзала
 
@@ -53,6 +99,22 @@
 Автор: A. Lobov. Источник: https://sputnikmediabank.com/media/439116.html. [Карточка](https://pastvu.com/p/2586895) · [Файл](../images/pastvu/gagra/later/2586895.jpg) · 965×1023.
 
 Оригинальное название: On Gagra streets.
+
+### 1979–1985 — Кафе «Каравелла»
+
+[![Кафе «Каравелла» (1979–1985)](../images/pastvu/gagra/later/2330370.jpg)](../images/pastvu/gagra/later/2330370.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/item/334262289. [Карточка](https://pastvu.com/p/2330370) · [Файл](../images/pastvu/gagra/later/2330370.jpg) · 1280×881.
+
+Ранний вид кафе-корабля, 1979–1985 по карточке; сравнить с цветным кадром 1991 года (2597428).
+
+### 1979–1989 — Гагра-Павильон
+
+[![Гагра-Павильон (1979–1989)](../images/pastvu/gagra/later/2295032.jpg)](../images/pastvu/gagra/later/2295032.jpg)
+
+Автор: Не указан. Источник: https://trainfoto.ru/photo/58086/. [Карточка](https://pastvu.com/p/2295032) · [Файл](../images/pastvu/gagra/later/2295032.jpg) · 1296×853.
+
+Цветной высокий вид станции и берега, 1979–1989 по карточке.
 
 ### 1982 — Улица Гагры
 

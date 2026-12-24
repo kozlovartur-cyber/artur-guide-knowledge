@@ -18,11 +18,49 @@
 
 Автор: Н. Сысоев. Источник: https://auction.ru/offer/gagry_vid_na_park_1935_g-i5539393934. [Карточка](https://pastvu.com/p/2440316) · [Файл](../images/pastvu/gagra/later/2440316.jpg) · 820×571.
 
+### 1950–1955 — На набережной
+
+[![На набережной (1950–1955)](../images/pastvu/gagra/later/2359530.jpg)](../images/pastvu/gagra/later/2359530.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2359530) · [Файл](../images/pastvu/gagra/later/2359530.jpg) · 3216×2235.
+
+Оригинальное название: На набережнй.
+
+### 1950–1955 — У причала
+
+[![У причала (1950–1955)](../images/pastvu/gagra/later/2359529.jpg)](../images/pastvu/gagra/later/2359529.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2359529) · [Файл](../images/pastvu/gagra/later/2359529.jpg) · 3168×2161.
+
+### 1962 — Гагра
+
+[![Гагра (1962)](../images/pastvu/gagra/later/2361623.jpg)](../images/pastvu/gagra/later/2361623.jpg)
+
+Автор: Онищенко. Источник: Личный архив семьи Онищенко. [Карточка](https://pastvu.com/p/2361623) · [Файл](../images/pastvu/gagra/later/2361623.jpg) · 3173×2033.
+
 ### 1963 — Общий вид Гагры
 
 [![Общий вид Гагры (1963)](../images/pastvu/gagra/later/2525479.jpg)](../images/pastvu/gagra/later/2525479.jpg)
 
 Автор: Adam_K. Источник: Личный архив. [Карточка](https://pastvu.com/p/2525479) · [Файл](../images/pastvu/gagra/later/2525479.jpg) · 1562×1065.
+
+### 1964 — Набережная
+
+[![Набережная (1964)](../images/pastvu/gagra/later/2242684.jpg)](../images/pastvu/gagra/later/2242684.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2242684) · [Файл](../images/pastvu/gagra/later/2242684.jpg) · 3130×2079.
+
+### 1964 — Набережная
+
+[![Набережная (1964)](../images/pastvu/gagra/later/2238774.jpg)](../images/pastvu/gagra/later/2238774.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238774) · [Файл](../images/pastvu/gagra/later/2238774.jpg) · 3074×2045.
+
+### 1964 — Причал
+
+[![Причал (1964)](../images/pastvu/gagra/later/2238769.jpg)](../images/pastvu/gagra/later/2238769.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238769) · [Файл](../images/pastvu/gagra/later/2238769.jpg) · 3376×2194.
 
 ### 1968 — Гагра, вид на пляж с причала
 

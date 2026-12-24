@@ -9215,7 +9215,10 @@
       "gallery_section_later": "SANATORIA",
       "date_status": "Датировка карточки PastVu",
       "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
-      "title_ru": "Вид на санаторий «Армения»"
+      "title_ru": "Вид на санаторий «Армения»",
+      "related_alias_cids": [
+        2360072
+      ]
     },
     {
       "cid": 2586156,
@@ -9375,7 +9378,10 @@
       "phash": "1101011110100000001010100011110110100101000101111101011011010000",
       "gallery_section_later": "SANATORIA",
       "date_status": "Датировка карточки PastVu",
-      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "related_alias_cids": [
+        2242674
+      ]
     },
     {
       "cid": 2544967,
@@ -10053,6 +10059,718 @@
       "gallery_section_later": "ABAATA",
       "date_status": "Датировка карточки PastVu",
       "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2370540,
+      "title": "У скульптуры \"Медведи\"",
+      "date": "1959",
+      "year": 1959,
+      "year2": 1959,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "https://disk.yandex.ru/a/9lU_kriv3ZPyLy",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2370540",
+      "original_url": "https://pastvu.com/_p/a/v/3/g/v3g2j5o6zplaprlo9p.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2370540.jpg",
+      "size": "a",
+      "bytes": 332051,
+      "width": 1280,
+      "height": 840,
+      "git_blob_sha": "5aea039ba6ec0da2de2c6cf4eb772bd075193a19",
+      "phash": "1100010110100011101000111000110000110100100101111101010011100101",
+      "gallery_section_later": "PARKS",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Цветной снимок скульптуры медведицы в цветнике, автор В. Т. Лаптев, 1959 по карточке. Датировка скульптуры отдельно требует проверки."
+    },
+    {
+      "cid": 2370526,
+      "title": "Фонтан «Стрелец» и ресторан \"Гагрипш\"",
+      "date": "1959",
+      "year": 1959,
+      "year2": 1959,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "https://disk.yandex.ru/a/9lU_kriv3ZPyLy",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2370526",
+      "original_url": "https://pastvu.com/_p/a/1/6/i/16izrgnuz5dvyos9z6.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2370526.jpg",
+      "size": "a",
+      "bytes": 256793,
+      "width": 710,
+      "height": 1048,
+      "git_blob_sha": "55c6e5bcd1588cb14e63f10eae8cfcd9b2430681",
+      "phash": "1000001111110100100111001001101111000001100001110101111010001100",
+      "gallery_section_later": "GAGRIPSH",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Дальний цветной вид ресторана и пруда у фонтана «Стрелец»; на переднем плане отдыхающие.",
+      "related_alias_cids": [
+        2369687
+      ]
+    },
+    {
+      "cid": 2370522,
+      "title": "У ресторана \"Гагрипш\"",
+      "date": "1959",
+      "year": 1959,
+      "year2": 1959,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "Не указан",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2370522",
+      "original_url": "https://pastvu.com/_p/a/y/t/d/ytd9c0qdmqn247wmyn.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2370522.jpg",
+      "size": "a",
+      "bytes": 287142,
+      "width": 653,
+      "height": 1048,
+      "git_blob_sha": "e90726d69703041d322d8ddae081333297ba1035",
+      "phash": "1100011011000101100011011010110011011011001110111000000100001110",
+      "gallery_section_later": "GAGRIPSH",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Ракурс у подножия балкона ресторана, цветной семейный снимок 1959 года."
+    },
+    {
+      "cid": 2370511,
+      "title": "Приморский парк",
+      "date": "1959",
+      "year": 1959,
+      "year2": 1959,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "https://disk.yandex.ru/a/9lU_kriv3ZPyLy",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2370511",
+      "original_url": "https://pastvu.com/_p/a/j/y/l/jylsgkefenthzzct5a.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2370511.jpg",
+      "size": "a",
+      "bytes": 382835,
+      "width": 1280,
+      "height": 857,
+      "git_blob_sha": "fc9d45ab1ef0d3f79bb855d441e5c383d445a83e",
+      "phash": "1101010001001010110010111110000100000100110101111111110110001000",
+      "gallery_section_later": "PARKS",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Цветной снимок пруда и цветущих кустарников, 1959."
+    },
+    {
+      "cid": 2369748,
+      "title": "Вид на территорию санатория \"Кавкасиони\"",
+      "date": "1991",
+      "year": 1991,
+      "year2": 1991,
+      "author": "Владимир Акимов",
+      "source": "https://static.life.ru/posts/2017/07/1025266/b97a0aa2bba52692607a87dbd85e94a0.jpg",
+      "uploaded_by": "Pr0-987654321",
+      "pastvu_url": "https://pastvu.com/p/2369748",
+      "original_url": "https://pastvu.com/_p/a/4/v/a/4vaa0gw26k50gwo835.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2369748.jpg",
+      "size": "a",
+      "bytes": 4012641,
+      "width": 5331,
+      "height": 3648,
+      "git_blob_sha": "3c79e158c81ab2f0ef73673b6a55e31d9c3376d2",
+      "phash": "1100010101010110110001011100101001100110011010111110001001001100",
+      "gallery_section_later": "SANATORIA",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Санаторий «Кавкасиони» с моря, видна историческая вывеска и отдыхающие на катамаране, 1991."
+    },
+    {
+      "cid": 2369715,
+      "title": "Зооуголок",
+      "date": "1960",
+      "year": 1960,
+      "year2": 1960,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "https://disk.yandex.ru/a/PzaZyIlG3ZPySY",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2369715",
+      "original_url": "https://pastvu.com/_p/a/e/p/t/eptn2r28j8c89esxh2.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2369715.jpg",
+      "size": "a",
+      "bytes": 329053,
+      "width": 1280,
+      "height": 873,
+      "git_blob_sha": "e41f624d7dbecfc4197af91ab1a1fae20836bc92",
+      "phash": "1101110100110010100100110101001110110100111001000001101101001010",
+      "gallery_section_later": "PARKS",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Зооуголок: ограждение и водоплавающие птицы у пруда, 1960."
+    },
+    {
+      "cid": 2369674,
+      "title": "В приморском парке",
+      "date": "1960",
+      "year": 1960,
+      "year2": 1960,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "https://disk.yandex.ru/a/PzaZyIlG3ZPySY",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2369674",
+      "original_url": "https://pastvu.com/_p/a/w/m/g/wmgdyquuidade28aa6.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2369674.jpg",
+      "size": "a",
+      "bytes": 161620,
+      "width": 683,
+      "height": 1048,
+      "git_blob_sha": "58bf44de25d5e8e9f852af4a0be2486b57031d1e",
+      "phash": "1101000011010110110011110010011111010001000000001101101100001111",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "На фотографии над аллеей видна подвесная кабина, датировка 1960 по карточке. Точная линия и дата её ввода требуют проверки."
+    },
+    {
+      "cid": 2369677,
+      "title": "Платформа \"Павильон\"",
+      "date": "1960",
+      "year": 1960,
+      "year2": 1960,
+      "author": "Виктор Трофимович Лаптев",
+      "source": "https://disk.yandex.ru/a/PzaZyIlG3ZPySY",
+      "uploaded_by": "cobra2000",
+      "pastvu_url": "https://pastvu.com/p/2369677",
+      "original_url": "https://pastvu.com/_p/a/z/o/e/zoejybcsd9ufkxnev3.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2369677.jpg",
+      "size": "a",
+      "bytes": 150474,
+      "width": 683,
+      "height": 1048,
+      "git_blob_sha": "32294b884e8f023cbd38b0f3f83269fd3e8e3b29",
+      "phash": "1010010011100101011110011100101010000110101110000000101111001110",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Часть здания платформы и автомобиль, 1960."
+    },
+    {
+      "cid": 2361623,
+      "title": "Гагра",
+      "date": "1962",
+      "year": 1962,
+      "year2": 1962,
+      "author": "Онищенко",
+      "source": "Личный архив семьи Онищенко",
+      "uploaded_by": "n1kolay",
+      "pastvu_url": "https://pastvu.com/p/2361623",
+      "original_url": "https://pastvu.com/_p/a/0/t/8/0t8grqvn0okueantyc.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2361623.jpg",
+      "size": "a",
+      "bytes": 843637,
+      "width": 3173,
+      "height": 2033,
+      "git_blob_sha": "3b050a5206fca7cd4b06c4db9ec014dd2c99e632",
+      "phash": "1101000111010100111011010111110001100010100000101000010011101101",
+      "gallery_section_later": "SEASIDE",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2359530,
+      "title": "На набережнй",
+      "date": "1950–1955",
+      "year": 1950,
+      "year2": 1955,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2359530",
+      "original_url": "https://pastvu.com/_p/a/p/m/i/pmibzt1d2d9zxq4dtz.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2359530.jpg",
+      "size": "a",
+      "bytes": 1351676,
+      "width": 3216,
+      "height": 2235,
+      "git_blob_sha": "b50e801fcb6d5e0b595e4e5bd910f481580ccf42",
+      "phash": "1000010110010011010010001110010111100010001100101011010111011011",
+      "gallery_section_later": "SEASIDE",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "title_ru": "На набережной"
+    },
+    {
+      "cid": 2359529,
+      "title": "У причала",
+      "date": "1950–1955",
+      "year": 1950,
+      "year2": 1955,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2359529",
+      "original_url": "https://pastvu.com/_p/a/n/q/q/nqqdetudoc6vsuhg3f.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2359529.jpg",
+      "size": "a",
+      "bytes": 1051834,
+      "width": 3168,
+      "height": 2161,
+      "git_blob_sha": "06d00ccfc625e6474e4c1618c86d2166ce94a04e",
+      "phash": "1100101111110101010001000000101111110100100001100111101100010100",
+      "gallery_section_later": "SEASIDE",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2336580,
+      "title": "Санаторий ''Гагры''",
+      "date": "1960–1965",
+      "year": 1960,
+      "year2": 1965,
+      "author": "Не указан",
+      "source": "Фонд Музея архитектуры имени А.В. Щусева. https://goskatalog.ru/portal/#/collections?id=54435736",
+      "uploaded_by": "fentefley",
+      "pastvu_url": "https://pastvu.com/p/2336580",
+      "original_url": "https://pastvu.com/_p/a/p/v/n/pvnuhf7yv495q77ixx.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2336580.jpg",
+      "size": "a",
+      "bytes": 81514,
+      "width": 700,
+      "height": 564,
+      "git_blob_sha": "e386cfd55e7f0ece1cd7922724d453865bbdbafb",
+      "phash": "1101110010100011001110101001100101000100011101001011110100001110",
+      "gallery_section_later": "SANATORIA",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Фотография музейной коллекции по атрибуции PastVu; точная принадлежность корпуса и условия иной публикации требуют проверки.",
+      "related_alias_cids": [
+        2336581
+      ]
+    },
+    {
+      "cid": 2330370,
+      "title": "Кафе «Каравелла»",
+      "date": "1979–1985",
+      "year": 1979,
+      "year2": 1985,
+      "author": "Не указан",
+      "source": "https://meshok.net/item/334262289",
+      "uploaded_by": "Igans",
+      "pastvu_url": "https://pastvu.com/p/2330370",
+      "original_url": "https://pastvu.com/_p/a/n/f/t/nft8jbb3bfonrocd10.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2330370.jpg",
+      "size": "a",
+      "bytes": 190507,
+      "width": 1280,
+      "height": 881,
+      "git_blob_sha": "45cafa2a81a104fd7f89821a3f1c844ed8ec346b",
+      "phash": "1111100110000001001100000111111111000000101111100011100000100111",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Ранний вид кафе-корабля, 1979–1985 по карточке; сравнить с цветным кадром 1991 года (2597428)."
+    },
+    {
+      "cid": 2310700,
+      "title": "Пруд с лебедями",
+      "date": "1963–1965",
+      "year": 1963,
+      "year2": 1965,
+      "author": "Не указан",
+      "source": "Не указан",
+      "uploaded_by": "Юрий Жиловец",
+      "pastvu_url": "https://pastvu.com/p/2310700",
+      "original_url": "https://pastvu.com/_p/a/v/k/f/vkfywadd2c5qf079ee.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2310700.jpg",
+      "size": "a",
+      "bytes": 1363257,
+      "width": 3371,
+      "height": 2161,
+      "git_blob_sha": "ef4e8b834b697be2628709a1587dcd685227d9aa",
+      "phash": "1100010010011111000111101011010110100010001001101001000111111000",
+      "gallery_section_later": "PARKS",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2310696,
+      "title": "Медведица с медвежатами",
+      "date": "1963–1965",
+      "year": 1963,
+      "year2": 1965,
+      "author": "Не указан",
+      "source": "Негативы, найденные и отсканированные /u/SMS",
+      "uploaded_by": "Юрий Жиловец",
+      "pastvu_url": "https://pastvu.com/p/2310696",
+      "original_url": "https://pastvu.com/_p/a/n/1/o/n1okkeelvttsckjvff.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2310696.jpg",
+      "size": "a",
+      "bytes": 1435431,
+      "width": 3443,
+      "height": 2202,
+      "git_blob_sha": "dacd22894be0d0f5f197c5c6aefa07db918215b0",
+      "phash": "1100000111000001101100111000011100011100010001101111011110000111",
+      "gallery_section_later": "PARKS",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Вид той же композиции с другого ракурса; 1963–1965 по карточке. Сопоставление показывает присутствие подобной скульптуры в парке в разные годы."
+    },
+    {
+      "cid": 2295032,
+      "title": "Гагра-Павильон",
+      "date": "1979–1989",
+      "year": 1979,
+      "year2": 1989,
+      "author": "Не указан",
+      "source": "https://trainfoto.ru/photo/58086/",
+      "uploaded_by": "Guaglione",
+      "pastvu_url": "https://pastvu.com/p/2295032",
+      "original_url": "https://pastvu.com/_p/a/e/a/r/eara8j93t8hss8hxys.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2295032.jpg",
+      "size": "a",
+      "bytes": 388802,
+      "width": 1296,
+      "height": 853,
+      "git_blob_sha": "93b3ad2ed73412169192f5c409af25717ae26f0e",
+      "phash": "1001100111111110111000111001000001001110010111110011000011000000",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Цветной высокий вид станции и берега, 1979–1989 по карточке."
+    },
+    {
+      "cid": 2277225,
+      "title": "Гостиница \"Гагрипш\"",
+      "date": "1956–1960",
+      "year": 1956,
+      "year2": 1960,
+      "author": "Не указан",
+      "source": "домашний архив",
+      "uploaded_by": "FedorTelin",
+      "pastvu_url": "https://pastvu.com/p/2277225",
+      "original_url": "https://pastvu.com/_p/a/w/n/o/wnognfgumcbl810dxy.png",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2277225.png",
+      "size": "a",
+      "bytes": 7490130,
+      "width": 1762,
+      "height": 2620,
+      "git_blob_sha": "216a9a72e376fd89af4b9c341a6b449bc7ec02de",
+      "phash": "1011001001000111110010110011011100100110100100010111110010100010",
+      "gallery_section_later": "GAGRIPSH",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Старая гостиница «Гагрипш», не ресторан; видны несколько уровней резных балконов. 1956–1960 по PastVu."
+    },
+    {
+      "cid": 2245442,
+      "title": "Лестница к ресторану \"Гагрипш\"",
+      "date": "1959–1964",
+      "year": 1959,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "https://meshok.net/pic.php?id=301153309",
+      "uploaded_by": "DedMoross",
+      "pastvu_url": "https://pastvu.com/p/2245442",
+      "original_url": "https://pastvu.com/_p/a/e/m/b/embwuirye48g0j5jq5.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2245442.jpg",
+      "size": "a",
+      "bytes": 331214,
+      "width": 802,
+      "height": 1166,
+      "git_blob_sha": "28825ba216d7b34d989ff7b926c718f6306e667d",
+      "phash": "1100000100001111011111000011001000110010111100011110100010001111",
+      "gallery_section_later": "GAGRIPSH",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Фронтальный вид часов и каскадной лестницы, 1959–1964."
+    },
+    {
+      "cid": 2242684,
+      "title": "Набережная",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2242684",
+      "original_url": "https://pastvu.com/_p/a/6/o/v/6ovmnq5hlmkm70zbid.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2242684.jpg",
+      "size": "a",
+      "bytes": 1155982,
+      "width": 3130,
+      "height": 2079,
+      "git_blob_sha": "26dbe942d81ec685455f2cf7b4ac0417373fad31",
+      "phash": "1011011010100101101000001101100110011110010000011101101011100001",
+      "gallery_section_later": "SEASIDE",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2242679,
+      "title": "Курортный проспект",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2242679",
+      "original_url": "https://pastvu.com/_p/a/a/y/e/aye8kjwyzimfdqejxk.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2242679.jpg",
+      "size": "a",
+      "bytes": 1673842,
+      "width": 3110,
+      "height": 2063,
+      "git_blob_sha": "f2b4d63f4314058fb95c73912b2f63ba3b6a2991",
+      "phash": "1100100010110110001101101001100111011101010010001100100111001100",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2238787,
+      "title": "Курортный проспект",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238787",
+      "original_url": "https://pastvu.com/_p/a/c/f/1/cf1a58tvf6kazbk7jx.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238787.jpg",
+      "size": "a",
+      "bytes": 1921183,
+      "width": 3368,
+      "height": 2251,
+      "git_blob_sha": "22ece01ad3d596d08f2117d9e3a1ec9ea354ad42",
+      "phash": "1100001001000000110110011001111101011011101110000011001111011000",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2238774,
+      "title": "Набережная",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238774",
+      "original_url": "https://pastvu.com/_p/a/4/t/c/4tcu012r58swvzim4a.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238774.jpg",
+      "size": "a",
+      "bytes": 1102350,
+      "width": 3074,
+      "height": 2045,
+      "git_blob_sha": "95917f1268c210cc63de8e1d99d1384bb079d738",
+      "phash": "1000000110001010111101100000010001011011111000101001111001110111",
+      "gallery_section_later": "SEASIDE",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2238772,
+      "title": "Санаторий \"Чайка\"",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238772",
+      "original_url": "https://pastvu.com/_p/a/6/r/5/6r531ch4qro1oka2je.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238772.jpg",
+      "size": "a",
+      "bytes": 1491424,
+      "width": 2191,
+      "height": 3438,
+      "git_blob_sha": "95ec64c9ebd3dd3eef74388958c999ea0394ee32",
+      "phash": "1101110010101001100011110011111111010010001000101000000100101101",
+      "gallery_section_later": "SANATORIA",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Фасад одного из корпусов «Чайки» со склона в 1964 году."
+    },
+    {
+      "cid": 2238771,
+      "title": "Санаторий Чайка",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238771",
+      "original_url": "https://pastvu.com/_p/a/7/e/1/7e1rxt941tyhwf9ook.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238771.jpg",
+      "size": "a",
+      "bytes": 1402642,
+      "width": 2144,
+      "height": 3413,
+      "git_blob_sha": "feda4de92ac85d7e70e2511b7265288fdc76eac3",
+      "phash": "1101001011010000110000100111000011011100010010111001101101111100",
+      "gallery_section_later": "SANATORIA",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Другой корпус на благоустроенном участке, 1964."
+    },
+    {
+      "cid": 2238769,
+      "title": "Причал",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238769",
+      "original_url": "https://pastvu.com/_p/a/k/8/m/k8m4iw1fop1xvcmpkx.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238769.jpg",
+      "size": "a",
+      "bytes": 1922374,
+      "width": 3376,
+      "height": 2194,
+      "git_blob_sha": "6e961f90bd68216ff456f8d03cbdf0cde6d3e111",
+      "phash": "1001101010000101110001010001101001011010111001011000110101111010",
+      "gallery_section_later": "SEASIDE",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2238768,
+      "title": "Комсомольский парк",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238768",
+      "original_url": "https://pastvu.com/_p/a/q/p/v/qpvqsx7q6umc9m11ad.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238768.jpg",
+      "size": "a",
+      "bytes": 1678573,
+      "width": 3352,
+      "height": 2194,
+      "git_blob_sha": "70d592668a7bc57610a2564d401c4fe843dcdd8f",
+      "phash": "1100000111001010110110011011001100110010110101101011011000001100",
+      "gallery_section_later": "PARKS",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2238767,
+      "title": "Гагра",
+      "date": "1964",
+      "year": 1964,
+      "year2": 1964,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2238767",
+      "original_url": "https://pastvu.com/_p/a/9/r/6/9r6lbbkynpr6lw8wdt.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2238767.jpg",
+      "size": "a",
+      "bytes": 1399545,
+      "width": 3193,
+      "height": 2179,
+      "git_blob_sha": "254786f4055d4d6cf6913f19bd9fb196a7868bec",
+      "phash": "1100010111011101111010010001100111001011010010100001100011110000",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2234809,
+      "title": "Курортное управление",
+      "date": "1961–1962",
+      "year": 1961,
+      "year2": 1962,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2234809",
+      "original_url": "https://pastvu.com/_p/a/4/6/m/46mqlsw77etatdog1x.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2234809.jpg",
+      "size": "a",
+      "bytes": 1496521,
+      "width": 3344,
+      "height": 2210,
+      "git_blob_sha": "eff791b8be60695dc74fee76a15445d0620fdc0a",
+      "phash": "1100000001110100001111110100100010011100110100111100100001111110",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2234806,
+      "title": "Один из корпусов санатория \"Рица\"",
+      "date": "1960–1961",
+      "year": 1960,
+      "year2": 1961,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2234806",
+      "original_url": "https://pastvu.com/_p/a/t/3/6/t36hijppo92p099n4s.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2234806.jpg",
+      "size": "a",
+      "bytes": 1477828,
+      "width": 3327,
+      "height": 2210,
+      "git_blob_sha": "6a97f865244930695506d4ed5efd120a4b497836",
+      "phash": "1100001111111100101100000011110000101100110000110011011111000001",
+      "gallery_section_later": "SANATORIA",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "related_alias_cids": [
+        2234808
+      ]
+    },
+    {
+      "cid": 2234225,
+      "title": "Сухумское шоссе",
+      "date": "1961–1962",
+      "year": 1961,
+      "year2": 1962,
+      "author": "Не указан",
+      "source": "Скан негатива из личного архива",
+      "uploaded_by": "Ростислав",
+      "pastvu_url": "https://pastvu.com/p/2234225",
+      "original_url": "https://pastvu.com/_p/a/9/r/b/9rb60uvzg13ixeca61.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2234225.jpg",
+      "size": "a",
+      "bytes": 1438534,
+      "width": 3327,
+      "height": 2251,
+      "git_blob_sha": "3efc9e6dfe24d64f6ff219c915c8bbb8ea287f1e",
+      "phash": "1111010001100001000000111100111100101110110100001001110101101001",
+      "gallery_section_later": "CITY_TRANSPORT",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования."
+    },
+    {
+      "cid": 2203918,
+      "title": "Санаторий им. XVII партсъезда. Танцплощадка",
+      "date": "1940",
+      "year": 1940,
+      "year2": 1940,
+      "author": "Не указан",
+      "source": "https://meshok.net/item/324039764",
+      "uploaded_by": "Barsukov",
+      "pastvu_url": "https://pastvu.com/p/2203918",
+      "original_url": "https://pastvu.com/_p/a/c/t/p/ctpy0w6o98f6wuqeu8.jpg",
+      "image_file": "07_MEDIA/images/pastvu/gagra/later/2203918.jpg",
+      "size": "a",
+      "bytes": 184417,
+      "width": 1032,
+      "height": 755,
+      "git_blob_sha": "7e8bac3b9d919e29bf3895391a4dd8c1bb5771f7",
+      "phash": "1001011000110001101011001100011101101101011111100101001001010000",
+      "gallery_section_later": "SANATORIA",
+      "date_status": "Датировка карточки PastVu",
+      "rights_note": "Личный некоммерческий архив, PastVu §1.15; проверить права для публичного или коммерческого использования.",
+      "attribution_note": "Довоенная танцплощадка с раковиной сцены, паркетной площадкой и скамьями, 1940. Из-за повторного использования названия здравницы имени XVII партсъезда этот кадр не следует приписывать послевоенной «Амре» без доказательств.",
+      "related_alias_cids": [
+        2203920
+      ]
     }
   ],
   "gagra_inventory": {
@@ -11403,7 +12121,47 @@
       2393910,
       2390035,
       2388566,
-      2374240
+      2374240,
+      2374235,
+      2370540,
+      2370526,
+      2370522,
+      2370511,
+      2369748,
+      2369715,
+      2369687,
+      2369674,
+      2369677,
+      2361623,
+      2360072,
+      2359530,
+      2359529,
+      2336581,
+      2336580,
+      2330370,
+      2310700,
+      2310696,
+      2295032,
+      2294351,
+      2293706,
+      2277225,
+      2245442,
+      2242684,
+      2242679,
+      2242674,
+      2238787,
+      2238774,
+      2238772,
+      2238771,
+      2238769,
+      2238768,
+      2238767,
+      2234809,
+      2234808,
+      2234806,
+      2234225,
+      2203920,
+      2203918
     ],
     "selected_cids": [
       2537431,
@@ -11655,7 +12413,38 @@
       2396503,
       2393910,
       2390035,
-      2388566
+      2388566,
+      2370540,
+      2370526,
+      2370522,
+      2370511,
+      2369748,
+      2369715,
+      2369674,
+      2369677,
+      2361623,
+      2359530,
+      2359529,
+      2336580,
+      2330370,
+      2310700,
+      2310696,
+      2295032,
+      2277225,
+      2245442,
+      2242684,
+      2242679,
+      2238787,
+      2238774,
+      2238772,
+      2238771,
+      2238769,
+      2238768,
+      2238767,
+      2234809,
+      2234806,
+      2234225,
+      2203918
     ],
     "existing_cids": [
       1994935,
@@ -12391,6 +13180,66 @@
         "pastvu_url": "https://pastvu.com/p/610350",
         "retained_cid": 1347013,
         "reason": "Сходный архитектурный сюжет/ракурс, оставлен более информативный вариант; не обязательно дубль одного негатива."
+      },
+      {
+        "cid": 2369687,
+        "title": "В приморском парке у фонтана \"Стрела\"",
+        "date": "1960",
+        "author": "Виктор Трофимович Лаптев",
+        "source": "https://disk.yandex.ru/a/PzaZyIlG3ZPySY",
+        "pastvu_url": "https://pastvu.com/p/2369687",
+        "reason": "Похожий дальний вид пруда и ресторана; оставлен более выразительный цветной ракурс 2370526.",
+        "retained_cid": 2370526
+      },
+      {
+        "cid": 2360072,
+        "title": "Гагра, вид на санаторий \"Армения\" в те годы, ныне санаторий \"Гагра\"",
+        "date": "1962",
+        "author": "Онищенко",
+        "source": "Личный архив семьи Онищенко",
+        "pastvu_url": "https://pastvu.com/p/2360072",
+        "reason": "Здание вдали и неразличимо, санаторий уже представлен цветным видом 2586160.",
+        "retained_cid": 2586160
+      },
+      {
+        "cid": 2336581,
+        "title": "Санаторий ''Гагры''",
+        "date": "1960–1965",
+        "author": "Не указан",
+        "source": "Фонд Музея архитектуры имени А.В. Щусева. https://goskatalog.ru/portal/#/collections?id=54333378",
+        "pastvu_url": "https://pastvu.com/p/2336581",
+        "reason": "Здание частично скрыто деревьями, выбран более выразительный второй вид 2336580.",
+        "retained_cid": 2336580
+      },
+      {
+        "cid": 2242674,
+        "title": "Санаторий \"Грузия\"",
+        "date": "1964",
+        "author": "Не указан",
+        "source": "Скан негатива из личного архива",
+        "pastvu_url": "https://pastvu.com/p/2242674",
+        "reason": "Похожий вид фасада «Грузии» уже сохранён (2544977).",
+        "retained_cid": 2544977
+      },
+      {
+        "cid": 2234808,
+        "title": "Один из корпусов санатория \"Рица\"",
+        "date": "1961–1962",
+        "author": "Не указан",
+        "source": "Скан негатива из личного архива",
+        "pastvu_url": "https://pastvu.com/p/2234808",
+        "reason": "Та же сторона корпуса «Рицы» и аналогичный период; сохранён более широкий вид 2234806.",
+        "retained_cid": 2234806
+      },
+      {
+        "cid": 2203920,
+        "title": "Санаторий им. XVII партсъезда. Танцплощадка",
+        "date": "1940",
+        "author": "Не указан",
+        "source": "https://meshok.net/item/324039764",
+        "pastvu_url": "https://pastvu.com/p/2203920",
+        "reason": "Одна серия с той же сценой отдыхающих; оставлен более ясный вид танцплощадки 2203918.",
+        "retained_cid": 2203918
       }
     ],
     "excluded": [
@@ -13448,6 +14297,33 @@
         "source": "https://disk.yandex.ru/a/ee3YGtKF3ZPyN7",
         "pastvu_url": "https://pastvu.com/p/2374240",
         "reason": "Преимущественно портрет на фоне пруда, фонтан плохо различим; ссылка сохранена для уточнения."
+      },
+      {
+        "cid": 2374235,
+        "title": "Фонтан «Стрелец» и ресторан \"Гагрипш\"",
+        "date": "1956",
+        "author": "Виктор Трофимович Лаптев",
+        "source": "https://disk.yandex.ru/a/ee3YGtKF3ZPyN7",
+        "pastvu_url": "https://pastvu.com/p/2374235",
+        "reason": "Групповой портрет, фонтан и ресторан плохо видны."
+      },
+      {
+        "cid": 2294351,
+        "title": "Климатобальнеологический реабилитационный центр",
+        "date": "1987",
+        "author": "Б.Соколов",
+        "source": "https://iverieli.nplg.gov.ge/handle/1234/474152",
+        "pastvu_url": "https://pastvu.com/p/2294351",
+        "reason": "Источник Национальной библиотеки Грузии не открылся, условия копирования не уточнены; оставлена ссылка."
+      },
+      {
+        "cid": 2293706,
+        "title": "Дом отдыха \"Архфонд\"",
+        "date": "1983",
+        "author": "И. Чохонелизе",
+        "source": "https://iverieli.nplg.gov.ge/handle/1234/473970",
+        "pastvu_url": "https://pastvu.com/p/2293706",
+        "reason": "Источник Национальной библиотеки Грузии не открылся, условия копирования не уточнены; оставлена ссылка."
       }
     ],
     "other_sources": [
@@ -13457,8 +14333,8 @@
         "reason": "Архивная ссылка, права сохранены за правообладателем, оригинал не загружен."
       }
     ],
-    "status": "Все 369 приоритетных городских CID учтены. Десять партий: 459 полноразмерных кандидатов отмечены, 251 фото. Неприоритетные страницы 1–6 просмотрены визуально, следующая страница 7 из 72.",
-    "next_nonpriority_page": 7,
+    "status": "Все 369 приоритетных городских CID учтены. Одиннадцать партий: 499 полноразмерных кандидатов отмечены, 282 фото. Неприоритетные страницы 1–11 просмотрены визуально, следующая страница 12 из 72.",
+    "next_nonpriority_page": 12,
     "nonpriority_screened_pages": [
       {
         "page": 1,
@@ -14119,6 +14995,613 @@
           },
           {
             "cid": 2374239,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "cids": [
+          2374238,
+          2374235,
+          2374234,
+          2370585,
+          2370584,
+          2370581,
+          2370540,
+          2370539,
+          2370537,
+          2370534,
+          2370531,
+          2370526,
+          2370522,
+          2370519,
+          2370517,
+          2370516,
+          2370515,
+          2370511,
+          2369748,
+          2369723,
+          2369721,
+          2369720,
+          2369715,
+          2369714,
+          2369701,
+          2369699,
+          2369697,
+          2369696,
+          2369692,
+          2369687
+        ],
+        "downloaded_in_batch": [
+          2374235,
+          2370540,
+          2370526,
+          2370522,
+          2370511,
+          2369748,
+          2369715,
+          2369687
+        ],
+        "already_processed": [
+          2374238,
+          2369699
+        ],
+        "screened_out": [
+          {
+            "cid": 2374234,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370585,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370584,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370581,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370539,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370537,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370534,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370531,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370519,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370517,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370516,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2370515,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369723,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369721,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369720,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369714,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369701,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369697,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369696,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369692,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "cids": [
+          2369685,
+          2369684,
+          2369677,
+          2369674,
+          2369671,
+          2369670,
+          2369669,
+          2361623,
+          2360072,
+          2359621,
+          2359532,
+          2359531,
+          2359530,
+          2359529,
+          2359528,
+          2359527,
+          2359526,
+          2359525,
+          2359524,
+          2359523,
+          2359522,
+          2336581,
+          2336580,
+          2336734,
+          2330370,
+          2321522,
+          2310700,
+          2310699,
+          2310697,
+          2310696
+        ],
+        "downloaded_in_batch": [
+          2369677,
+          2369674,
+          2361623,
+          2360072,
+          2359530,
+          2359529,
+          2336581,
+          2336580,
+          2330370,
+          2310700,
+          2310696
+        ],
+        "already_processed": [
+          2369669,
+          2321522
+        ],
+        "screened_out": [
+          {
+            "cid": 2369685,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369684,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369671,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2369670,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359621,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359532,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359531,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359528,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359527,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359526,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359525,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359524,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359523,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2359522,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2336734,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2310699,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2310697,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "cids": [
+          2295032,
+          2294351,
+          2293706,
+          2283836,
+          2281476,
+          2281473,
+          2281472,
+          2281470,
+          2281471,
+          2280901,
+          2277225,
+          2245442,
+          2242686,
+          2242685,
+          2242684,
+          2242683,
+          2242682,
+          2242681,
+          2242680,
+          2242679,
+          2242678,
+          2242677,
+          2242676,
+          2242675,
+          2242674,
+          2238793,
+          2238792,
+          2238791,
+          2238790,
+          2238789
+        ],
+        "downloaded_in_batch": [
+          2295032,
+          2294351,
+          2293706,
+          2277225,
+          2245442,
+          2242684,
+          2242679,
+          2242674
+        ],
+        "already_processed": [
+          2281472,
+          2281471,
+          2280901,
+          2242680,
+          2238792
+        ],
+        "screened_out": [
+          {
+            "cid": 2283836,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2281476,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2281473,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2281470,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242686,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242685,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242683,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242682,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242681,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242678,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242677,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242676,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2242675,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238793,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238791,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238790,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238789,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "cids": [
+          2238788,
+          2238787,
+          2238786,
+          2238785,
+          2238784,
+          2238783,
+          2238782,
+          2238781,
+          2238780,
+          2238779,
+          2238778,
+          2238777,
+          2238776,
+          2238775,
+          2238774,
+          2238773,
+          2238772,
+          2238771,
+          2238770,
+          2238769,
+          2238768,
+          2238767,
+          2237401,
+          2234810,
+          2234809,
+          2234808,
+          2234806,
+          2234236,
+          2234235,
+          2234234
+        ],
+        "downloaded_in_batch": [
+          2238787,
+          2238774,
+          2238772,
+          2238771,
+          2238769,
+          2238768,
+          2238767,
+          2234809,
+          2234808,
+          2234806
+        ],
+        "already_processed": [
+          2238788,
+          2238786,
+          2238785,
+          2238783,
+          2238782,
+          2238781,
+          2238780,
+          2238770,
+          2237401,
+          2234236
+        ],
+        "screened_out": [
+          {
+            "cid": 2238784,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238779,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238778,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238777,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238776,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238775,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2238773,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234810,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234235,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234234,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "cids": [
+          2234233,
+          2234232,
+          2234231,
+          2234230,
+          2234229,
+          2234228,
+          2234227,
+          2234226,
+          2234225,
+          2234221,
+          2234167,
+          2234165,
+          2234164,
+          2234163,
+          2234162,
+          2234161,
+          2234160,
+          2234159,
+          2234158,
+          2234157,
+          2234156,
+          2234155,
+          2234154,
+          2234153,
+          2234152,
+          2234151,
+          2234150,
+          2224466,
+          2203920,
+          2203918
+        ],
+        "downloaded_in_batch": [
+          2234225,
+          2203920,
+          2203918
+        ],
+        "already_processed": [
+          2234167,
+          2234161,
+          2234159,
+          2234158,
+          2234157,
+          2234156,
+          2224466
+        ],
+        "screened_out": [
+          {
+            "cid": 2234233,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234232,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234231,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234230,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234229,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234228,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234227,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234226,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234221,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234165,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234164,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234163,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234162,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234160,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234155,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234154,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234153,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234152,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234151,
+            "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
+          },
+          {
+            "cid": 2234150,
             "reason": "Портрет, общий природный вид, близкая композиция либо менее информативная миниатюра по сравнению с выбранными кадрами."
           }
         ]
