@@ -6,6 +6,20 @@
 
 По [краеведческой реконструкции Гагроведа](https://gagraved.ru/index/proekty-planirovki/0-69), торговый комплекс предусмотрели постановлением Совета Министров Абхазской АССР от 12.05.1966 (в статье приведена репродукция). В начале 1970-х под него снесли прежние здания, включая дом Долидзе; на снимке 1973 видна огороженная площадка. Комплекс открыли к московской Олимпиаде 1980 года и называли универмагом, хотя он объединял торговлю и общественное питание. Кадры 1980–1989 гг. дают разные виды здания, площади и фонтана. Позднейшее состояние не считать нынешним без проверки.
 
+### 1920–1930 — Рынок в Гаграх
+
+[![Рынок в Гаграх (1920–1930)](../images/pastvu/gagra/later/2082199.jpg)](../images/pastvu/gagra/later/2082199.jpg)
+
+Автор: Не указан. Источник: https://dzen.ru/a/Yuam0EYlxCAtGm1g. [Карточка](https://pastvu.com/p/2082199) · [Файл](../images/pastvu/gagra/later/2082199.jpg) · 1200×765.
+
+### 1963 — Площадь Гагарина
+
+[![Площадь Гагарина (1963)](../images/pastvu/gagra/later/2024930.jpg)](../images/pastvu/gagra/later/2024930.jpg)
+
+Автор: неизвестен. Источник: https://zuborobo.livejournal.com/1745716.html. [Карточка](https://pastvu.com/p/2024930) · [Файл](../images/pastvu/gagra/later/2024930.jpg) · 800×515.
+
+Площадь в 1963 году по карточке; название «Гагарина» может быть ретроспективным (время присвоения названия не установлено).
+
 ### 1969 — Фонтан на площади Гагарина
 
 [![Фонтан на площади Гагарина (1969)](../images/pastvu/gagra/later/2597427.jpg)](../images/pastvu/gagra/later/2597427.jpg)
@@ -28,6 +42,12 @@
 
 Вид торгового комплекса с дороги и противоположного склона в период до официального открытия к 1980 году.
 
+### 1979 — Универсам
+
+[![Универсам (1979)](../images/pastvu/gagra/later/2080687.jpg)](../images/pastvu/gagra/later/2080687.jpg)
+
+Автор: Не указан. Источник: https://humus.livejournal.com/3680213.html. [Карточка](https://pastvu.com/p/2080687) · [Файл](../images/pastvu/gagra/later/2080687.jpg) · 1264×843.
+
 ### 1979–1985 — Торговый центр "Жоэквара"
 
 [![Торговый центр "Жоэквара" (1979–1985)](../images/pastvu/gagra/later/1722225.jpg)](../images/pastvu/gagra/later/1722225.jpg)
@@ -39,6 +59,18 @@
 [![Торговый центр "Жоэквара" и санаторий "Чайка" (1980)](../images/pastvu/gagra/later/2537431.png)](../images/pastvu/gagra/later/2537431.png)
 
 Автор: Не указан. Источник: https://gagraved.ucoz.net/publ/gagrinskie_fotoprogulki/globalnyj_razdel/vospominanija_spjashhego_ispolina/2-1-0-53. [Карточка](https://pastvu.com/p/2537431) · [Файл](../images/pastvu/gagra/later/2537431.png) · 917×589.
+
+### 1983 — Вид на Комсомольский парк с ТЦ "Жоэквара"
+
+[![Вид на Комсомольский парк с ТЦ "Жоэквара" (1983)](../images/pastvu/gagra/later/573217.jpg)](../images/pastvu/gagra/later/573217.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573217) · [Файл](../images/pastvu/gagra/later/573217.jpg) · 4522×2990.
+
+### 1983 — Вид с ТЦ "Жоэквара" на мост и проспект Нартаа
+
+[![Вид с ТЦ "Жоэквара" на мост и проспект Нартаа (1983)](../images/pastvu/gagra/later/573219.jpg)](../images/pastvu/gagra/later/573219.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573219) · [Файл](../images/pastvu/gagra/later/573219.jpg) · 4565×2990.
 
 ### 1983 — Гагра, торговый центр "Жоэквара"
 
@@ -52,23 +84,11 @@
 
 Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573257) · [Файл](../images/pastvu/gagra/later/573257.jpg) · 4565×3056.
 
-### 1983 — Вид с ТЦ "Жоэквара" на мост и проспект Нартаа
-
-[![Вид с ТЦ "Жоэквара" на мост и проспект Нартаа (1983)](../images/pastvu/gagra/later/573219.jpg)](../images/pastvu/gagra/later/573219.jpg)
-
-Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573219) · [Файл](../images/pastvu/gagra/later/573219.jpg) · 4565×2990.
-
 ### 1983 — Торговый центр
 
 [![Торговый центр (1983)](../images/pastvu/gagra/later/1058927.jpg)](../images/pastvu/gagra/later/1058927.jpg)
 
 Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058927) · [Файл](../images/pastvu/gagra/later/1058927.jpg) · 900×595.
-
-### 1983 — Вид на Комсомольский парк с ТЦ "Жоэквара"
-
-[![Вид на Комсомольский парк с ТЦ "Жоэквара" (1983)](../images/pastvu/gagra/later/573217.jpg)](../images/pastvu/gagra/later/573217.jpg)
-
-Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573217) · [Файл](../images/pastvu/gagra/later/573217.jpg) · 4522×2990.
 
 ### 1985–1990 — Площадь Гагарина
 

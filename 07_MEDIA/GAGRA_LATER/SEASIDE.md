@@ -46,15 +46,15 @@
 
 ### 1964 — Набережная
 
-[![Набережная (1964)](../images/pastvu/gagra/later/2242684.jpg)](../images/pastvu/gagra/later/2242684.jpg)
-
-Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2242684) · [Файл](../images/pastvu/gagra/later/2242684.jpg) · 3130×2079.
-
-### 1964 — Набережная
-
 [![Набережная (1964)](../images/pastvu/gagra/later/2238774.jpg)](../images/pastvu/gagra/later/2238774.jpg)
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238774) · [Файл](../images/pastvu/gagra/later/2238774.jpg) · 3074×2045.
+
+### 1964 — Набережная
+
+[![Набережная (1964)](../images/pastvu/gagra/later/2242684.jpg)](../images/pastvu/gagra/later/2242684.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2242684) · [Файл](../images/pastvu/gagra/later/2242684.jpg) · 3130×2079.
 
 ### 1964 — Причал
 
@@ -62,11 +62,35 @@
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238769) · [Файл](../images/pastvu/gagra/later/2238769.jpg) · 3376×2194.
 
+### 1965 — Вид с моря
+
+[![Вид с моря (1965)](../images/pastvu/gagra/later/2195593.jpg)](../images/pastvu/gagra/later/2195593.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/2195593) · [Файл](../images/pastvu/gagra/later/2195593.jpg) · 3386×2162.
+
+### 1965 — Пляж Вид с причала
+
+[![Пляж Вид с причала (1965)](../images/pastvu/gagra/later/2195608.jpg)](../images/pastvu/gagra/later/2195608.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/2195608) · [Файл](../images/pastvu/gagra/later/2195608.jpg) · 2833×1933.
+
+### 1966 — Морской вокзал. Причал
+
+[![Морской вокзал. Причал (1966)](../images/pastvu/gagra/later/2042521.jpg)](../images/pastvu/gagra/later/2042521.jpg)
+
+Автор: В.И. Панов. Источник: Набор открыток из личного архива. [Карточка](https://pastvu.com/p/2042521) · [Файл](../images/pastvu/gagra/later/2042521.jpg) · 3000×1591.
+
 ### 1968 — Гагра, вид на пляж с причала
 
 [![Гагра, вид на пляж с причала (1968)](../images/pastvu/gagra/later/2598067.jpg)](../images/pastvu/gagra/later/2598067.jpg)
 
 Автор: А. Лобов. Источник: https://www.facebook.com/photo?fbid=959367363269081&set=pcb.959367403269077. [Карточка](https://pastvu.com/p/2598067) · [Файл](../images/pastvu/gagra/later/2598067.jpg) · 2000×1320.
+
+### 1969 — Вид с причала
+
+[![Вид с причала (1969)](../images/pastvu/gagra/later/2033529.jpg)](../images/pastvu/gagra/later/2033529.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2033529) · [Файл](../images/pastvu/gagra/later/2033529.jpg) · 3235×2197.
 
 ### 1969 — Панорама пляжа Гагры
 
@@ -76,14 +100,6 @@
 
 Оригинальное название: Panorama of a beach in Gagra.
 
-### 1971 — Набережная Гагры
-
-[![Набережная Гагры (1971)](../images/pastvu/gagra/later/2596455.jpg)](../images/pastvu/gagra/later/2596455.jpg)
-
-Автор: G. Kostenko. Источник: https://sputnikmediabank.com/media/444594.html https://abbv.ru/upload/iblock/bf4/ki0j5hdd1sh7100567kuiupelfie276a.jpg. [Карточка](https://pastvu.com/p/2596455) · [Файл](../images/pastvu/gagra/later/2596455.jpg) · 1920×1105.
-
-Оригинальное название: Embankment in Gagra.
-
 ### 1971 — Вид на Гагру
 
 [![Вид на Гагру (1971)](../images/pastvu/gagra/later/2596164.jpg)](../images/pastvu/gagra/later/2596164.jpg)
@@ -91,6 +107,14 @@
 Автор: I. Gridin. Источник: https://sputnikmediabank.com/media/55498.html. [Карточка](https://pastvu.com/p/2596164) · [Файл](../images/pastvu/gagra/later/2596164.jpg) · 1400×938.
 
 Оригинальное название: A Gagra view.
+
+### 1971 — Набережная Гагры
+
+[![Набережная Гагры (1971)](../images/pastvu/gagra/later/2596455.jpg)](../images/pastvu/gagra/later/2596455.jpg)
+
+Автор: G. Kostenko. Источник: https://sputnikmediabank.com/media/444594.html https://abbv.ru/upload/iblock/bf4/ki0j5hdd1sh7100567kuiupelfie276a.jpg. [Карточка](https://pastvu.com/p/2596455) · [Файл](../images/pastvu/gagra/later/2596455.jpg) · 1920×1105.
+
+Оригинальное название: Embankment in Gagra.
 
 ### 1986 — Черноморское побережье Абхазии
 
