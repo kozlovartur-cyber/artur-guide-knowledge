@@ -718,3 +718,155 @@
 Автор: неизвестен. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059475) · [Файл](../images/pastvu/gagra/later/1059475.jpg) · 4661×3367.
 
 Дополнительные карточки только ссылками до уточнения прав: [1058704 — дом отдыха «Чай-Грузия», 1940](https://pastvu.com/p/1058704), [НБ Грузии](http://dspace.nplg.gov.ge/handle/1234/284079); [1044141 — курорт «Гагры», 1930–1939](https://pastvu.com/p/1044141), [НБ Грузии](http://dspace.nplg.gov.ge/handle/1234/308409).
+
+### 1923–1929 — Гагры. Санаторий имени Воровского
+
+[![Гагры. Санаторий имени Воровского (1923–1929)](../images/pastvu/gagra/later/1003098.jpg)](../images/pastvu/gagra/later/1003098.jpg)
+
+Автор: неизвестен. Источник: https://auction.ru/offer/gagry_1920_e_sanatorij_imeni_vorovskogo_fotootkrytka-i92926961261017.html. [Карточка](https://pastvu.com/p/1003098) · [Файл](../images/pastvu/gagra/later/1003098.jpg) · 853×560.
+
+### 1928 — Гагры. Санаторий имени Рыкова
+
+[![Гагры. Санаторий имени Рыкова (1928)](../images/pastvu/gagra/later/950550.jpg)](../images/pastvu/gagra/later/950550.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка](https://pastvu.com/p/950550) · [Файл](../images/pastvu/gagra/later/950550.jpg) · 479×728.
+
+### 1930–1940 — Гагры. Дом отдыха наркомфина и ВЦСПС
+
+[![Гагры. Дом отдыха наркомфина и ВЦСПС (1930–1940)](../images/pastvu/gagra/later/950518.jpg)](../images/pastvu/gagra/later/950518.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/raznye_sudby_rogatykh_domov_i_dom_otdykha_nkps/2-1-0-72. [Карточка](https://pastvu.com/p/950518) · [Файл](../images/pastvu/gagra/later/950518.jpg) · 862×579.
+
+### 1937 — Санаторий имени В.В. Воровского
+
+[![Санаторий имени В.В. Воровского (1937)](../images/pastvu/gagra/later/950556.jpg)](../images/pastvu/gagra/later/950556.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка](https://pastvu.com/p/950556) · [Файл](../images/pastvu/gagra/later/950556.jpg) · 1024×678.
+
+### 1950–1959 — Гагра. Санаторий "Чай Грузия"
+
+[![Гагра. Санаторий "Чай Грузия" (1950–1959)](../images/pastvu/gagra/later/1003025.jpg)](../images/pastvu/gagra/later/1003025.jpg)
+
+Автор: неизвестен. Источник: https://auction.ru/offer/gagra_sanatorij_chaj_gruzija_fotootkrytka_1144-i42792015108061.html#1. [Карточка](https://pastvu.com/p/1003025) · [Файл](../images/pastvu/gagra/later/1003025.jpg) · 490×730.
+
+### 1950–1957 — Санаторий "Сакартвело" ("Грузия")
+
+[![Санаторий "Сакартвело" ("Грузия") (1950–1957)](../images/pastvu/gagra/later/995261.jpg)](../images/pastvu/gagra/later/995261.jpg)
+
+Автор: Не указан. Источник: https://starina.ru/pic.php?id=121380501. [Карточка](https://pastvu.com/p/995261) · [Файл](../images/pastvu/gagra/later/995261.jpg) · 722×531.
+
+### 1950–1959 — Гагра. Санаторий имени 17 партсъезда
+
+[![Гагра. Санаторий имени 17 партсъезда (1950–1959)](../images/pastvu/gagra/later/992935.jpg)](../images/pastvu/gagra/later/992935.jpg)
+
+Автор: А. Цыбин. Источник: https://starina.ru/item/64307545. [Карточка](https://pastvu.com/p/992935) · [Файл](../images/pastvu/gagra/later/992935.jpg) · 1576×1040.
+
+### 1952 — Гагра. Санаторий «Морфлота»
+
+[![Гагра. Санаторий «Морфлота» (1952)](../images/pastvu/gagra/later/1003106.jpg)](../images/pastvu/gagra/later/1003106.jpg)
+
+Автор: Г. Размадзе. Источник: https://auction.ru/offer/6505_otkrytka_gagra_sanatorij_morflota-i119073346904372.html. [Карточка](https://pastvu.com/p/1003106) · [Файл](../images/pastvu/gagra/later/1003106.jpg) · 499×759.
+
+### 1952 — Гагра. Санаторий XVII партсъезда
+
+[![Гагра. Санаторий XVII партсъезда (1952)](../images/pastvu/gagra/later/1003052.jpg)](../images/pastvu/gagra/later/1003052.jpg)
+
+Автор: Э. Чваерихин. Источник: https://auction.ru/offer/gagra_sanatorij_xvii_partsezda-i109813318515912.html. [Карточка](https://pastvu.com/p/1003052) · [Файл](../images/pastvu/gagra/later/1003052.jpg) · 480×722.
+
+### 1953 — Гагра. Санаторий им. Челюскинцев
+
+[![Гагра. Санаторий им. Челюскинцев (1953)](../images/pastvu/gagra/later/1002991.jpg)](../images/pastvu/gagra/later/1002991.jpg)
+
+Автор: неизвестен. Источник: https://auction.ru/offer/11128_otkrytka_kavkaz_abkhazija_gagry_sanatorij_im_cheljuskincev-i126591625783997.html. [Карточка](https://pastvu.com/p/1002991) · [Файл](../images/pastvu/gagra/later/1002991.jpg) · 709×489.
+
+### 1954 — Гагры. Санаторий МПС
+
+[![Гагры. Санаторий МПС (1954)](../images/pastvu/gagra/later/950526.jpg)](../images/pastvu/gagra/later/950526.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/raznye_sudby_rogatykh_domov_i_dom_otdykha_nkps/2-1-0-72. [Карточка](https://pastvu.com/p/950526) · [Файл](../images/pastvu/gagra/later/950526.jpg) · 1024×629.
+
+### 1955 — Гагра. Санаторий ВЦСПС
+
+[![Гагра. Санаторий ВЦСПС (1955)](../images/pastvu/gagra/later/1007276.jpg)](../images/pastvu/gagra/later/1007276.jpg)
+
+Автор: неизвестен. Источник: https://auction.ru/offer/otkrytka_gagra_sanatorij_vcsps_sssr_1955_god-i129009663783813.html. [Карточка](https://pastvu.com/p/1007276) · [Файл](../images/pastvu/gagra/later/1007276.jpg) · 425×718.
+
+### 1958 — Санаторий имени В.В. Воровского
+
+[![Санаторий имени В.В. Воровского (1958)](../images/pastvu/gagra/later/950557.jpg)](../images/pastvu/gagra/later/950557.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80. [Карточка](https://pastvu.com/p/950557) · [Файл](../images/pastvu/gagra/later/950557.jpg) · 995×1048.
+
+### 1959 — Гагра. Санаторий имени Челюскинцев
+
+[![Гагра. Санаторий имени Челюскинцев (1959)](../images/pastvu/gagra/later/1002938.jpg)](../images/pastvu/gagra/later/1002938.jpg)
+
+Автор: Ю. Меснянкин. Источник: https://auction.ru/offer/gagra_sanatorij_im_cheljuskincev_1959_a016_redkaja_rrr-i113033274173852.html#1. [Карточка](https://pastvu.com/p/1002938) · [Файл](../images/pastvu/gagra/later/1002938.jpg) · 845×596.
+
+### 1960–1963 — Здание Гагрской туристской базы
+
+[![Здание Гагрской туристской базы (1960–1963)](../images/pastvu/gagra/later/995288.jpg)](../images/pastvu/gagra/later/995288.jpg)
+
+Автор: Не указан. Источник: https://pics.meshok.net/pics7/121380501.jpg. [Карточка](https://pastvu.com/p/995288) · [Файл](../images/pastvu/gagra/later/995288.jpg) · 586×804.
+
+### 1960–1963 — Один из корпусов санатория "Рица"
+
+[![Один из корпусов санатория "Рица" (1960–1963)](../images/pastvu/gagra/later/995293.jpg)](../images/pastvu/gagra/later/995293.jpg)
+
+Автор: Не указан. Источник: https://pics.meshok.net/pics8/121380501.jpg. [Карточка](https://pastvu.com/p/995293) · [Файл](../images/pastvu/gagra/later/995293.jpg) · 521×801.
+
+### 1965 — Гагра. Дом отдыха "Чайка"
+
+[![Гагра. Дом отдыха "Чайка" (1965)](../images/pastvu/gagra/later/1005925.jpg)](../images/pastvu/gagra/later/1005925.jpg)
+
+Автор: неизвестен. Источник: https://yadi.sk/a/i3oANwyy3VsrCv. [Карточка](https://pastvu.com/p/1005925) · [Файл](../images/pastvu/gagra/later/1005925.jpg) · 1281×2013.
+
+### 1978–1983 — Гагры. Маяк
+
+[![Гагры. Маяк (1978–1983)](../images/pastvu/gagra/later/949975.jpg)](../images/pastvu/gagra/later/949975.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/dvorec_ego_imperatorskogo_vysochestva/2-1-0-84. [Карточка](https://pastvu.com/p/949975) · [Файл](../images/pastvu/gagra/later/949975.jpg) · 800×547.
+
+Подпись «Маяк» в карточке относится к комплексу здравницы по краеведческому источнику, а не утверждает, что на фото навигационный маяк.
+
+### 1984 — Гостиница "Временная" ("Гагрипш") в Гагре
+
+[![Гостиница "Временная" ("Гагрипш") в Гагре (1984)](../images/pastvu/gagra/later/1000625.jpg)](../images/pastvu/gagra/later/1000625.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000625) · [Файл](../images/pastvu/gagra/later/1000625.jpg) · 1096×1689.
+
+Показаны детали деревянной гостиницы «Временная», а не фасад ресторана с часами.
+
+### 1984 — Гостиница "Временная" ("Гагрипш") в Гагре
+
+[![Гостиница "Временная" ("Гагрипш") в Гагре (1984)](../images/pastvu/gagra/later/1000620.jpg)](../images/pastvu/gagra/later/1000620.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000620) · [Файл](../images/pastvu/gagra/later/1000620.jpg) · 1677×1073.
+
+Показаны детали деревянной гостиницы «Временная», а не фасад ресторана с часами.
+
+### 1984 — Гостиница "Временная" ("Гагрипш") в Гагре
+
+[![Гостиница "Временная" ("Гагрипш") в Гагре (1984)](../images/pastvu/gagra/later/1000618.jpg)](../images/pastvu/gagra/later/1000618.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000618) · [Файл](../images/pastvu/gagra/later/1000618.jpg) · 1685×1050.
+
+Показаны детали деревянной гостиницы «Временная», а не фасад ресторана с часами.
+
+### 1984 — Курортная поликлиника на набережной в Гагре
+
+[![Курортная поликлиника на набережной в Гагре (1984)](../images/pastvu/gagra/later/1000616.jpg)](../images/pastvu/gagra/later/1000616.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000616) · [Файл](../images/pastvu/gagra/later/1000616.jpg) · 1670×1088.
+
+### 1984 — Гагра. Гостиница "Абхазия"
+
+[![Гагра. Гостиница "Абхазия" (1984)](../images/pastvu/gagra/later/995203.jpg)](../images/pastvu/gagra/later/995203.jpg)
+
+Автор: В. Панов. Источник: https://starina.ru/item/141392066_1984. [Карточка](https://pastvu.com/p/995203) · [Файл](../images/pastvu/gagra/later/995203.jpg) · 1603×1166.
+
+### Исторические названия: «Новая», Воровского и дом отдыха железнодорожников
+
+Краеведческое исследование [«Старая „Новая“» (2015)](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80) связывает гостиницу с ранним железобетонным строительством А. Я. Дубова в 1903–1904 гг. По реконструкции автора, к началу 1905 года шесть этажей были отделаны, первые 37 номеров готовы к приёму гостей; номера имели телефоны и балконы, здание отапливалось паром. Нумерация номеров обеих гостиниц была общей. Это изложение местного исследования, проектную и ведомственную документацию отдельно не проверяли.
+
+По [исследованию «Дом отдыха НКПС» (2013)](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/raznye_sudby_rogatykh_domov_i_dom_otdykha_nkps/2-1-0-72), неоготический особняк над «Гагрипшем» использовался как дом отдыха Наркомфина в 1933-м, позднее железнодорожная здравница, а в 1956-м вошёл в состав «Скалы»; автор связывает переход к лечебному профилю корпуса с открытием нового здания после 1972 года. Первоначальный владелец и версия о железнодорожной больнице документально не установлены.

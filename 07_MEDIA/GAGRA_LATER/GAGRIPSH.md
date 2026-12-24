@@ -176,3 +176,17 @@
 [![Лестница к Гагрипшу (1979)](../images/pastvu/gagra/later/1058326.jpg)](../images/pastvu/gagra/later/1058326.jpg)
 
 Автор: неизвестен. Источник: скан слайда из личного собрания. [Карточка](https://pastvu.com/p/1058326) · [Файл](../images/pastvu/gagra/later/1058326.jpg) · 4036×2754.
+
+### 1925–1929 — Возле ресторана "Гагрипш"
+
+[![Возле ресторана "Гагрипш" (1925–1929)](../images/pastvu/gagra/later/1011070.png)](../images/pastvu/gagra/later/1011070.png)
+
+Автор: неизвестен. Источник: http://andcvet.narod.ru/Kutais/04/sam.html. [Карточка](https://pastvu.com/p/1011070) · [Файл](../images/pastvu/gagra/later/1011070.png) · 1024×678.
+
+### 1946 — Панорама
+
+[![Панорама (1946)](../images/pastvu/gagra/later/949923.jpg)](../images/pastvu/gagra/later/949923.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949923) · [Файл](../images/pastvu/gagra/later/949923.jpg) · 975×688.
+
+[Карточка 1025394](https://pastvu.com/p/1025394), 1955, М. Альперт и Г. Петрусов: [источник НБ Грузии](http://dspace.nplg.gov.ge/handle/1234/73231), файл не скопирован до уточнения прав; исходная подпись ошибочно или условно называет вид ресторана гостиницей.

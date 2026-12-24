@@ -372,3 +372,57 @@
 [![Морской причал (1989)](../images/pastvu/gagra/later/1059235.jpg)](../images/pastvu/gagra/later/1059235.jpg)
 
 Автор: В. Кауров. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059235) · [Файл](../images/pastvu/gagra/later/1059235.jpg) · 3309×4770.
+
+### 1935 — Гагры. С пристани
+
+[![Гагры. С пристани (1935)](../images/pastvu/gagra/later/1005945.jpg)](../images/pastvu/gagra/later/1005945.jpg)
+
+Автор: неизвестен. Источник: https://batal.livejournal.com/990554.html. [Карточка](https://pastvu.com/p/1005945) · [Файл](../images/pastvu/gagra/later/1005945.jpg) · 800×590.
+
+### 1956–1960 — Прогулка на лодке
+
+[![Прогулка на лодке (1956–1960)](../images/pastvu/gagra/later/960868.jpg)](../images/pastvu/gagra/later/960868.jpg)
+
+Автор: неизвестен. Источник: скан фотографии из личного собрания. [Карточка](https://pastvu.com/p/960868) · [Файл](../images/pastvu/gagra/later/960868.jpg) · 4018×2484.
+
+### 1962 — Гагры. С пристани
+
+[![Гагры. С пристани (1962)](../images/pastvu/gagra/later/1005949.jpg)](../images/pastvu/gagra/later/1005949.jpg)
+
+Автор: неизвестен. Источник: https://batal.livejournal.com/990554.html. [Карточка](https://pastvu.com/p/1005949) · [Файл](../images/pastvu/gagra/later/1005949.jpg) · 872×622.
+
+### 1970–1979 — Гагры. С пристани
+
+[![Гагры. С пристани (1970–1979)](../images/pastvu/gagra/later/1005955.jpg)](../images/pastvu/gagra/later/1005955.jpg)
+
+Автор: неизвестен. Источник: https://batal.livejournal.com/990554.html. [Карточка](https://pastvu.com/p/1005955) · [Файл](../images/pastvu/gagra/later/1005955.jpg) · 700×498.
+
+### 1970–1980 — Пляж в Гагре
+
+[![Пляж в Гагре (1970–1980)](../images/pastvu/gagra/later/980019.jpg)](../images/pastvu/gagra/later/980019.jpg)
+
+Автор: Николай Мохирев. Источник: https://ok.ru/profile/569170100739/album/557002526723/557471533571. [Карточка](https://pastvu.com/p/980019) · [Файл](../images/pastvu/gagra/later/980019.jpg) · 1024×662.
+
+### 1979 — Гагра. Курортный пляж
+
+[![Гагра. Курортный пляж (1979)](../images/pastvu/gagra/later/994181.jpg)](../images/pastvu/gagra/later/994181.jpg)
+
+Автор: А. Богданов. Источник: https://starina.ru/item/43358023. [Карточка](https://pastvu.com/p/994181) · [Файл](../images/pastvu/gagra/later/994181.jpg) · 1664×1204.
+
+### 1980–1981 — Гагра. Набережная
+
+[![Гагра. Набережная (1980–1981)](../images/pastvu/gagra/later/994185.jpg)](../images/pastvu/gagra/later/994185.jpg)
+
+Автор: неизвестен. Источник: https://starina.ru/item/26664127. [Карточка](https://pastvu.com/p/994185) · [Файл](../images/pastvu/gagra/later/994185.jpg) · 909×652.
+
+### 1984 — Набережная в Гагре. Слева курортная поликлиника
+
+[![Набережная в Гагре. Слева курортная поликлиника (1984)](../images/pastvu/gagra/later/1000613.jpg)](../images/pastvu/gagra/later/1000613.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000613) · [Файл](../images/pastvu/gagra/later/1000613.jpg) · 1673×1097.
+
+### 1984 — Набережная в Гагре
+
+[![Набережная в Гагре (1984)](../images/pastvu/gagra/later/1000610.jpg)](../images/pastvu/gagra/later/1000610.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000610) · [Файл](../images/pastvu/gagra/later/1000610.jpg) · 1669×1099.

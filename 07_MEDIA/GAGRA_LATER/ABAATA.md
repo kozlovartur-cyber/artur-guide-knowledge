@@ -61,3 +61,9 @@
 [![Храм святого Ипатия в крепости Абаата (1978)](../images/pastvu/gagra/later/1125036.jpg)](../images/pastvu/gagra/later/1125036.jpg)
 
 Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1125036) · [Файл](../images/pastvu/gagra/later/1125036.jpg) · 4138×2630.
+
+### 1984 — Церковь Святого Ипатия в Гагре
+
+[![Церковь Святого Ипатия в Гагре (1984)](../images/pastvu/gagra/later/1000592.jpg)](../images/pastvu/gagra/later/1000592.jpg)
+
+Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/192326.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000592) · [Файл](../images/pastvu/gagra/later/1000592.jpg) · 1682×1056.

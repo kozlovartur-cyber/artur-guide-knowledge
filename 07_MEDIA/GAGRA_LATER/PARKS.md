@@ -456,3 +456,15 @@
 [![Комсомольский парк (1987)](../images/pastvu/gagra/later/1059516.jpg)](../images/pastvu/gagra/later/1059516.jpg)
 
 Автор: В. Панов. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059516) · [Файл](../images/pastvu/gagra/later/1059516.jpg) · 4643×3386.
+
+### 1982 — Гагра. В Комсомольском парке
+
+[![Гагра. В Комсомольском парке (1982)](../images/pastvu/gagra/later/994409.jpg)](../images/pastvu/gagra/later/994409.jpg)
+
+Автор: А. Клюев. Источник: https://starina.ru/item/39165904_38_9. [Карточка](https://pastvu.com/p/994409) · [Файл](../images/pastvu/gagra/later/994409.jpg) · 864×1249.
+
+### 1985 — Гагра. Парк
+
+[![Гагра. Парк (1985)](../images/pastvu/gagra/later/993603.jpg)](../images/pastvu/gagra/later/993603.jpg)
+
+Автор: Г. Костенко. Источник: https://starina.ru/item/84973006. [Карточка](https://pastvu.com/p/993603) · [Файл](../images/pastvu/gagra/later/993603.jpg) · 1827×1325.

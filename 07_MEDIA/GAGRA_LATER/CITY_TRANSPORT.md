@@ -862,3 +862,57 @@
 [![Канатная дорога (1983)](../images/pastvu/gagra/later/1058949.jpg)](../images/pastvu/gagra/later/1058949.jpg)
 
 Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058949) · [Файл](../images/pastvu/gagra/later/1058949.jpg) · 900×596.
+
+### 1920–1929 — Гагры. Дорога на нагорье
+
+[![Гагры. Дорога на нагорье (1920–1929)](../images/pastvu/gagra/later/949933.jpg)](../images/pastvu/gagra/later/949933.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949933) · [Файл](../images/pastvu/gagra/later/949933.jpg) · 706×502.
+
+### 1923–1930 — Гагрский исполнительный комитет
+
+[![Гагрский исполнительный комитет (1923–1930)](../images/pastvu/gagra/later/950913.jpg)](../images/pastvu/gagra/later/950913.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/raznye_sudby_rogatykh_domov_iii_gagrinskij_uezdnyj_ispolnitelnyj_komitet/2-1-0-75. [Карточка](https://pastvu.com/p/950913) · [Файл](../images/pastvu/gagra/later/950913.jpg) · 800×567.
+
+### 1967 — Абхазия
+
+[![Абхазия (1967)](../images/pastvu/gagra/later/966980.jpg)](../images/pastvu/gagra/later/966980.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/966980) · [Файл](../images/pastvu/gagra/later/966980.jpg) · 4294×2863.
+
+### 1967 — Проспект Руставели
+
+[![Проспект Руставели (1967)](../images/pastvu/gagra/later/966978.jpg)](../images/pastvu/gagra/later/966978.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/966978) · [Файл](../images/pastvu/gagra/later/966978.jpg) · 3673×2688.
+
+### 1975–1980 — Морвокзал
+
+[![Морвокзал (1975–1980)](../images/pastvu/gagra/later/981710.jpg)](../images/pastvu/gagra/later/981710.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/981710) · [Файл](../images/pastvu/gagra/later/981710.jpg) · 2762×4213.
+
+Сюжет с медведями у морвокзала по архивной фотографии; обстоятельства съёмки неизвестны.
+
+### 1980–1990 — Гагра. Павильон
+
+[![Гагра. Павильон (1980–1990)](../images/pastvu/gagra/later/950146.jpg)](../images/pastvu/gagra/later/950146.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/chernomorskaja_zheleznaja_doroga_ehpopeja_velikogo_stroitelstva_chast_iv/2-1-0-71. [Карточка](https://pastvu.com/p/950146) · [Файл](../images/pastvu/gagra/later/950146.jpg) · 911×500.
+
+### 1982 — Гагра. Автобусная остановка
+
+[![Гагра. Автобусная остановка (1982)](../images/pastvu/gagra/later/994410.jpg)](../images/pastvu/gagra/later/994410.jpg)
+
+Автор: А. Клюев. Источник: https://starina.ru/item/39165905_38_9. [Карточка](https://pastvu.com/p/994410) · [Файл](../images/pastvu/gagra/later/994410.jpg) · 1215×891.
+
+### 1983 — Гагры. С пристани
+
+[![Гагры. С пристани (1983)](../images/pastvu/gagra/later/1005972.jpg)](../images/pastvu/gagra/later/1005972.jpg)
+
+Автор: неизвестен. Источник: https://batal.livejournal.com/990554.html. [Карточка](https://pastvu.com/p/1005972) · [Файл](../images/pastvu/gagra/later/1005972.jpg) · 4565×3001.
+
+### Уездный исполком: разные исторические адреса
+
+В [реконструкции Гагроведа 2014 года](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/raznye_sudby_rogatykh_domov_iii_gagrinskij_uezdnyj_ispolnitelnyj_komitet/2-1-0-75) здание на снимке 950913 опознано жителями района возле начала Гагрипшского ущелья, у дорожного поворота к тоннелю. Это не следует автоматически отождествлять с помещением исполкома 1918 года: автор приводит Пачулиа (1971), где тот связан с другой постройкой комплекса Абаата. Даты смены адресов и нынешняя доступность не проверены.
