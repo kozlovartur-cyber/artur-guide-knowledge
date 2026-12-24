@@ -78,3 +78,9 @@
 
 Автор: Гельфер М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201041) · [Файл](../images/pastvu/gagra/later/1201041.jpg) · 1417×1330.
 
+### 1989 — Кинотеатр "Гагра"
+
+[![Кинотеатр "Гагра" (1989)](../images/pastvu/gagra/later/1059470.jpg)](../images/pastvu/gagra/later/1059470.jpg)
+
+Автор: неизвестен. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059470) · [Файл](../images/pastvu/gagra/later/1059470.jpg) · 4679×3405.
+
