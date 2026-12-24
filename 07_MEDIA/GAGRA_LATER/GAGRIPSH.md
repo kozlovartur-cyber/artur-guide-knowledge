@@ -131,3 +131,18 @@
 Автор: Shidlovskiy. Источник: https://sputnikmediabank.com/media/448326.html. [Карточка](https://pastvu.com/p/2603471) · [Файл](../images/pastvu/gagra/later/2603471.jpg) · 1000×1023.
 
 Оригинальное название: The Gagripsh Restaurant.
+
+
+## Дополнение: 24 декабря 2026 года
+
+### 1959 — Ресторан «Гагрипш», вид от фонтана «Стрелец»
+
+[![Ресторан «Гагрипш», вид от фонтана «Стрелец» (1959)](../images/pastvu/gagra/later/1819257.png)](../images/pastvu/gagra/later/1819257.png)
+
+Автор: Не указан. Источник: частный архив. [Карточка](https://pastvu.com/p/1819257) · [Файл](../images/pastvu/gagra/later/1819257.png) · 1578×2366.
+
+### 1960–1963 — У ресторана «Гагрипш»
+
+[![У ресторана «Гагрипш» (1960–1963)](../images/pastvu/gagra/later/1886751.jpg)](../images/pastvu/gagra/later/1886751.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1886751) · [Файл](../images/pastvu/gagra/later/1886751.jpg) · 2203×3477.

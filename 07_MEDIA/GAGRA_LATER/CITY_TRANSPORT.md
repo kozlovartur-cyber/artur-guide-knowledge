@@ -353,3 +353,78 @@
 [![Станция на мосту в Гагре (1998–2000)](../images/pastvu/gagra/later/2396503.jpg)](../images/pastvu/gagra/later/2396503.jpg)
 
 Автор: Денис Т. Источник: личный архив. [Карточка](https://pastvu.com/p/2396503) · [Файл](../images/pastvu/gagra/later/2396503.jpg) · 1600×1228.
+
+
+## Дополнение: 24 декабря 2026 года
+
+### 1934–1935 — Экскурсия в Гагре на открытом курортном автобусе Грузавтотреста
+
+[![Экскурсия в Гагре на открытом курортном автобусе Грузавтотреста (1934–1935)](../images/pastvu/gagra/later/1855994.jpg)](../images/pastvu/gagra/later/1855994.jpg)
+
+Автор: Не указан. Источник: http://www.autoade.ru/wp-content/uploads/2016/02/00-47-ABHAZIYA.jpg. [Карточка](https://pastvu.com/p/1855994) · [Файл](../images/pastvu/gagra/later/1855994.jpg) · 1800×1260.
+
+### 1960–1963 — Курортный проспект
+
+[![Курортный проспект (1960–1963)](../images/pastvu/gagra/later/1886754.jpg)](../images/pastvu/gagra/later/1886754.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1886754) · [Файл](../images/pastvu/gagra/later/1886754.jpg) · 3044×2065.
+
+### 1970–1971 — У Трех бочек. Гагра
+
+[![У Трех бочек. Гагра (1970–1971)](../images/pastvu/gagra/later/1875695.jpg)](../images/pastvu/gagra/later/1875695.jpg)
+
+Автор: Виктор Лавров. Источник: Скан с негатива. Личный архив.. [Карточка](https://pastvu.com/p/1875695) · [Файл](../images/pastvu/gagra/later/1875695.jpg) · 1103×1718.
+
+### 1979 — Гагрская музыкальная школа
+
+[![Гагрская музыкальная школа (1979)](../images/pastvu/gagra/later/1883355.png)](../images/pastvu/gagra/later/1883355.png)
+
+Автор: Неизвестный. Источник: https://dzen.ru/a/Y63GgQh0w3XmqksX. [Карточка](https://pastvu.com/p/1883355) · [Файл](../images/pastvu/gagra/later/1883355.png) · 910×699.
+
+### 1984–1986 — Ил-18
+
+[![Ил-18 (1984–1986)](../images/pastvu/gagra/later/1873413.jpg)](../images/pastvu/gagra/later/1873413.jpg)
+
+Автор: Виктор Лавров. Источник: скан с негатива из личного архива. [Карточка](https://pastvu.com/p/1873413) · [Файл](../images/pastvu/gagra/later/1873413.jpg) · 1687×1116.
+
+### 1993–1995 — Гагра. Остановка «Павильон»
+
+[![Гагра. Остановка «Павильон» (1993–1995)](../images/pastvu/gagra/later/1875472.jpg)](../images/pastvu/gagra/later/1875472.jpg)
+
+Автор: Галина Парцикян. Источник: Скан фотографии из личного архива.. [Карточка](https://pastvu.com/p/1875472) · [Файл](../images/pastvu/gagra/later/1875472.jpg) · 5296×3624.
+
+### 1993–1995 — Почтовый дом
+
+[![Почтовый дом (1993–1995)](../images/pastvu/gagra/later/1875450.jpg)](../images/pastvu/gagra/later/1875450.jpg)
+
+Автор: Галина Парцикян. Источник: Скан фотографии из личного архива. [Карточка](https://pastvu.com/p/1875450) · [Файл](../images/pastvu/gagra/later/1875450.jpg) · 5204×3598.
+
+### 1993–1999 — Сгоревший бар «Каравелла»
+
+[![Сгоревший бар «Каравелла» (1993–1999)](../images/pastvu/gagra/later/1875443.jpg)](../images/pastvu/gagra/later/1875443.jpg)
+
+Автор: Галина Парцикян. Источник: Скан фотографии из личного архива. [Карточка](https://pastvu.com/p/1875443) · [Файл](../images/pastvu/gagra/later/1875443.jpg) · 5201×3467.
+
+### 1999 — Проспект Нартаа
+
+[![Проспект Нартаа (1999)](../images/pastvu/gagra/later/1808412.jpg)](../images/pastvu/gagra/later/1808412.jpg)
+
+Автор: Не указан. Источник: Скан негатива семейного архива. [Карточка](https://pastvu.com/p/1808412) · [Файл](../images/pastvu/gagra/later/1808412.jpg) · 859×615.
+
+### 2000 — У винного магазина на проспекте Нартаа
+
+[![У винного магазина на проспекте Нартаа (2000)](../images/pastvu/gagra/later/1821102.jpg)](../images/pastvu/gagra/later/1821102.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/1821102) · [Файл](../images/pastvu/gagra/later/1821102.jpg) · 7037×4587.
+
+### 2000 — Фонтаны у здания банка на улице Демерджипа
+
+[![Фонтаны у здания банка на улице Демерджипа (2000)](../images/pastvu/gagra/later/1820636.jpg)](../images/pastvu/gagra/later/1820636.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/1820636) · [Файл](../images/pastvu/gagra/later/1820636.jpg) · 7062×4806.
+
+### 2000 — Вид на начало улицы Демерджипа
+
+[![Вид на начало улицы Демерджипа (2000)](../images/pastvu/gagra/later/1820408.jpg)](../images/pastvu/gagra/later/1820408.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/1820408) · [Файл](../images/pastvu/gagra/later/1820408.jpg) · 7002×4726.
