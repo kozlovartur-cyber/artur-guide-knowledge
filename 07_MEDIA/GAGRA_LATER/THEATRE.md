@@ -10,13 +10,11 @@
 
 Автор: И.Панов. Источник: Почтовая карточка СССР 1941 год. [Карточка](https://pastvu.com/p/1073900) · [Файл](../images/pastvu/gagra/later/1073900.webp) · 4857×3127 · копия WebP без потерь.
 
-
 ### 1955–1960 — Летний театр
 
 [![Летний театр (1955–1960)](../images/pastvu/gagra/later/624343.jpg)](../images/pastvu/gagra/later/624343.jpg)
 
 Автор: неизвестен. Источник: скан фотографии из личного собрания. [Карточка](https://pastvu.com/p/624343) · [Файл](../images/pastvu/gagra/later/624343.jpg) · 5451×3708.
-
 
 ### 1961–1962 — Кинотеатр "Гагра"
 
@@ -24,6 +22,19 @@
 
 Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/2234167) · [Файл](../images/pastvu/gagra/later/2234167.jpg) · 3357×2203.
 
+### 1961 — У входа в летний кинотеатр клуба "Медик"
+
+[![У входа в летний кинотеатр клуба "Медик" (1961)](../images/pastvu/gagra/later/414832.jpg)](../images/pastvu/gagra/later/414832.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/vad-velichko/album/172423. [Карточка](https://pastvu.com/p/414832) · [Файл](../images/pastvu/gagra/later/414832.jpg) · 859×576.
+
+Летний кинотеатр клуба «Медик» — не то же здание, что Летний театр Приморского парка.
+
+### 1962 — Зимний (кино)театр
+
+[![Зимний (кино)театр (1962)](../images/pastvu/gagra/later/673644.jpg)](../images/pastvu/gagra/later/673644.jpg)
+
+Автор: C.М. Ермаков. Источник: архив К.П. Рязанова. [Карточка](https://pastvu.com/p/673644) · [Файл](../images/pastvu/gagra/later/673644.jpg) · 2104×2947.
 
 ### 1963 — Вид на Зимний театр
 
@@ -31,6 +42,17 @@
 
 Автор: неизвестен. Источник: https://zuborobo.livejournal.com/1745716.html. [Карточка](https://pastvu.com/p/2024862) · [Файл](../images/pastvu/gagra/later/2024862.jpg) · 800×532.
 
+### 1964 — У летнего театра
+
+[![У летнего театра (1964)](../images/pastvu/gagra/later/2238780.jpg)](../images/pastvu/gagra/later/2238780.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2238780) · [Файл](../images/pastvu/gagra/later/2238780.jpg) · 2152×3437.
+
+### 1975 — Кинотеатр «Гагра»
+
+[![Кинотеатр «Гагра» (1975)](../images/pastvu/gagra/later/1244332.jpg)](../images/pastvu/gagra/later/1244332.jpg)
+
+Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244332) · [Файл](../images/pastvu/gagra/later/1244332.jpg) · 1890×1511.
 
 ### 1984 — Кинотеатр "Гагра"
 
@@ -38,10 +60,8 @@
 
 Автор: А. Богданов. Источник: https://starina.ru/item/142089249_1985. [Карточка](https://pastvu.com/p/995201) · [Файл](../images/pastvu/gagra/later/995201.jpg) · 1554×1092.
 
-
 ### 1985 — Общий вид здания кинотеатра «Гагра»
 
 [![Общий вид здания кинотеатра «Гагра» (1985)](../images/pastvu/gagra/later/1201041.jpg)](../images/pastvu/gagra/later/1201041.jpg)
 
 Автор: Гельфер М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201041) · [Файл](../images/pastvu/gagra/later/1201041.jpg) · 1417×1330.
-
