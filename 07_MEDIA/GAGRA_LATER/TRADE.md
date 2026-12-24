@@ -127,3 +127,9 @@
 [![Магазин «Грузинские вина» (1977–1980)](../images/pastvu/gagra/later/1486122.jpg)](../images/pastvu/gagra/later/1486122.jpg)
 
 Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/1486122) · [Файл](../images/pastvu/gagra/later/1486122.jpg) · 3387×2227.
+
+### 1961–1965 — Площадь Гагарина
+
+[![Площадь Гагарина (1961–1965)](../images/pastvu/gagra/later/1321269.jpg)](../images/pastvu/gagra/later/1321269.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1321269) · [Файл](../images/pastvu/gagra/later/1321269.jpg) · 3074×1996.

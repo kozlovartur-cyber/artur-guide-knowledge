@@ -158,3 +158,15 @@
 [![Гагрыпш (1984–1985)](../images/pastvu/gagra/later/1651152.jpg)](../images/pastvu/gagra/later/1651152.jpg)
 
 Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1651152) · [Файл](../images/pastvu/gagra/later/1651152.jpg) · 2992×5436.
+
+### 1920–1930 — Ресторан и пальмы
+
+[![Ресторан и пальмы (1920–1930)](../images/pastvu/gagra/later/1264284.jpg)](../images/pastvu/gagra/later/1264284.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=97764084. [Карточка](https://pastvu.com/p/1264284) · [Файл](../images/pastvu/gagra/later/1264284.jpg) · 1611×1032.
+
+### 1961–1965 — Вид от ресторана "Гагрипш"
+
+[![Вид от ресторана "Гагрипш" (1961–1965)](../images/pastvu/gagra/later/1321263.jpg)](../images/pastvu/gagra/later/1321263.jpg)
+
+Автор: Не указан. Источник: Не указан. [Карточка](https://pastvu.com/p/1321263) · [Файл](../images/pastvu/gagra/later/1321263.jpg) · 3296×2161.

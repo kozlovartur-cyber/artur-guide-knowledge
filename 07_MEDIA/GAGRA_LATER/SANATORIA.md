@@ -578,3 +578,63 @@
 [![Пансионат «Чайка» (1972–1974)](../images/pastvu/gagra/later/1402822.jpg)](../images/pastvu/gagra/later/1402822.jpg)
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1402822) · [Файл](../images/pastvu/gagra/later/1402822.jpg) · 3344×2185.
+
+### 1930 — Вид здания гостиницы «Рица»
+
+[![Вид здания гостиницы «Рица» (1930)](../images/pastvu/gagra/later/1201083.jpg)](../images/pastvu/gagra/later/1201083.jpg)
+
+Автор: неизвестен. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201083) · [Файл](../images/pastvu/gagra/later/1201083.jpg) · 1186×1407.
+
+### 1951 — Санаторий "Морфлот"
+
+[![Санаторий "Морфлот" (1951)](../images/pastvu/gagra/later/1273032.jpg)](../images/pastvu/gagra/later/1273032.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=225725049. [Карточка](https://pastvu.com/p/1273032) · [Файл](../images/pastvu/gagra/later/1273032.jpg) · 1958×1313.
+
+### 1955 — Санаторий "Нефтяник"
+
+[![Санаторий "Нефтяник" (1955)](../images/pastvu/gagra/later/1244099.jpg)](../images/pastvu/gagra/later/1244099.jpg)
+
+Автор: неизвестен. Источник: https://archive.gov.ge/en/2020-1/sakartvelos-kurortebi-1. [Карточка](https://pastvu.com/p/1244099) · [Файл](../images/pastvu/gagra/later/1244099.jpg) · 2000×1198.
+
+### 1958–1960 — Санаторий Грузия
+
+[![Санаторий Грузия (1958–1960)](../images/pastvu/gagra/later/1284951.jpg)](../images/pastvu/gagra/later/1284951.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/1284951) · [Файл](../images/pastvu/gagra/later/1284951.jpg) · 3359×2194.
+
+### 1960–1961 — Санаторий "Гагра"
+
+[![Санаторий "Гагра" (1960–1961)](../images/pastvu/gagra/later/1201556.jpg)](../images/pastvu/gagra/later/1201556.jpg)
+
+Автор: неизвестен. Источник: Иллюстрация книги "Абхазская АССР" - http://apsnyteka.org/3788-Abkhazskaya_ASSR_1961.html. [Карточка](https://pastvu.com/p/1201556) · [Файл](../images/pastvu/gagra/later/1201556.jpg) · 1746×1033.
+
+### 1961–1965 — Курортная поликлиника
+
+[![Курортная поликлиника (1961–1965)](../images/pastvu/gagra/later/1321266.jpg)](../images/pastvu/gagra/later/1321266.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1321266) · [Файл](../images/pastvu/gagra/later/1321266.jpg) · 3319×2119.
+
+### 1973 — Санаторий "Грузия"
+
+[![Санаторий "Грузия" (1973)](../images/pastvu/gagra/later/1244374.jpg)](../images/pastvu/gagra/later/1244374.jpg)
+
+Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244374) · [Файл](../images/pastvu/gagra/later/1244374.jpg) · 1477×1934.
+
+### 1977 — Санаторий "Рица"
+
+[![Санаторий "Рица" (1977)](../images/pastvu/gagra/later/1244360.jpg)](../images/pastvu/gagra/later/1244360.jpg)
+
+Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244360) · [Файл](../images/pastvu/gagra/later/1244360.jpg) · 1477×1934.
+
+### 1985 — Вид здания пансионата «Чайка»
+
+[![Вид здания пансионата «Чайка» (1985)](../images/pastvu/gagra/later/1201072.jpg)](../images/pastvu/gagra/later/1201072.jpg)
+
+Автор: Гельфер М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201072) · [Файл](../images/pastvu/gagra/later/1201072.jpg) · 1417×1182.
+
+### 1985 — Вид здания пансионата «Энергетик»
+
+[![Вид здания пансионата «Энергетик» (1985)](../images/pastvu/gagra/later/1201065.jpg)](../images/pastvu/gagra/later/1201065.jpg)
+
+Автор: Гельфер М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201065) · [Файл](../images/pastvu/gagra/later/1201065.jpg) · 1417×1266.

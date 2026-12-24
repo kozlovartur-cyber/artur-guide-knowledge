@@ -268,3 +268,53 @@
 [![Вперёд, к рекордам! (1976)](../images/pastvu/gagra/later/1506582.jpg)](../images/pastvu/gagra/later/1506582.jpg)
 
 Автор: Не указан. Источник: https://meshok.net/pic.php?id=255875957. [Карточка](https://pastvu.com/p/1506582) · [Файл](../images/pastvu/gagra/later/1506582.jpg) · 1659×1081.
+
+### 1946 — Берег Гагры с моря
+
+[![Берег Гагры с моря (1946)](../images/pastvu/gagra/later/1305356.jpg)](../images/pastvu/gagra/later/1305356.jpg)
+
+Автор: А. Сараф. Источник: личный архив. [Карточка](https://pastvu.com/p/1305356) · [Файл](../images/pastvu/gagra/later/1305356.jpg) · 671×1094.
+
+### 1957 — Дети рассматривают подарки от английского писателя Джеймса Олдриджа
+
+[![Дети рассматривают подарки от английского писателя Джеймса Олдриджа (1957)](../images/pastvu/gagra/later/1201448.jpg)](../images/pastvu/gagra/later/1201448.jpg)
+
+Автор: Муразов М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201448) · [Файл](../images/pastvu/gagra/later/1201448.jpg) · 963×1450.
+
+Сюжет и персоналии — по подписи архивной карточки; отдельно проверить первоначальную публикацию и обстоятельства съёмки.
+
+### 1958–1960 — Набережная в Приморском парке
+
+[![Набережная в Приморском парке (1958–1960)](../images/pastvu/gagra/later/1284967.jpg)](../images/pastvu/gagra/later/1284967.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/1284967) · [Файл](../images/pastvu/gagra/later/1284967.jpg) · 4447×2979.
+
+### 1965–1967 — Набережная
+
+[![Набережная (1965–1967)](../images/pastvu/gagra/later/1263103.jpg)](../images/pastvu/gagra/later/1263103.jpg)
+
+Автор: Не указан. Источник: Открытка "С Интуристом на судах Морфлота". [Карточка](https://pastvu.com/p/1263103) · [Файл](../images/pastvu/gagra/later/1263103.jpg) · 2935×2077.
+
+### 1969 — Гагра, пристань, пляж
+
+[![Гагра, пристань, пляж (1969)](../images/pastvu/gagra/later/1300394.jpg)](../images/pastvu/gagra/later/1300394.jpg)
+
+Автор: В. Сараф. Источник: личный архив. [Карточка](https://pastvu.com/p/1300394) · [Файл](../images/pastvu/gagra/later/1300394.jpg) · 1045×672.
+
+### 1973 — Вид на город с моря
+
+[![Вид на город с моря (1973)](../images/pastvu/gagra/later/1244389.jpg)](../images/pastvu/gagra/later/1244389.jpg)
+
+Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244389) · [Файл](../images/pastvu/gagra/later/1244389.jpg) · 1477×1934.
+
+### 1975 — Пляж на курорте Гагра
+
+[![Пляж на курорте Гагра (1975)](../images/pastvu/gagra/later/1244366.jpg)](../images/pastvu/gagra/later/1244366.jpg)
+
+Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244366) · [Файл](../images/pastvu/gagra/later/1244366.jpg) · 1890×1511.
+
+### 1975 — Пляж на курорте Гагра
+
+[![Пляж на курорте Гагра (1975)](../images/pastvu/gagra/later/1244350.jpg)](../images/pastvu/gagra/later/1244350.jpg)
+
+Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244350) · [Файл](../images/pastvu/gagra/later/1244350.jpg) · 1890×1511.

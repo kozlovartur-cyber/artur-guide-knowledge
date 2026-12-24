@@ -402,3 +402,33 @@
 [![У фонтана в Комсомольском парке (1986)](../images/pastvu/gagra/later/1379655.jpg)](../images/pastvu/gagra/later/1379655.jpg)
 
 Автор: Не указан. Источник: https://meshok.net/pic.php?id=227411017. [Карточка](https://pastvu.com/p/1379655) · [Файл](../images/pastvu/gagra/later/1379655.jpg) · 1644×1094.
+
+### 1931 — Фонтан в Приморском парке
+
+[![Фонтан в Приморском парке (1931)](../images/pastvu/gagra/later/1316155.jpg)](../images/pastvu/gagra/later/1316155.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=50450392. [Карточка](https://pastvu.com/p/1316155) · [Файл](../images/pastvu/gagra/later/1316155.jpg) · 724×1146.
+
+### 1958–1960 — У памятника Ш.Руставели
+
+[![У памятника Ш.Руставели (1958–1960)](../images/pastvu/gagra/later/1284947.jpg)](../images/pastvu/gagra/later/1284947.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/1284947) · [Файл](../images/pastvu/gagra/later/1284947.jpg) · 2152×3405.
+
+### 1958–1960 — Скульптура "Стрелец"
+
+[![Скульптура "Стрелец" (1958–1960)](../images/pastvu/gagra/later/1284941.jpg)](../images/pastvu/gagra/later/1284941.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/1284941) · [Файл](../images/pastvu/gagra/later/1284941.jpg) · 4399×6811.
+
+### 1969 — Грот
+
+[![Грот (1969)](../images/pastvu/gagra/later/1300397.jpg)](../images/pastvu/gagra/later/1300397.jpg)
+
+Автор: В. Сараф. Источник: личный архив. [Карточка](https://pastvu.com/p/1300397) · [Файл](../images/pastvu/gagra/later/1300397.jpg) · 1106×714.
+
+### 1970–1975 — Приморский парк
+
+[![Приморский парк (1970–1975)](../images/pastvu/gagra/later/1303830.jpg)](../images/pastvu/gagra/later/1303830.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1303830) · [Файл](../images/pastvu/gagra/later/1303830.jpg) · 3335×2219.
