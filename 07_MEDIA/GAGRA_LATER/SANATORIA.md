@@ -638,3 +638,83 @@
 [![Вид здания пансионата «Энергетик» (1985)](../images/pastvu/gagra/later/1201065.jpg)](../images/pastvu/gagra/later/1201065.jpg)
 
 Автор: Гельфер М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201065) · [Файл](../images/pastvu/gagra/later/1201065.jpg) · 1417×1266.
+
+### 1960–1970 — Абхазия,Гагра,санаторий "Нефтянник"
+
+[![Абхазия,Гагра,санаторий "Нефтянник" (1960–1970)](../images/pastvu/gagra/later/1064773.jpg)](../images/pastvu/gagra/later/1064773.jpg)
+
+Автор: Не указан. Источник: частный архив. [Карточка](https://pastvu.com/p/1064773) · [Файл](../images/pastvu/gagra/later/1064773.jpg) · 2714×4199.
+
+### 1964 — Дом отдыха имени XVII партсъезда
+
+[![Дом отдыха имени XVII партсъезда (1964)](../images/pastvu/gagra/later/1042196.jpg)](../images/pastvu/gagra/later/1042196.jpg)
+
+Автор: И. Двали. Источник: Домашний архив. [Карточка](https://pastvu.com/p/1042196) · [Файл](../images/pastvu/gagra/later/1042196.jpg) · 3379×2220.
+
+### 1964 — Санаторий «Грузия»
+
+[![Санаторий «Грузия» (1964)](../images/pastvu/gagra/later/1032905.jpg)](../images/pastvu/gagra/later/1032905.jpg)
+
+Автор: Давид Шоломович. Источник: http://visualrian.ru/media/5954557.html. [Карточка](https://pastvu.com/p/1032905) · [Файл](../images/pastvu/gagra/later/1032905.jpg) · 994×1105.
+
+### 1967–1972 — Санаторий имени Челюскинцев
+
+[![Санаторий имени Челюскинцев (1967–1972)](../images/pastvu/gagra/later/1042194.jpg)](../images/pastvu/gagra/later/1042194.jpg)
+
+Автор: С. Блохин. Источник: Домашний архив. [Карточка](https://pastvu.com/p/1042194) · [Файл](../images/pastvu/gagra/later/1042194.jpg) · 2471×3581.
+
+### 1968 — Дом отдыха имени XVII партсъезда
+
+[![Дом отдыха имени XVII партсъезда (1968)](../images/pastvu/gagra/later/1042195.jpg)](../images/pastvu/gagra/later/1042195.jpg)
+
+Автор: П. Смоляков. Источник: Домашний архив. [Карточка](https://pastvu.com/p/1042195) · [Файл](../images/pastvu/gagra/later/1042195.jpg) · 3209×2257.
+
+### 1970–1979 — Пансионат "Грузия"
+
+[![Пансионат "Грузия" (1970–1979)](../images/pastvu/gagra/later/1033692.jpg)](../images/pastvu/gagra/later/1033692.jpg)
+
+Автор: С. Блохин. Источник: https://goskatalog.ru/portal/#/collections?id=17761943. [Карточка](https://pastvu.com/p/1033692) · [Файл](../images/pastvu/gagra/later/1033692.jpg) · 1103×1617.
+
+### 1977 — Дом отдыха "Гагра", корпус санатория "Рица"
+
+[![Дом отдыха "Гагра", корпус санатория "Рица" (1977)](../images/pastvu/gagra/later/1034363.jpg)](../images/pastvu/gagra/later/1034363.jpg)
+
+Автор: неизвестен. Источник: https://visualhistory.livejournal.com/150413.html. [Карточка](https://pastvu.com/p/1034363) · [Файл](../images/pastvu/gagra/later/1034363.jpg) · 876×1048.
+
+### 1977 — Санаторий "Чайка"
+
+[![Санаторий "Чайка" (1977)](../images/pastvu/gagra/later/1034316.jpg)](../images/pastvu/gagra/later/1034316.jpg)
+
+Автор: неизвестен. Источник: https://visualhistory.livejournal.com/150413.html. [Карточка](https://pastvu.com/p/1034316) · [Файл](../images/pastvu/gagra/later/1034316.jpg) · 880×1048.
+
+### 1983 — Пансионат "Чайка"
+
+[![Пансионат "Чайка" (1983)](../images/pastvu/gagra/later/1058934.jpg)](../images/pastvu/gagra/later/1058934.jpg)
+
+Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058934) · [Файл](../images/pastvu/gagra/later/1058934.jpg) · 900×594.
+
+### 1983 — Санаторий "Рица"
+
+[![Санаторий "Рица" (1983)](../images/pastvu/gagra/later/1058931.jpg)](../images/pastvu/gagra/later/1058931.jpg)
+
+Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058931) · [Файл](../images/pastvu/gagra/later/1058931.jpg) · 900×588.
+
+### 1987 — Пансионат "Скала" 3-й корпус
+
+[![Пансионат "Скала" 3-й корпус (1987)](../images/pastvu/gagra/later/1059541.jpg)](../images/pastvu/gagra/later/1059541.jpg)
+
+Автор: Б. Максимов. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059541) · [Файл](../images/pastvu/gagra/later/1059541.jpg) · 3272×4751.
+
+### 1987 — Гостиница "Абхазия"
+
+[![Гостиница "Абхазия" (1987)](../images/pastvu/gagra/later/1059504.jpg)](../images/pastvu/gagra/later/1059504.jpg)
+
+Автор: А. Рязанцев. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059504) · [Файл](../images/pastvu/gagra/later/1059504.jpg) · 4588×3348.
+
+### 1989 — Дом отдыха "Гагра"
+
+[![Дом отдыха "Гагра" (1989)](../images/pastvu/gagra/later/1059475.jpg)](../images/pastvu/gagra/later/1059475.jpg)
+
+Автор: неизвестен. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059475) · [Файл](../images/pastvu/gagra/later/1059475.jpg) · 4661×3367.
+
+Дополнительные карточки только ссылками до уточнения прав: [1058704 — дом отдыха «Чай-Грузия», 1940](https://pastvu.com/p/1058704), [НБ Грузии](http://dspace.nplg.gov.ge/handle/1234/284079); [1044141 — курорт «Гагры», 1930–1939](https://pastvu.com/p/1044141), [НБ Грузии](http://dspace.nplg.gov.ge/handle/1234/308409).

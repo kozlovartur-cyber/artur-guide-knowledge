@@ -804,3 +804,61 @@
 [![Павильон (1985)](../images/pastvu/gagra/later/1280058.jpg)](../images/pastvu/gagra/later/1280058.jpg)
 
 Автор: Не указан. Источник: https://meshok.net/pic.php?id=226907660. [Карточка](https://pastvu.com/p/1280058) · [Файл](../images/pastvu/gagra/later/1280058.jpg) · 1492×1092.
+
+### 1962 — Платформа Павильон-Гагра
+
+[![Платформа Павильон-Гагра (1962)](../images/pastvu/gagra/later/1042199.jpg)](../images/pastvu/gagra/later/1042199.jpg)
+
+Автор: В. И. Панов. Источник: Домашний архив. [Карточка](https://pastvu.com/p/1042199) · [Файл](../images/pastvu/gagra/later/1042199.jpg) · 3288×2294.
+
+### 1964 — Гагры
+
+[![Гагры (1964)](../images/pastvu/gagra/later/1142298.jpg)](../images/pastvu/gagra/later/1142298.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1142298) · [Файл](../images/pastvu/gagra/later/1142298.jpg) · 3840×2669.
+
+### 1964 — Гагра
+
+[![Гагра (1964)](../images/pastvu/gagra/later/1142287.jpg)](../images/pastvu/gagra/later/1142287.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1142287) · [Файл](../images/pastvu/gagra/later/1142287.jpg) · 4106×2805.
+
+Положение здания не установлено; карточка содержит пометку о неуточнённой локации.
+
+### 1964 — Гагра
+
+[![Гагра (1964)](../images/pastvu/gagra/later/1142279.jpg)](../images/pastvu/gagra/later/1142279.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1142279) · [Файл](../images/pastvu/gagra/later/1142279.jpg) · 2762×4224.
+
+Положение здания не установлено; карточка содержит пометку о неуточнённой локации.
+
+### 1964 — Платформа Павильон-Гагра
+
+[![Платформа Павильон-Гагра (1964)](../images/pastvu/gagra/later/1042198.webp)](../images/pastvu/gagra/later/1042198.webp)
+
+Автор: И. Двали. Источник: Домашний архив. [Карточка](https://pastvu.com/p/1042198) · [Файл](../images/pastvu/gagra/later/1042198.webp) · 3373×2233.
+
+### 1968 — Проспект Руставели
+
+[![Проспект Руставели (1968)](../images/pastvu/gagra/later/1042197.jpg)](../images/pastvu/gagra/later/1042197.jpg)
+
+Автор: В. И. Панов. Источник: Домашний архив. [Карточка](https://pastvu.com/p/1042197) · [Файл](../images/pastvu/gagra/later/1042197.jpg) · 3270×2267.
+
+### 1978 — платформа Абаата
+
+[![платформа Абаата (1978)](../images/pastvu/gagra/later/1125032.jpg)](../images/pastvu/gagra/later/1125032.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1125032) · [Файл](../images/pastvu/gagra/later/1125032.jpg) · 4042×2630.
+
+### 1978 — Канатная дорога
+
+[![Канатная дорога (1978)](../images/pastvu/gagra/later/1059203.jpg)](../images/pastvu/gagra/later/1059203.jpg)
+
+Автор: И.Чохонелидзе. Источник: https://rus-scanner.livejournal.com/74974.html. [Карточка](https://pastvu.com/p/1059203) · [Файл](../images/pastvu/gagra/later/1059203.jpg) · 679×1120.
+
+### 1983 — Канатная дорога
+
+[![Канатная дорога (1983)](../images/pastvu/gagra/later/1058949.jpg)](../images/pastvu/gagra/later/1058949.jpg)
+
+Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058949) · [Файл](../images/pastvu/gagra/later/1058949.jpg) · 900×596.

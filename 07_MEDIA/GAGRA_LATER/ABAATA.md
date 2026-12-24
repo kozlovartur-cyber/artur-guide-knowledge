@@ -55,3 +55,9 @@
 [![Церковь Ипатия Гагрского (1988)](../images/pastvu/gagra/later/1303318.jpg)](../images/pastvu/gagra/later/1303318.jpg)
 
 Автор: В. Сараф. Источник: личный архив. [Карточка](https://pastvu.com/p/1303318) · [Файл](../images/pastvu/gagra/later/1303318.jpg) · 963×1550.
+
+### 1978 — Храм святого Ипатия в крепости Абаата
+
+[![Храм святого Ипатия в крепости Абаата (1978)](../images/pastvu/gagra/later/1125036.jpg)](../images/pastvu/gagra/later/1125036.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1125036) · [Файл](../images/pastvu/gagra/later/1125036.jpg) · 4138×2630.

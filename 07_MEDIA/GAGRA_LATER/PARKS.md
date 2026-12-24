@@ -432,3 +432,27 @@
 [![Приморский парк (1970–1975)](../images/pastvu/gagra/later/1303830.jpg)](../images/pastvu/gagra/later/1303830.jpg)
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1303830) · [Файл](../images/pastvu/gagra/later/1303830.jpg) · 3335×2219.
+
+### 1953–1954 — Фонтан в парке
+
+[![Фонтан в парке (1953–1954)](../images/pastvu/gagra/later/1192630.jpg)](../images/pastvu/gagra/later/1192630.jpg)
+
+Автор: Я. Халип. Источник: Личный архив. [Карточка](https://pastvu.com/p/1192630) · [Файл](../images/pastvu/gagra/later/1192630.jpg) · 5000×3601.
+
+### 1965–1970 — В приморском парке
+
+[![В приморском парке (1965–1970)](../images/pastvu/gagra/later/1090577.jpg)](../images/pastvu/gagra/later/1090577.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1090577) · [Файл](../images/pastvu/gagra/later/1090577.jpg) · 4479×2980.
+
+### 1983 — В живом уголке
+
+[![В живом уголке (1983)](../images/pastvu/gagra/later/1058939.jpg)](../images/pastvu/gagra/later/1058939.jpg)
+
+Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058939) · [Файл](../images/pastvu/gagra/later/1058939.jpg) · 574×921.
+
+### 1987 — Комсомольский парк
+
+[![Комсомольский парк (1987)](../images/pastvu/gagra/later/1059516.jpg)](../images/pastvu/gagra/later/1059516.jpg)
+
+Автор: В. Панов. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059516) · [Файл](../images/pastvu/gagra/later/1059516.jpg) · 4643×3386.

@@ -133,3 +133,21 @@
 [![Площадь Гагарина (1961–1965)](../images/pastvu/gagra/later/1321269.jpg)](../images/pastvu/gagra/later/1321269.jpg)
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1321269) · [Файл](../images/pastvu/gagra/later/1321269.jpg) · 3074×1996.
+
+### 1983 — Кафе "Рица"
+
+[![Кафе "Рица" (1983)](../images/pastvu/gagra/later/1058950.jpg)](../images/pastvu/gagra/later/1058950.jpg)
+
+Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058950) · [Файл](../images/pastvu/gagra/later/1058950.jpg) · 900×598.
+
+### 1989 — Кафе "Каравелла"
+
+[![Кафе "Каравелла" (1989)](../images/pastvu/gagra/later/1059555.jpg)](../images/pastvu/gagra/later/1059555.jpg)
+
+Автор: В. Кауров. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059555) · [Файл](../images/pastvu/gagra/later/1059555.jpg) · 4600×3410.
+
+### 1990 — Гагра. Городской рынок
+
+[![Гагра. Городской рынок (1990)](../images/pastvu/gagra/later/1050458.jpg)](../images/pastvu/gagra/later/1050458.jpg)
+
+Автор: Не указан. Источник: https://zen.yandex.ru/media/moi90e/v-abhaziiu-na-gaz63-picunda-1990g-5e2b44de4e057700adbc947b?&secdata=CM2UjNz9LSAMMICgAQ%3D%3D. [Карточка](https://pastvu.com/p/1050458) · [Файл](../images/pastvu/gagra/later/1050458.jpg) · 1200×788.

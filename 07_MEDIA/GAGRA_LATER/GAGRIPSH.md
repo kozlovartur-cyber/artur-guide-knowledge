@@ -170,3 +170,9 @@
 [![Вид от ресторана "Гагрипш" (1961–1965)](../images/pastvu/gagra/later/1321263.jpg)](../images/pastvu/gagra/later/1321263.jpg)
 
 Автор: Не указан. Источник: Не указан. [Карточка](https://pastvu.com/p/1321263) · [Файл](../images/pastvu/gagra/later/1321263.jpg) · 3296×2161.
+
+### 1979 — Лестница к Гагрипшу
+
+[![Лестница к Гагрипшу (1979)](../images/pastvu/gagra/later/1058326.jpg)](../images/pastvu/gagra/later/1058326.jpg)
+
+Автор: неизвестен. Источник: скан слайда из личного собрания. [Карточка](https://pastvu.com/p/1058326) · [Файл](../images/pastvu/gagra/later/1058326.jpg) · 4036×2754.

@@ -318,3 +318,57 @@
 [![Пляж на курорте Гагра (1975)](../images/pastvu/gagra/later/1244350.jpg)](../images/pastvu/gagra/later/1244350.jpg)
 
 Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244350) · [Файл](../images/pastvu/gagra/later/1244350.jpg) · 1890×1511.
+
+### 1964 — Гагры
+
+[![Гагры (1964)](../images/pastvu/gagra/later/1142290.jpg)](../images/pastvu/gagra/later/1142290.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1142290) · [Файл](../images/pastvu/gagra/later/1142290.jpg) · 3810×2612.
+
+### 1964 — Гагра
+
+[![Гагра (1964)](../images/pastvu/gagra/later/1142293.jpg)](../images/pastvu/gagra/later/1142293.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1142293) · [Файл](../images/pastvu/gagra/later/1142293.jpg) · 4053×2794.
+
+### 1965 — На набережной у причала
+
+[![На набережной у причала (1965)](../images/pastvu/gagra/later/1186192.jpg)](../images/pastvu/gagra/later/1186192.jpg)
+
+Автор: В. Внуков. Источник: https://www.facebook.com/groups/1223845037731468/permalink/3268595916589693/. [Карточка](https://pastvu.com/p/1186192) · [Файл](../images/pastvu/gagra/later/1186192.jpg) · 960×657.
+
+### 1965–1970 — Набережная Под пальмой
+
+[![Набережная Под пальмой (1965–1970)](../images/pastvu/gagra/later/1090582.jpg)](../images/pastvu/gagra/later/1090582.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1090582) · [Файл](../images/pastvu/gagra/later/1090582.jpg) · 4501×2913.
+
+### 1969 — Набережная Гагры
+
+[![Набережная Гагры (1969)](../images/pastvu/gagra/later/1032904.jpg)](../images/pastvu/gagra/later/1032904.jpg)
+
+Автор: Г. Костенко. Источник: http://visualrian.ru/media/6108073.html. [Карточка](https://pastvu.com/p/1032904) · [Файл](../images/pastvu/gagra/later/1032904.jpg) · 1606×1105.
+
+### 1970–1975 — Гагрский набережная
+
+[![Гагрский набережная (1970–1975)](../images/pastvu/gagra/later/1174787.jpg)](../images/pastvu/gagra/later/1174787.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1174787) · [Файл](../images/pastvu/gagra/later/1174787.jpg) · 4458×2980.
+
+### 1978 — Гагра
+
+[![Гагра (1978)](../images/pastvu/gagra/later/1125030.jpg)](../images/pastvu/gagra/later/1125030.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1125030) · [Файл](../images/pastvu/gagra/later/1125030.jpg) · 4128×2859.
+
+### 1989 — Городской пляж
+
+[![Городской пляж (1989)](../images/pastvu/gagra/later/1059439.jpg)](../images/pastvu/gagra/later/1059439.jpg)
+
+Автор: неизвестен. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059439) · [Файл](../images/pastvu/gagra/later/1059439.jpg) · 4643×3367.
+
+### 1989 — Морской причал
+
+[![Морской причал (1989)](../images/pastvu/gagra/later/1059235.jpg)](../images/pastvu/gagra/later/1059235.jpg)
+
+Автор: В. Кауров. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059235) · [Файл](../images/pastvu/gagra/later/1059235.jpg) · 3309×4770.

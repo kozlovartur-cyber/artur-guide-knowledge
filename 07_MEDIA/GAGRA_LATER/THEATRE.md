@@ -151,3 +151,11 @@
 [![Кинотеатр "Гагра" (1989)](../images/pastvu/gagra/later/1059470.jpg)](../images/pastvu/gagra/later/1059470.jpg)
 
 Автор: неизвестен. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059470) · [Файл](../images/pastvu/gagra/later/1059470.jpg) · 4679×3405.
+
+### 1983 — Дом культуры
+
+[![Дом культуры (1983)](../images/pastvu/gagra/later/1058926.jpg)](../images/pastvu/gagra/later/1058926.jpg)
+
+Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058926) · [Файл](../images/pastvu/gagra/later/1058926.jpg) · 900×598.
+
+Подпись открытки «Дом культуры» приведена по карточке; это не подтверждение нынешнего назначения здания.
