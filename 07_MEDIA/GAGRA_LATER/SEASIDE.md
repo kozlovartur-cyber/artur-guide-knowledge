@@ -254,3 +254,17 @@
 [![Гагры вид с причала (1990)](../images/pastvu/gagra/later/1571723.jpg)](../images/pastvu/gagra/later/1571723.jpg)
 
 Автор: Виктор Соболев. Источник: Личный архив Виктора Соболева. [Карточка](https://pastvu.com/p/1571723) · [Файл](../images/pastvu/gagra/later/1571723.jpg) · 2403×1567.
+
+### 1956 — Шторм в Гаграх
+
+[![Шторм в Гаграх (1956)](../images/pastvu/gagra/later/1479556.jpg)](../images/pastvu/gagra/later/1479556.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=244061057. [Карточка](https://pastvu.com/p/1479556) · [Файл](../images/pastvu/gagra/later/1479556.jpg) · 1473×997.
+
+Точная точка съёмки неизвестна (карточка PastVu не закрепляет конкретный объект).
+
+### 1976 — Вперёд, к рекордам!
+
+[![Вперёд, к рекордам! (1976)](../images/pastvu/gagra/later/1506582.jpg)](../images/pastvu/gagra/later/1506582.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=255875957. [Карточка](https://pastvu.com/p/1506582) · [Файл](../images/pastvu/gagra/later/1506582.jpg) · 1659×1081.

@@ -548,3 +548,33 @@
 [![Дворец принца Ольденбургского (1985–1986)](../images/pastvu/gagra/later/1635688.png)](../images/pastvu/gagra/later/1635688.png)
 
 Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1635688) · [Файл](../images/pastvu/gagra/later/1635688.png) · 742×1105.
+
+### 1946–1951 — На веранде санатория имени Челюскинцев
+
+[![На веранде санатория имени Челюскинцев (1946–1951)](../images/pastvu/gagra/later/1526289.jpg)](../images/pastvu/gagra/later/1526289.jpg)
+
+Автор: неизвестен. Источник: https://aphazeti.livejournal.com/10684.html?view=comments. [Карточка](https://pastvu.com/p/1526289) · [Файл](../images/pastvu/gagra/later/1526289.jpg) · 1056×744.
+
+### 1965 — Дом отдыха имени XVII партсъезда
+
+[![Дом отдыха имени XVII партсъезда (1965)](../images/pastvu/gagra/later/1429787.jpg)](../images/pastvu/gagra/later/1429787.jpg)
+
+Автор: Не указан. Источник: https://goskatalog.ru/portal/#/collections?id=31994113. [Карточка](https://pastvu.com/p/1429787) · [Файл](../images/pastvu/gagra/later/1429787.jpg) · 2014×1332.
+
+### 1970–1975 — Санаторий имени Челюскинцев
+
+[![Санаторий имени Челюскинцев (1970–1975)](../images/pastvu/gagra/later/1392279.jpg)](../images/pastvu/gagra/later/1392279.jpg)
+
+Автор: Журба Е.В.. Источник: Журба Е.В., архивы. [Карточка](https://pastvu.com/p/1392279) · [Файл](../images/pastvu/gagra/later/1392279.jpg) · 2039×3176.
+
+### 1970–1975 — Санаторий имени Челюскинцев
+
+[![Санаторий имени Челюскинцев (1970–1975)](../images/pastvu/gagra/later/1392280.jpg)](../images/pastvu/gagra/later/1392280.jpg)
+
+Автор: Журба Е.В.. Источник: Журба Е.В., архивы. [Карточка](https://pastvu.com/p/1392280) · [Файл](../images/pastvu/gagra/later/1392280.jpg) · 3055×1973.
+
+### 1972–1974 — Пансионат «Чайка»
+
+[![Пансионат «Чайка» (1972–1974)](../images/pastvu/gagra/later/1402822.jpg)](../images/pastvu/gagra/later/1402822.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1402822) · [Файл](../images/pastvu/gagra/later/1402822.jpg) · 3344×2185.
