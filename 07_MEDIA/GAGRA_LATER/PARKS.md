@@ -334,3 +334,33 @@
 [![Комсомольский парк (1988–1990)](../images/pastvu/gagra/later/1707086.jpg)](../images/pastvu/gagra/later/1707086.jpg)
 
 Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707086) · [Файл](../images/pastvu/gagra/later/1707086.jpg) · 4636×3428.
+
+### 1933–1936 — Пальмовая аллея в парке
+
+[![Пальмовая аллея в парке (1933–1936)](../images/pastvu/gagra/later/1605319.jpg)](../images/pastvu/gagra/later/1605319.jpg)
+
+Автор: Н. Сысоев. Источник: https://meshok.net/pic.php?id=265543624. [Карточка](https://pastvu.com/p/1605319) · [Файл](../images/pastvu/gagra/later/1605319.jpg) · 1683×1133.
+
+### 1956 — У фонтана
+
+[![У фонтана (1956)](../images/pastvu/gagra/later/1645761.jpg)](../images/pastvu/gagra/later/1645761.jpg)
+
+Автор: Юрий Немытов. Источник: Личный архив Аллы Талачёвой. [Карточка](https://pastvu.com/p/1645761) · [Файл](../images/pastvu/gagra/later/1645761.jpg) · 683×1023.
+
+### 1956 — Пруд в Приморском парке
+
+[![Пруд в Приморском парке (1956)](../images/pastvu/gagra/later/1645763.jpg)](../images/pastvu/gagra/later/1645763.jpg)
+
+Автор: Юрий Немытов. Источник: Личный архив Аллы Талачёвой. [Карточка](https://pastvu.com/p/1645763) · [Файл](../images/pastvu/gagra/later/1645763.jpg) · 681×1023.
+
+### 1960 — Капитан Лаптев на отдыхе
+
+[![Капитан Лаптев на отдыхе (1960)](../images/pastvu/gagra/later/1608128.png)](../images/pastvu/gagra/later/1608128.png)
+
+Автор: неизвестен. Источник: https://disk.yandex.ru/a/PzaZyIlG3ZPySY/5b520ae7e3d0eb10286a8849. [Карточка](https://pastvu.com/p/1608128) · [Файл](../images/pastvu/gagra/later/1608128.png) · 1180×832.
+
+### 1966–1969 — Приморский парк (теннисный корт)
+
+[![Приморский парк (теннисный корт) (1966–1969)](../images/pastvu/gagra/later/1631874.jpg)](../images/pastvu/gagra/later/1631874.jpg)
+
+Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1631874) · [Файл](../images/pastvu/gagra/later/1631874.jpg) · 3816×2704.

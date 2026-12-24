@@ -146,3 +146,15 @@
 [![У ресторана «Гагрипш» (1960–1963)](../images/pastvu/gagra/later/1886751.jpg)](../images/pastvu/gagra/later/1886751.jpg)
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1886751) · [Файл](../images/pastvu/gagra/later/1886751.jpg) · 2203×3477.
+
+### 1966–1968 — «Гагрипш»
+
+[![«Гагрипш» (1966–1968)](../images/pastvu/gagra/later/1631887.jpg)](../images/pastvu/gagra/later/1631887.jpg)
+
+Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1631887) · [Файл](../images/pastvu/gagra/later/1631887.jpg) · 2500×3695.
+
+### 1984–1985 — Гагрыпш
+
+[![Гагрыпш (1984–1985)](../images/pastvu/gagra/later/1651152.jpg)](../images/pastvu/gagra/later/1651152.jpg)
+
+Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1651152) · [Файл](../images/pastvu/gagra/later/1651152.jpg) · 2992×5436.

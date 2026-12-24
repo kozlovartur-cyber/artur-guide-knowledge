@@ -481,3 +481,15 @@
 [![Площадь Гагарина (1965)](../images/pastvu/gagra/later/1802040.jpg)](../images/pastvu/gagra/later/1802040.jpg)
 
 Автор: Не указан. Источник: https://meshok.net/item/291790123. [Карточка](https://pastvu.com/p/1802040) · [Файл](../images/pastvu/gagra/later/1802040.jpg) · 758×482.
+
+### 1988 — Площадь Гагарина
+
+[![Площадь Гагарина (1988)](../images/pastvu/gagra/later/1633863.jpg)](../images/pastvu/gagra/later/1633863.jpg)
+
+Автор: Н. Егоров. Источник: семейный архив. [Карточка](https://pastvu.com/p/1633863) · [Файл](../images/pastvu/gagra/later/1633863.jpg) · 1637×1058.
+
+### 1988–1989 — На мостике
+
+[![На мостике (1988–1989)](../images/pastvu/gagra/later/1659768.png)](../images/pastvu/gagra/later/1659768.png)
+
+Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1659768) · [Файл](../images/pastvu/gagra/later/1659768.png) · 1553×1105.

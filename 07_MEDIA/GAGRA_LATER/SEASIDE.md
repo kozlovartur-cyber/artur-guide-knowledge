@@ -230,3 +230,27 @@
 [![Набережная Приморского парка (1988–1990)](../images/pastvu/gagra/later/1707099.jpg)](../images/pastvu/gagra/later/1707099.jpg)
 
 Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707099) · [Файл](../images/pastvu/gagra/later/1707099.jpg) · 3350×4726.
+
+### 1965–1966 — Набережная (начало парка)
+
+[![Набережная (начало парка) (1965–1966)](../images/pastvu/gagra/later/1618678.jpg)](../images/pastvu/gagra/later/1618678.jpg)
+
+Автор: vgamayunoff. Источник: Семейный архив.. [Карточка](https://pastvu.com/p/1618678) · [Файл](../images/pastvu/gagra/later/1618678.jpg) · 2327×1649.
+
+### 1980–1981 — Набережная
+
+[![Набережная (1980–1981)](../images/pastvu/gagra/later/1595854.jpg)](../images/pastvu/gagra/later/1595854.jpg)
+
+Автор: В. Панов. Источник: https://auction.ru/offer/abkhazskaja_assr_gagra_naberezhnaja_12_05_1982_dmpk_chistaja-i192772817500082.html. [Карточка](https://pastvu.com/p/1595854) · [Файл](../images/pastvu/gagra/later/1595854.jpg) · 1024×742.
+
+### 1980–1981 — Пляж
+
+[![Пляж (1980–1981)](../images/pastvu/gagra/later/1668174.jpg)](../images/pastvu/gagra/later/1668174.jpg)
+
+Автор: неизвестен. Источник: скан слайда из личного собрания. [Карточка](https://pastvu.com/p/1668174) · [Файл](../images/pastvu/gagra/later/1668174.jpg) · 2954×2006.
+
+### 1990 — Гагры вид с причала
+
+[![Гагры вид с причала (1990)](../images/pastvu/gagra/later/1571723.jpg)](../images/pastvu/gagra/later/1571723.jpg)
+
+Автор: Виктор Соболев. Источник: Личный архив Виктора Соболева. [Карточка](https://pastvu.com/p/1571723) · [Файл](../images/pastvu/gagra/later/1571723.jpg) · 2403×1567.
