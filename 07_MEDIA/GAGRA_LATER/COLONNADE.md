@@ -122,6 +122,14 @@
 
 Автор: Не указан. Источник: https://fotki.yandex.ru/users/humus777/album/400419. [Карточка](https://pastvu.com/p/348255) · [Файл](../images/pastvu/gagra/later/348255.jpg) · 1280×873.
 
+### 1960–1970 — "Купаться от пирса до колоннады опасно"
+
+[!["Купаться от пирса до колоннады опасно" (1960–1970)](../images/pastvu/gagra/later/1365242.jpg)](../images/pastvu/gagra/later/1365242.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=230894832. [Карточка](https://pastvu.com/p/1365242) · [Файл](../images/pastvu/gagra/later/1365242.jpg) · 1742×1160.
+
+На стене виден фрагмент предупреждения о купании между пирсом и колоннадой. Полная надпись приведена в карточке; это исторический снимок, не современная информация о разрешённых местах купания.
+
 ### 1961–1962 — Колоннада
 
 [![Колоннада (1961–1962)](../images/pastvu/gagra/later/2234161.jpg)](../images/pastvu/gagra/later/2234161.jpg)
@@ -230,6 +238,14 @@
 
 Автор: Не указан. Источник: фотоархив. [Карточка](https://pastvu.com/p/469797) · [Файл](../images/pastvu/gagra/later/469797.jpg) · 1986×2683.
 
+### 1966–1967 — Колоннада
+
+[![Колоннада (1966–1967)](../images/pastvu/gagra/later/1594885.jpg)](../images/pastvu/gagra/later/1594885.jpg)
+
+Автор: Б. Дадвадзе. Источник: https://aphazeti.livejournal.com/. [Карточка](https://pastvu.com/p/1594885) · [Файл](../images/pastvu/gagra/later/1594885.jpg) · 1754×1205.
+
+Цветной верхний ракурс с участком пляжа и колоннадой, 1966–1967.
+
 ### 1968 — Колоннада
 
 [![Колоннада (1968)](../images/pastvu/gagra/later/2597677.jpg)](../images/pastvu/gagra/later/2597677.jpg)
@@ -255,6 +271,14 @@
 [![Колоннада (1968)](../images/pastvu/gagra/later/1032903.jpg)](../images/pastvu/gagra/later/1032903.jpg)
 
 Автор: Ираклий Чохонелидзе. Источник: http://visualrian.ru/media/6089694.html. [Карточка](https://pastvu.com/p/1032903) · [Файл](../images/pastvu/gagra/later/1032903.jpg) · 1213×1105.
+
+### 1969 — Колоннада
+
+[![Колоннада (1969)](../images/pastvu/gagra/later/1300398.jpg)](../images/pastvu/gagra/later/1300398.jpg)
+
+Автор: В. Сараф. Источник: личный архив. [Карточка](https://pastvu.com/p/1300398) · [Файл](../images/pastvu/gagra/later/1300398.jpg) · 1017×658.
+
+Машина у колоннады и дорожное пространство 1969 года.
 
 ### 1970–1972 — Колоннада
 
