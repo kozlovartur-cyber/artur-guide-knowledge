@@ -30,6 +30,14 @@
 
 Автор: Не указан. Источник: фото открытка с одного из интернет-аукциона. [Карточка](https://pastvu.com/p/2087275) · [Файл](../images/pastvu/gagra/later/2087275.jpg) · 705×437.
 
+### 1923–1926 — Гостиница Жоэквара
+
+[![Гостиница Жоэквара (1923–1926)](../images/pastvu/gagra/later/609225.jpg)](../images/pastvu/gagra/later/609225.jpg)
+
+Автор: Не указан. Источник: http://spupper.livejournal.com/20012.html. [Карточка](https://pastvu.com/p/609225) · [Файл](../images/pastvu/gagra/later/609225.jpg) · 800×506.
+
+Фасад раннего корпуса, в подписи открытки — гостиница. Дата по PastVu; название нуждается в сопоставлении с историей гостиниц.
+
 ### 1930–1933 — Ущелье реки Жоэквара
 
 [![Ущелье реки Жоэквара (1930–1933)](../images/pastvu/gagra/later/1686269.jpg)](../images/pastvu/gagra/later/1686269.jpg)
@@ -55,6 +63,14 @@
 [![Жоэкварское ущелье (1933)](../images/pastvu/gagra/later/2537374.png)](../images/pastvu/gagra/later/2537374.png)
 
 Автор: Не указан. Источник: https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/vospominanija_vokrug_ploshhadi_v_starykh_gagrakh/2-1-0-140. [Карточка](https://pastvu.com/p/2537374) · [Файл](../images/pastvu/gagra/later/2537374.png) · 904×524.
+
+### 1935–1940 — Пансионат Жоэквара
+
+[![Пансионат Жоэквара (1935–1940)](../images/pastvu/gagra/later/586206.jpg)](../images/pastvu/gagra/later/586206.jpg)
+
+Автор: неизвестен. Источник: скан фотографии из личного собрания. [Карточка](https://pastvu.com/p/586206) · [Файл](../images/pastvu/gagra/later/586206.jpg) · 3217×2180.
+
+Довоенный вид пансионата и приморского сквера, позволяет сравнить с более поздними корпусами.
 
 ### 1946–1951 — Новый мост через реку Жоэквара
 
@@ -337,6 +353,14 @@
 [![Пансионат "Жоэквара" (1978–1979)](../images/pastvu/gagra/later/375755.jpg)](../images/pastvu/gagra/later/375755.jpg)
 
 Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375755) · [Файл](../images/pastvu/gagra/later/375755.jpg) · 1280×834.
+
+### 1978 — Гагра мостик через Жоэквару
+
+[![Гагра мостик через Жоэквару (1978)](../images/pastvu/gagra/later/557071.jpg)](../images/pastvu/gagra/later/557071.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив; https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/557071) · [Файл](../images/pastvu/gagra/later/557071.jpg) · 2901×4300.
+
+Цветной ракурс снизу на арочный пешеходный мостик, отличающийся от общих планов.
 
 ### 1979 — Мост через Жоэквару
 
