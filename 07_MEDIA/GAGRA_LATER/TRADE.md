@@ -14,6 +14,12 @@
 
 Центр площади до открытия торгового комплекса к 1980 году; фонтан и мост на фоне ущелья.
 
+### 1973 — Площадь Гагарина
+
+[![Площадь Гагарина (1973)](../images/pastvu/gagra/later/2537433.png)](../images/pastvu/gagra/later/2537433.png)
+
+Автор: Не указан. Источник: https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/vospominanija_vokrug_ploshhadi_v_starykh_gagrakh/2-1-0-140. [Карточка](https://pastvu.com/p/2537433) · [Файл](../images/pastvu/gagra/later/2537433.png) · 902×666.
+
 ### 1978–1979 — На мосту через Жоэквару
 
 [![На мосту через Жоэквару (1978–1979)](../images/pastvu/gagra/later/375753.jpg)](../images/pastvu/gagra/later/375753.jpg)
