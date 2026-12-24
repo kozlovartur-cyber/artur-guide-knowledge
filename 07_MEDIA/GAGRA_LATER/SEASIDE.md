@@ -18,6 +18,18 @@
 
 Автор: Н. Сысоев. Источник: https://auction.ru/offer/gagry_vid_na_park_1935_g-i5539393934. [Карточка](https://pastvu.com/p/2440316) · [Файл](../images/pastvu/gagra/later/2440316.jpg) · 820×571.
 
+### 1939 — Набережная
+
+[![Набережная (1939)](../images/pastvu/gagra/later/2024791.jpg)](../images/pastvu/gagra/later/2024791.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/item/308896324. [Карточка](https://pastvu.com/p/2024791) · [Файл](../images/pastvu/gagra/later/2024791.jpg) · 1193×753.
+
+### 1950 — Вид на город
+
+[![Вид на город (1950)](../images/pastvu/gagra/later/1922201.jpg)](../images/pastvu/gagra/later/1922201.jpg)
+
+Автор: неизвестен. Источник: https://meshok.net/item/235853824_11957. [Карточка](https://pastvu.com/p/1922201) · [Файл](../images/pastvu/gagra/later/1922201.jpg) · 1804×1251.
+
 ### 1950–1955 — На набережной
 
 [![На набережной (1950–1955)](../images/pastvu/gagra/later/2359530.jpg)](../images/pastvu/gagra/later/2359530.jpg)
@@ -31,6 +43,12 @@
 [![У причала (1950–1955)](../images/pastvu/gagra/later/2359529.jpg)](../images/pastvu/gagra/later/2359529.jpg)
 
 Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/2359529) · [Файл](../images/pastvu/gagra/later/2359529.jpg) · 3168×2161.
+
+### 1955–1957 — Набережная
+
+[![Набережная (1955–1957)](../images/pastvu/gagra/later/1938513.jpg)](../images/pastvu/gagra/later/1938513.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1938513) · [Файл](../images/pastvu/gagra/later/1938513.jpg) · 3272×2141.
 
 ### 1962 — Гагра
 
@@ -123,3 +141,15 @@
 Автор: Vladimir Akimov. Источник: https://sputnikmediabank.com/media/34590.html. [Карточка](https://pastvu.com/p/2630301) · [Файл](../images/pastvu/gagra/later/2630301.png) · 1381×1023.
 
 Оригинальное название: Abkhazia's Black Sea coast.
+
+### 1989 — Набережная в приморском парке
+
+[![Набережная в приморском парке (1989)](../images/pastvu/gagra/later/2009004.jpg)](../images/pastvu/gagra/later/2009004.jpg)
+
+Автор: из архива Анатолия Плотникова. Источник: https://www.flickr.com/photos/150162465@N03/36528819813/in/album-72157686376359040/. [Карточка](https://pastvu.com/p/2009004) · [Файл](../images/pastvu/gagra/later/2009004.jpg) · 3156×2142.
+
+### 1989 — Набережная ночью
+
+[![Набережная ночью (1989)](../images/pastvu/gagra/later/1998638.jpg)](../images/pastvu/gagra/later/1998638.jpg)
+
+Автор: из архива Анатолия Плотникова. Источник: https://www.flickr.com/photos/150162465@N03/37341557165/in/album-72157686376359040/. [Карточка](https://pastvu.com/p/1998638) · [Файл](../images/pastvu/gagra/later/1998638.jpg) · 3168×2202.
