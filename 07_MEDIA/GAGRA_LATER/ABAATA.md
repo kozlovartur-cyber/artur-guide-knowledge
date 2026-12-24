@@ -21,3 +21,9 @@
 [![Храм Святого Ипатия (1995–2000)](../images/pastvu/gagra/later/2476311.jpg)](../images/pastvu/gagra/later/2476311.jpg)
 
 Автор: М.Е. Дмитриев (1943 - 2022). Источник: архив Фонда "Байтик". [Карточка](https://pastvu.com/p/2476311) · [Файл](../images/pastvu/gagra/later/2476311.jpg) · 703×1023.
+
+### 1931–1934 — Общий вид на сквер в крепости
+
+[![Общий вид на сквер в крепости (1931–1934)](../images/pastvu/gagra/later/1686188.jpg)](../images/pastvu/gagra/later/1686188.jpg)
+
+Автор: Н. Сысоев. Источник: https://meshok.net/item/278553980. [Карточка](https://pastvu.com/p/1686188) · [Файл](../images/pastvu/gagra/later/1686188.jpg) · 922×601.

@@ -304,3 +304,33 @@
 Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/1820275) · [Файл](../images/pastvu/gagra/later/1820275.jpg) · 7002×4772.
 
 [Игра в «Чехарду», 1927–1928](https://pastvu.com/p/1805078) — ссылка на карточку, оригинал не сохранён до уточнения прав.
+
+### 1965–1975 — Фонтан «Три грации»
+
+[![Фонтан «Три грации» (1965–1975)](../images/pastvu/gagra/later/1722202.jpg)](../images/pastvu/gagra/later/1722202.jpg)
+
+Автор: В. Мусатов. Источник: https://www.kommersant.ru/doc/5491366?from=doc_vrez. [Карточка](https://pastvu.com/p/1722202) · [Файл](../images/pastvu/gagra/later/1722202.jpg) · 776×794.
+
+### 1967 — Бюст Шота Руставели над гротом
+
+[![Бюст Шота Руставели над гротом (1967)](../images/pastvu/gagra/later/1723431.jpg)](../images/pastvu/gagra/later/1723431.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1723431) · [Файл](../images/pastvu/gagra/later/1723431.jpg) · 1769×1064.
+
+### 1967 — Пруд в Приморском парке
+
+[![Пруд в Приморском парке (1967)](../images/pastvu/gagra/later/1723455.jpg)](../images/pastvu/gagra/later/1723455.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1723455) · [Файл](../images/pastvu/gagra/later/1723455.jpg) · 1794×1064.
+
+### 1984 — Комсомольский парк
+
+[![Комсомольский парк (1984)](../images/pastvu/gagra/later/1793726.jpg)](../images/pastvu/gagra/later/1793726.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/1793726) · [Файл](../images/pastvu/gagra/later/1793726.jpg) · 8239×5977.
+
+### 1988–1990 — Комсомольский парк
+
+[![Комсомольский парк (1988–1990)](../images/pastvu/gagra/later/1707086.jpg)](../images/pastvu/gagra/later/1707086.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707086) · [Файл](../images/pastvu/gagra/later/1707086.jpg) · 4636×3428.

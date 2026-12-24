@@ -428,3 +428,99 @@
 [![Вид на начало улицы Демерджипа (2000)](../images/pastvu/gagra/later/1820408.jpg)](../images/pastvu/gagra/later/1820408.jpg)
 
 Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/1820408) · [Файл](../images/pastvu/gagra/later/1820408.jpg) · 7002×4726.
+
+### 1958–1959 — Туалет на станции «Павильон»
+
+[![Туалет на станции «Павильон» (1958–1959)](../images/pastvu/gagra/later/1757223.jpg)](../images/pastvu/gagra/later/1757223.jpg)
+
+Автор: Нефёдов Станислав Владимирович. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1757223) · [Файл](../images/pastvu/gagra/later/1757223.jpg) · 3091×2109.
+
+### 1960 — На террасе Морвокзала
+
+[![На террасе Морвокзала (1960)](../images/pastvu/gagra/later/1733111.jpg)](../images/pastvu/gagra/later/1733111.jpg)
+
+Автор: неизвестен (знакомый Лаптева). Источник: https://disk.yandex.ru/a/PzaZyIlG3ZPySY. [Карточка](https://pastvu.com/p/1733111) · [Файл](../images/pastvu/gagra/later/1733111.jpg) · 1280×873.
+
+### 1960–1965 — Морвокзал
+
+[![Морвокзал (1960–1965)](../images/pastvu/gagra/later/1782621.jpg)](../images/pastvu/gagra/later/1782621.jpg)
+
+Автор: неизвестен. Источник: https://meshok.net/item/223463386. [Карточка](https://pastvu.com/p/1782621) · [Файл](../images/pastvu/gagra/later/1782621.jpg) · 1024×725.
+
+### 1964–1966 — Мостик через речку Гагрипш
+
+[![Мостик через речку Гагрипш (1964–1966)](../images/pastvu/gagra/later/1715332.jpg)](../images/pastvu/gagra/later/1715332.jpg)
+
+Автор: Юрий Немытов. Источник: Личный архив Аллы Талачёвой. [Карточка](https://pastvu.com/p/1715332) · [Файл](../images/pastvu/gagra/later/1715332.jpg) · 1000×690.
+
+### 1965–1985 — Вокзал станции Гагрипш
+
+[![Вокзал станции Гагрипш (1965–1985)](../images/pastvu/gagra/later/1722180.jpg)](../images/pastvu/gagra/later/1722180.jpg)
+
+Автор: А. Лобов. Источник: https://www.kommersant.ru/doc/5491366?from=doc_vrez. [Карточка](https://pastvu.com/p/1722180) · [Файл](../images/pastvu/gagra/later/1722180.jpg) · 1086×794.
+
+### 1967 — Мостик через реку Жвава-Квара
+
+[![Мостик через реку Жвава-Квара (1967)](../images/pastvu/gagra/later/1723440.jpg)](../images/pastvu/gagra/later/1723440.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1723440) · [Файл](../images/pastvu/gagra/later/1723440.jpg) · 1788×1064.
+
+### 1967 — Гагра
+
+[![Гагра (1967)](../images/pastvu/gagra/later/1773432.jpg)](../images/pastvu/gagra/later/1773432.jpg)
+
+Автор: Нефёдов Станислав Владимирович. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1773432) · [Файл](../images/pastvu/gagra/later/1773432.jpg) · 3391×2252.
+
+### 1968 — Вид на проспект Руставели
+
+[![Вид на проспект Руставели (1968)](../images/pastvu/gagra/later/1738910.jpg)](../images/pastvu/gagra/later/1738910.jpg)
+
+Автор: неизвестен. Источник: https://aphazeti.livejournal.com/10880.html. [Карточка](https://pastvu.com/p/1738910) · [Файл](../images/pastvu/gagra/later/1738910.jpg) · 1779×1184.
+
+### 1973–1976 — Проспект Руставели
+
+[![Проспект Руставели (1973–1976)](../images/pastvu/gagra/later/1706252.png)](../images/pastvu/gagra/later/1706252.png)
+
+Автор: Ivane Dvali. Источник: https://kolga.ge/exhibitions/ivane-dvali. [Карточка](https://pastvu.com/p/1706252) · [Файл](../images/pastvu/gagra/later/1706252.png) · 1200×920.
+
+### 1978 — Нижняя станция канатной дороги
+
+[![Нижняя станция канатной дороги (1978)](../images/pastvu/gagra/later/1739920.jpg)](../images/pastvu/gagra/later/1739920.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1739920) · [Файл](../images/pastvu/gagra/later/1739920.jpg) · 1778×1064.
+
+### 1978 — Канатная дорога
+
+[![Канатная дорога (1978)](../images/pastvu/gagra/later/1739922.jpg)](../images/pastvu/gagra/later/1739922.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1739922) · [Файл](../images/pastvu/gagra/later/1739922.jpg) · 1784×1553.
+
+### 1979 — «ГАГРА» в Гагре (прогулочный катер у причала)
+
+[![«ГАГРА» в Гагре (прогулочный катер у причала) (1979)](../images/pastvu/gagra/later/1747168.jpg)](../images/pastvu/gagra/later/1747168.jpg)
+
+Автор: Alexander Jiroušek. Источник: https://fleetphoto.ru/photo/105436/. [Карточка](https://pastvu.com/p/1747168) · [Файл](../images/pastvu/gagra/later/1747168.jpg) · 1365×1114.
+
+### 1987 — На платформе «Гагра — Павильон»
+
+[![На платформе «Гагра — Павильон» (1987)](../images/pastvu/gagra/later/1685381.jpg)](../images/pastvu/gagra/later/1685381.jpg)
+
+Автор: Саломатов В.В.. Источник: Из личного фотоархива Саломатова В.В.. [Карточка](https://pastvu.com/p/1685381) · [Файл](../images/pastvu/gagra/later/1685381.jpg) · 2835×1934.
+
+### 1988–1990 — Городская зона отдыха
+
+[![Городская зона отдыха (1988–1990)](../images/pastvu/gagra/later/1707890.jpg)](../images/pastvu/gagra/later/1707890.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707890) · [Файл](../images/pastvu/gagra/later/1707890.jpg) · 3277×4707.
+
+### 1988–1990 — Кафе-бар «Каравелла»
+
+[![Кафе-бар «Каравелла» (1988–1990)](../images/pastvu/gagra/later/1707892.jpg)](../images/pastvu/gagra/later/1707892.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707892) · [Файл](../images/pastvu/gagra/later/1707892.jpg) · 4636×3373.
+
+### 1988–1990 — Жилой массив
+
+[![Жилой массив (1988–1990)](../images/pastvu/gagra/later/1707911.jpg)](../images/pastvu/gagra/later/1707911.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707911) · [Файл](../images/pastvu/gagra/later/1707911.jpg) · 4618×3373.

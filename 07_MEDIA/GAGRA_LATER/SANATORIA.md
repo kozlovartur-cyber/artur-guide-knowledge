@@ -432,3 +432,59 @@
 [![Вид на д/о «Архфонд» (1993–1995)](../images/pastvu/gagra/later/1875458.jpg)](../images/pastvu/gagra/later/1875458.jpg)
 
 Автор: Галина Парцикян. Источник: Скан фотографии из личного архива. [Карточка](https://pastvu.com/p/1875458) · [Файл](../images/pastvu/gagra/later/1875458.jpg) · 5296×3602.
+
+### 1959 — 3-й корпус санатория «Чайка»
+
+[![3-й корпус санатория «Чайка» (1959)](../images/pastvu/gagra/later/1754550.jpg)](../images/pastvu/gagra/later/1754550.jpg)
+
+Автор: Нефёдов Станислав Владимирович. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1754550) · [Файл](../images/pastvu/gagra/later/1754550.jpg) · 1916×2945.
+
+### 1962 — Бывший замок принца Ольденбургского (санаторий им. Сталина, затем пансионат «Чайка»)
+
+[![Бывший замок принца Ольденбургского (санаторий им. Сталина, затем пансионат «Чайка») (1962)](../images/pastvu/gagra/later/1683254.jpg)](../images/pastvu/gagra/later/1683254.jpg)
+
+Автор: Не указан. Источник: https://ic.pics.livejournal.com/zuborobo/24779389/14077989/14077989_original.jpg. [Карточка](https://pastvu.com/p/1683254) · [Файл](../images/pastvu/gagra/later/1683254.jpg) · 1623×1146.
+
+### 1964–1966 — Дом отдыха имени XVII партсъезда
+
+[![Дом отдыха имени XVII партсъезда (1964–1966)](../images/pastvu/gagra/later/1715333.jpg)](../images/pastvu/gagra/later/1715333.jpg)
+
+Автор: Юрий Немытов. Источник: Личный архив Аллы Талачёвой. [Карточка](https://pastvu.com/p/1715333) · [Файл](../images/pastvu/gagra/later/1715333.jpg) · 1000×624.
+
+### 1966–1968 — Пансионат «Грузия»
+
+[![Пансионат «Грузия» (1966–1968)](../images/pastvu/gagra/later/1695416.jpg)](../images/pastvu/gagra/later/1695416.jpg)
+
+Автор: В. Панов. Источник: https://goskatalog.ru/portal/#/collections?id=38264492. [Карточка](https://pastvu.com/p/1695416) · [Файл](../images/pastvu/gagra/later/1695416.jpg) · 1273×966.
+
+### 1966–1968 — Санаторий «Грузия»
+
+[![Санаторий «Грузия» (1966–1968)](../images/pastvu/gagra/later/1695417.jpg)](../images/pastvu/gagra/later/1695417.jpg)
+
+Автор: Ф. Соломатин. Источник: https://goskatalog.ru/portal/#/collections?id=38265018. [Карточка](https://pastvu.com/p/1695417) · [Файл](../images/pastvu/gagra/later/1695417.jpg) · 730×881.
+
+### 1972 — Вид из пансионата Гагра
+
+[![Вид из пансионата Гагра (1972)](../images/pastvu/gagra/later/1712064.jpg)](../images/pastvu/gagra/later/1712064.jpg)
+
+Автор: Иван Двали. Источник: https://www.facebook.com/positiveareageorgia/photos/pb.100063524020097.-2207520000./3252485521697443/?type=3. [Карточка](https://pastvu.com/p/1712064) · [Файл](../images/pastvu/gagra/later/1712064.jpg) · 753×982.
+
+### 1975–1990 — Пансионат «Чайка»
+
+[![Пансионат «Чайка» (1975–1990)](../images/pastvu/gagra/later/1722158.jpg)](../images/pastvu/gagra/later/1722158.jpg)
+
+Автор: В. Мусатов. Источник: https://www.kommersant.ru/doc/5491366?from=doc_vrez. [Карточка](https://pastvu.com/p/1722158) · [Файл](../images/pastvu/gagra/later/1722158.jpg) · 1090×794.
+
+### 1988–1990 — Климато-бальнеологический реабилитационный центр
+
+[![Климато-бальнеологический реабилитационный центр (1988–1990)](../images/pastvu/gagra/later/1707132.jpg)](../images/pastvu/gagra/later/1707132.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707132) · [Файл](../images/pastvu/gagra/later/1707132.jpg) · 4618×3317.
+
+### 1988–1990 — Гостиница «Абхазия»
+
+[![Гостиница «Абхазия» (1988–1990)](../images/pastvu/gagra/later/1707904.jpg)](../images/pastvu/gagra/later/1707904.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707904) · [Файл](../images/pastvu/gagra/later/1707904.jpg) · 4618×3410.
+
+[Отдыхающие санатория им. А. Рыкова 1927–1928, снимок 1](https://pastvu.com/p/1804311) и [снимок 2](https://pastvu.com/p/1804310), автор САККО, Национальная библиотека Грузии. Оригиналы оставлены ссылками до уточнения прав. Название здравницы приводится по карточкам; её точная историческая идентификация требует проверки.

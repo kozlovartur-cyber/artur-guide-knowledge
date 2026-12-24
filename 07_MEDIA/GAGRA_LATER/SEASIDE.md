@@ -182,3 +182,51 @@
 Автор: Александр Лавров. Источник: скан с негатива из личного архива. [Карточка](https://pastvu.com/p/1873391) · [Файл](../images/pastvu/gagra/later/1873391.jpg) · 1108×1726.
 
 Дополнительные ссылки: [Панорама бухты 1980–1989](https://pastvu.com/p/1821431) (большой оригинал); [Вид с причала, 1927–1928](https://pastvu.com/p/1805067) — только ссылка до уточнения прав.
+
+### 1930–1939 — Пляж и теплоход на рейде
+
+[![Пляж и теплоход на рейде (1930–1939)](../images/pastvu/gagra/later/1695430.jpg)](../images/pastvu/gagra/later/1695430.jpg)
+
+Автор: неизвестен. Источник: https://goskatalog.ru/portal/#/collections?id=28818140. [Карточка](https://pastvu.com/p/1695430) · [Файл](../images/pastvu/gagra/later/1695430.jpg) · 900×584.
+
+### 1964–1966 — Приморская набережная
+
+[![Приморская набережная (1964–1966)](../images/pastvu/gagra/later/1715335.jpg)](../images/pastvu/gagra/later/1715335.jpg)
+
+Автор: Юрий Немытов. Источник: Личный архив Аллы Талачёвой. [Карточка](https://pastvu.com/p/1715335) · [Файл](../images/pastvu/gagra/later/1715335.jpg) · 1000×652.
+
+### 1965–1966 — На пляже в Новой Гагре (ул. Ниношвили)
+
+[![На пляже в Новой Гагре (ул. Ниношвили) (1965–1966)](../images/pastvu/gagra/later/1744381.jpg)](../images/pastvu/gagra/later/1744381.jpg)
+
+Автор: Не указан. Источник: Не указан. [Карточка](https://pastvu.com/p/1744381) · [Файл](../images/pastvu/gagra/later/1744381.jpg) · 3127×2216.
+
+### 1967 — Гагра с моря
+
+[![Гагра с моря (1967)](../images/pastvu/gagra/later/1723412.jpg)](../images/pastvu/gagra/later/1723412.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1723412) · [Файл](../images/pastvu/gagra/later/1723412.jpg) · 1781×1064.
+
+### 1967 — Вид в сторону санатория Украина
+
+[![Вид в сторону санатория Украина (1967)](../images/pastvu/gagra/later/1773433.jpg)](../images/pastvu/gagra/later/1773433.jpg)
+
+Автор: Нефёдов Станислав Владимирович. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1773433) · [Файл](../images/pastvu/gagra/later/1773433.jpg) · 3302×2252.
+
+### 1968 — На общественном пляже
+
+[![На общественном пляже (1968)](../images/pastvu/gagra/later/1738982.jpg)](../images/pastvu/gagra/later/1738982.jpg)
+
+Автор: неизвестен. Источник: https://aphazeti.livejournal.com/10880.html. [Карточка](https://pastvu.com/p/1738982) · [Файл](../images/pastvu/gagra/later/1738982.jpg) · 1767×1189.
+
+### 1978 — Вид на Гагру с верхней станции канатной дороги
+
+[![Вид на Гагру с верхней станции канатной дороги (1978)](../images/pastvu/gagra/later/1739906.jpg)](../images/pastvu/gagra/later/1739906.jpg)
+
+Автор: Не указан. Источник: семейный архив. [Карточка](https://pastvu.com/p/1739906) · [Файл](../images/pastvu/gagra/later/1739906.jpg) · 1784×1064.
+
+### 1988–1990 — Набережная Приморского парка
+
+[![Набережная Приморского парка (1988–1990)](../images/pastvu/gagra/later/1707099.jpg)](../images/pastvu/gagra/later/1707099.jpg)
+
+Автор: А. Козловский. Источник: https://foto-history.livejournal.com/12098400.html. [Карточка](https://pastvu.com/p/1707099) · [Файл](../images/pastvu/gagra/later/1707099.jpg) · 3350×4726.

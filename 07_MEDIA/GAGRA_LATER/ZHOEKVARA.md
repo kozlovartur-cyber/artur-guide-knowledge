@@ -469,3 +469,15 @@
 Автор: В. Сокирко. Источник: http://spupper.livejournal.com/20012.html. [Карточка](https://pastvu.com/p/610351) · [Файл](../images/pastvu/gagra/later/610351.jpg) · 800×592.
 
 Вид прогулочной крытой площадки в сквере санатория, 1986.
+
+### 1962 — Площадь Гагарина
+
+[![Площадь Гагарина (1962)](../images/pastvu/gagra/later/1683252.jpg)](../images/pastvu/gagra/later/1683252.jpg)
+
+Автор: Не указан. Источник: https://ic.pics.livejournal.com/zuborobo/24779389/14078457/14078457_original.jpg. [Карточка](https://pastvu.com/p/1683252) · [Файл](../images/pastvu/gagra/later/1683252.jpg) · 1664×1146.
+
+### 1965 — Площадь Гагарина
+
+[![Площадь Гагарина (1965)](../images/pastvu/gagra/later/1802040.jpg)](../images/pastvu/gagra/later/1802040.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/item/291790123. [Карточка](https://pastvu.com/p/1802040) · [Файл](../images/pastvu/gagra/later/1802040.jpg) · 758×482.
