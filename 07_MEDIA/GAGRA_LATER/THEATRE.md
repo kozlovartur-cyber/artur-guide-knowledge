@@ -16,6 +16,18 @@
 
 Автор: неизвестен. Источник: скан фотографии из личного собрания. [Карточка](https://pastvu.com/p/624343) · [Файл](../images/pastvu/gagra/later/624343.jpg) · 5451×3708.
 
+### 1956 — Кинотеатр "Гагра"
+
+[![Кинотеатр "Гагра" (1956)](../images/pastvu/gagra/later/2019889.jpg)](../images/pastvu/gagra/later/2019889.jpg)
+
+Автор: неизвестен. Источник: https://zuborobo.livejournal.com/1812807.html. [Карточка](https://pastvu.com/p/2019889) · [Файл](../images/pastvu/gagra/later/2019889.jpg) · 525×819.
+
+### 1958–1965 — Кинотеатр "Гагра"
+
+[![Кинотеатр "Гагра" (1958–1965)](../images/pastvu/gagra/later/1970431.jpg)](../images/pastvu/gagra/later/1970431.jpg)
+
+Автор: C.М. Ермаков. Источник: https://asta-awi.livejournal.com/62566.html. [Карточка](https://pastvu.com/p/1970431) · [Файл](../images/pastvu/gagra/later/1970431.jpg) · 800×567.
+
 ### 1961–1962 — Кинотеатр "Гагра"
 
 [![Кинотеатр "Гагра" (1961–1962)](../images/pastvu/gagra/later/2234167.jpg)](../images/pastvu/gagra/later/2234167.jpg)
@@ -65,3 +77,4 @@
 [![Общий вид здания кинотеатра «Гагра» (1985)](../images/pastvu/gagra/later/1201041.jpg)](../images/pastvu/gagra/later/1201041.jpg)
 
 Автор: Гельфер М.. Источник: http://apsnyteka.org/3721-Abkhazia_turisticheskaya_2019.html. [Карточка](https://pastvu.com/p/1201041) · [Файл](../images/pastvu/gagra/later/1201041.jpg) · 1417×1330.
+
