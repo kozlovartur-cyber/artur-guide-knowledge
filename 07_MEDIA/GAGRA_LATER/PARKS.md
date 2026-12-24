@@ -468,3 +468,21 @@
 [![Гагра. Парк (1985)](../images/pastvu/gagra/later/993603.jpg)](../images/pastvu/gagra/later/993603.jpg)
 
 Автор: Г. Костенко. Источник: https://starina.ru/item/84973006. [Карточка](https://pastvu.com/p/993603) · [Файл](../images/pastvu/gagra/later/993603.jpg) · 1827×1325.
+
+### 1962 — Зооуголок
+
+[![Зооуголок (1962)](../images/pastvu/gagra/later/670231.jpg)](../images/pastvu/gagra/later/670231.jpg)
+
+Автор: С.М. Ермаков. Источник: архив К.П. Рязанова. [Карточка](https://pastvu.com/p/670231) · [Файл](../images/pastvu/gagra/later/670231.jpg) · 3243×2174.
+
+### 1965–1973 — Комсомольский парк
+
+[![Комсомольский парк (1965–1973)](../images/pastvu/gagra/later/871016.jpg)](../images/pastvu/gagra/later/871016.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/871016) · [Файл](../images/pastvu/gagra/later/871016.jpg) · 3318×2276.
+
+### 1967 — Грот Ш. Руставели
+
+[![Грот Ш. Руставели (1967)](../images/pastvu/gagra/later/779413.jpg)](../images/pastvu/gagra/later/779413.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/779413) · [Файл](../images/pastvu/gagra/later/779413.jpg) · 4117×2630.

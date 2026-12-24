@@ -67,3 +67,15 @@
 [![Церковь Святого Ипатия в Гагре (1984)](../images/pastvu/gagra/later/1000592.jpg)](../images/pastvu/gagra/later/1000592.jpg)
 
 Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/192326.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000592) · [Файл](../images/pastvu/gagra/later/1000592.jpg) · 1682×1056.
+
+### 1967 — Крепость
+
+[![Крепость (1967)](../images/pastvu/gagra/later/779396.jpg)](../images/pastvu/gagra/later/779396.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/779396) · [Файл](../images/pastvu/gagra/later/779396.jpg) · 4480×3023.
+
+### 1982 — Церковь Ипатия Гагрского (Покрова Богородицы)
+
+[![Церковь Ипатия Гагрского (Покрова Богородицы) (1982)](../images/pastvu/gagra/later/891494.jpg)](../images/pastvu/gagra/later/891494.jpg)
+
+Автор: Сергей Бессмертный. Источник: Архив автора. [Карточка](https://pastvu.com/p/891494) · [Файл](../images/pastvu/gagra/later/891494.jpg) · 1609×1105.

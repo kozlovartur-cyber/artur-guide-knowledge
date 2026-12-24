@@ -190,3 +190,27 @@
 Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949923) · [Файл](../images/pastvu/gagra/later/949923.jpg) · 975×688.
 
 [Карточка 1025394](https://pastvu.com/p/1025394), 1955, М. Альперт и Г. Петрусов: [источник НБ Грузии](http://dspace.nplg.gov.ge/handle/1234/73231), файл не скопирован до уточнения прав; исходная подпись ошибочно или условно называет вид ресторана гостиницей.
+
+### 1926 — Санаторская столовая (Ресторан «Гагрипш»)
+
+[![Санаторская столовая (Ресторан «Гагрипш») (1926)](../images/pastvu/gagra/later/692643.jpg)](../images/pastvu/gagra/later/692643.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=72824491. [Карточка](https://pastvu.com/p/692643) · [Файл](../images/pastvu/gagra/later/692643.jpg) · 908×1429.
+
+### 1934 — Гагры. Экскурсия Красных стрелков
+
+[![Гагры. Экскурсия Красных стрелков (1934)](../images/pastvu/gagra/later/949626.jpg)](../images/pastvu/gagra/later/949626.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949626) · [Файл](../images/pastvu/gagra/later/949626.jpg) · 957×698.
+
+### 1938 — Гагры. Гагрипш, выборы
+
+[![Гагры. Гагрипш, выборы (1938)](../images/pastvu/gagra/later/949627.jpg)](../images/pastvu/gagra/later/949627.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949627) · [Файл](../images/pastvu/gagra/later/949627.jpg) · 800×622.
+
+### 1960–1970 — Гагры. Ресторан "Гагрипш"
+
+[![Гагры. Ресторан "Гагрипш" (1960–1970)](../images/pastvu/gagra/later/949623.jpg)](../images/pastvu/gagra/later/949623.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949623) · [Файл](../images/pastvu/gagra/later/949623.jpg) · 1024×771.

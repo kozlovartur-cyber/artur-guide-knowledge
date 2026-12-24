@@ -151,3 +151,27 @@
 [![Гагра. Городской рынок (1990)](../images/pastvu/gagra/later/1050458.jpg)](../images/pastvu/gagra/later/1050458.jpg)
 
 Автор: Не указан. Источник: https://zen.yandex.ru/media/moi90e/v-abhaziiu-na-gaz63-picunda-1990g-5e2b44de4e057700adbc947b?&secdata=CM2UjNz9LSAMMICgAQ%3D%3D. [Карточка](https://pastvu.com/p/1050458) · [Файл](../images/pastvu/gagra/later/1050458.jpg) · 1200×788.
+
+### 1960 — Диэтический ресторан "Гагра"
+
+[![Диэтический ресторан "Гагра" (1960)](../images/pastvu/gagra/later/661347.jpg)](../images/pastvu/gagra/later/661347.jpg)
+
+Автор: И.Г. Авдеев. Источник: Личный архив (негатив). [Карточка](https://pastvu.com/p/661347) · [Файл](../images/pastvu/gagra/later/661347.jpg) · 1600×1092.
+
+### 1967 — Площадь Гагарина
+
+[![Площадь Гагарина (1967)](../images/pastvu/gagra/later/779387.jpg)](../images/pastvu/gagra/later/779387.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/779387) · [Файл](../images/pastvu/gagra/later/779387.jpg) · 4490×2969.
+
+### 1979 — У винного магазина
+
+[![У винного магазина (1979)](../images/pastvu/gagra/later/904130.jpg)](../images/pastvu/gagra/later/904130.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/904130) · [Файл](../images/pastvu/gagra/later/904130.jpg) · 3638×2583.
+
+### 1979 — Кафе "Рица"
+
+[![Кафе "Рица" (1979)](../images/pastvu/gagra/later/904128.jpg)](../images/pastvu/gagra/later/904128.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/904128) · [Файл](../images/pastvu/gagra/later/904128.jpg) · 4085×2859.

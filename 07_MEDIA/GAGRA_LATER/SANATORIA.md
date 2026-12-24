@@ -870,3 +870,65 @@
 Краеведческое исследование [«Старая „Новая“» (2015)](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/ostatki_byloj_roskoshi/2-1-0-80) связывает гостиницу с ранним железобетонным строительством А. Я. Дубова в 1903–1904 гг. По реконструкции автора, к началу 1905 года шесть этажей были отделаны, первые 37 номеров готовы к приёму гостей; номера имели телефоны и балконы, здание отапливалось паром. Нумерация номеров обеих гостиниц была общей. Это изложение местного исследования, проектную и ведомственную документацию отдельно не проверяли.
 
 По [исследованию «Дом отдыха НКПС» (2013)](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/raznye_sudby_rogatykh_domov_i_dom_otdykha_nkps/2-1-0-72), неоготический особняк над «Гагрипшем» использовался как дом отдыха Наркомфина в 1933-м, позднее железнодорожная здравница, а в 1956-м вошёл в состав «Скалы»; автор связывает переход к лечебному профилю корпуса с открытием нового здания после 1972 года. Первоначальный владелец и версия о железнодорожной больнице документально не установлены.
+
+### 1920–1930 — Гаргры. Гостиница
+
+[![Гаргры. Гостиница (1920–1930)](../images/pastvu/gagra/later/949616.jpg)](../images/pastvu/gagra/later/949616.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh/2-1-0-81. [Карточка](https://pastvu.com/p/949616) · [Файл](../images/pastvu/gagra/later/949616.jpg) · 1024×710.
+
+### 1932–1936 — "Юноша с веслом"
+
+[!["Юноша с веслом" (1932–1936)](../images/pastvu/gagra/later/666053.jpg)](../images/pastvu/gagra/later/666053.jpg)
+
+Автор: Г.Петрусов. Источник: https://russiainphoto.ru/photos/32742. [Карточка](https://pastvu.com/p/666053) · [Файл](../images/pastvu/gagra/later/666053.jpg) · 800×537.
+
+[Музейная карточка проекта «История России в фотографиях»](https://russiainphoto.ru/photos/32742/), источник МАММ/МДФ: автор Георгий Петрусов, санаторий имени Челюскинцев, дата 1935–1939. Даты PastVu 1932–1936 сохранены как исходная атрибуция; для рассказа предпочтительна музейная датировка.
+
+### 1933 — Гагры. Вход в гостиницу Гагрипш
+
+[![Гагры. Вход в гостиницу Гагрипш (1933)](../images/pastvu/gagra/later/949585.jpg)](../images/pastvu/gagra/later/949585.jpg)
+
+Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh/2-1-0-81. [Карточка](https://pastvu.com/p/949585) · [Файл](../images/pastvu/gagra/later/949585.jpg) · 575×897.
+
+### 1937 — Отдыхающие на зарядке
+
+[![Отдыхающие на зарядке (1937)](../images/pastvu/gagra/later/904690.jpg)](../images/pastvu/gagra/later/904690.jpg)
+
+Автор: Не указан. Источник: https://humus.livejournal.com/3453966.html. [Карточка](https://pastvu.com/p/904690) · [Файл](../images/pastvu/gagra/later/904690.jpg) · 1280×954.
+
+### 1956 — Дом отдыха "Чай-Грузия"
+
+[![Дом отдыха "Чай-Грузия" (1956)](../images/pastvu/gagra/later/802454.jpg)](../images/pastvu/gagra/later/802454.jpg)
+
+Автор: Не указан. Источник: Личный архив. [Карточка](https://pastvu.com/p/802454) · [Файл](../images/pastvu/gagra/later/802454.jpg) · 2895×4143.
+
+### 1957–1960 — Дом отдыха "Чай-Грузия"
+
+[![Дом отдыха "Чай-Грузия" (1957–1960)](../images/pastvu/gagra/later/802450.jpg)](../images/pastvu/gagra/later/802450.jpg)
+
+Автор: Не указан. Источник: Личный архив. [Карточка](https://pastvu.com/p/802450) · [Файл](../images/pastvu/gagra/later/802450.jpg) · 1926×3164.
+
+### 1960–1970 — Пансионат «Грузия»
+
+[![Пансионат «Грузия» (1960–1970)](../images/pastvu/gagra/later/657020.jpg)](../images/pastvu/gagra/later/657020.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/next/users/sergeev-wowan/album/130598/view/697196?page=198. [Карточка](https://pastvu.com/p/657020) · [Файл](../images/pastvu/gagra/later/657020.jpg) · 1999×1253.
+
+### 1964 — Санаторий "Маяк"
+
+[![Санаторий "Маяк" (1964)](../images/pastvu/gagra/later/870075.jpg)](../images/pastvu/gagra/later/870075.jpg)
+
+Автор: Не указан. Источник: http://gagraved.ru/photo/sovetskie_pansionaty/majak/12. [Карточка](https://pastvu.com/p/870075) · [Файл](../images/pastvu/gagra/later/870075.jpg) · 648×1049.
+
+### 1982 — 3-й корпус санатория "Чайка"
+
+[![3-й корпус санатория "Чайка" (1982)](../images/pastvu/gagra/later/891489.jpg)](../images/pastvu/gagra/later/891489.jpg)
+
+Автор: Сергей Бессмертный. Источник: Архив автора. [Карточка](https://pastvu.com/p/891489) · [Файл](../images/pastvu/gagra/later/891489.jpg) · 1618×1105.
+
+### 1982 — Санаторий "Рица"
+
+[![Санаторий "Рица" (1982)](../images/pastvu/gagra/later/891127.jpg)](../images/pastvu/gagra/later/891127.jpg)
+
+Автор: Сергей Бессмертный. Источник: Архив автора. [Карточка](https://pastvu.com/p/891127) · [Файл](../images/pastvu/gagra/later/891127.jpg) · 1623×1105.

@@ -426,3 +426,33 @@
 [![Набережная в Гагре (1984)](../images/pastvu/gagra/later/1000610.jpg)](../images/pastvu/gagra/later/1000610.jpg)
 
 Автор: Анатолий Сирота. Источник: https://marinagra.livejournal.com/193352.html?utm_source=3userpost. [Карточка](https://pastvu.com/p/1000610) · [Файл](../images/pastvu/gagra/later/1000610.jpg) · 1669×1099.
+
+### 1930–1940 — Бульвар, Гагры
+
+[![Бульвар, Гагры (1930–1940)](../images/pastvu/gagra/later/911215.jpg)](../images/pastvu/gagra/later/911215.jpg)
+
+Автор: неизвестен. Источник: https://alisha-96.livejournal.com/42596.html?thread=62052. [Карточка](https://pastvu.com/p/911215) · [Файл](../images/pastvu/gagra/later/911215.jpg) · 750×482.
+
+### 1930–1940 — Гагры. Набережная
+
+[![Гагры. Набережная (1930–1940)](../images/pastvu/gagra/later/873691.jpg)](../images/pastvu/gagra/later/873691.jpg)
+
+Автор: И.Панов. Источник: https://russiainphoto.ru/search/photo/years-1930-1999/?index=1&paginate_page=62&page_size=10&page=86. [Карточка](https://pastvu.com/p/873691) · [Файл](../images/pastvu/gagra/later/873691.jpg) · 1637×1028.
+
+### 1935 — Вид из парка на теплоход "Грузия"
+
+[![Вид из парка на теплоход "Грузия" (1935)](../images/pastvu/gagra/later/935106.jpg)](../images/pastvu/gagra/later/935106.jpg)
+
+Автор: Н. Сысоев. Источник: https://meshok.net/item/97560166. [Карточка](https://pastvu.com/p/935106) · [Файл](../images/pastvu/gagra/later/935106.jpg) · 855×576.
+
+### 1960–1965 — На причале
+
+[![На причале (1960–1965)](../images/pastvu/gagra/later/850180.jpg)](../images/pastvu/gagra/later/850180.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/850180) · [Файл](../images/pastvu/gagra/later/850180.jpg) · 3382×2202.
+
+### 1960–1965 — У выхода на причал
+
+[![У выхода на причал (1960–1965)](../images/pastvu/gagra/later/850191.jpg)](../images/pastvu/gagra/later/850191.jpg)
+
+Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/850191) · [Файл](../images/pastvu/gagra/later/850191.jpg) · 3259×2195.
