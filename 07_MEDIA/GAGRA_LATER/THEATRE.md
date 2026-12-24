@@ -10,6 +10,14 @@
 
 Автор: И.Панов. Источник: Почтовая карточка СССР 1941 год. [Карточка](https://pastvu.com/p/1073900) · [Файл](../images/pastvu/gagra/later/1073900.webp) · 4857×3127 · копия WebP без потерь.
 
+### 1950–1959 — Кинотеатр "Гагра"
+
+[![Кинотеатр "Гагра" (1950–1959)](../images/pastvu/gagra/later/1917334.jpg)](../images/pastvu/gagra/later/1917334.jpg)
+
+Автор: неизвестен. Источник: https://meshok.net/item/281922213_28. [Карточка](https://pastvu.com/p/1917334) · [Файл](../images/pastvu/gagra/later/1917334.jpg) · 1677×1066.
+
+Вид на боковую часть фасада, ограду и чашу фонтана; датировка карточки широкая.
+
 ### 1955–1960 — Летний театр
 
 [![Летний театр (1955–1960)](../images/pastvu/gagra/later/624343.jpg)](../images/pastvu/gagra/later/624343.jpg)
@@ -35,6 +43,12 @@
 Автор: Семён Фридлянд. Источник: https://specialcollections.du.edu/islandora/object/codu%3A14911. [Карточка](https://pastvu.com/p/237827) · [Файл](../images/pastvu/gagra/later/237827.jpg) · 2006×1315.
 
 Атрибуция к архивной коллекции Семёна Фридлянда в Университете Денвера по карточке PastVu; сохранён цветной вид.
+
+### 1960–1963 — Зимний театр
+
+[![Зимний театр (1960–1963)](../images/pastvu/gagra/later/1886752.jpg)](../images/pastvu/gagra/later/1886752.jpg)
+
+Автор: Не указан. Источник: Скан негатива из личного архива. [Карточка](https://pastvu.com/p/1886752) · [Файл](../images/pastvu/gagra/later/1886752.jpg) · 3120×2285.
 
 ### 1961–1962 — Кинотеатр "Гагра"
 
@@ -74,6 +88,20 @@
 
 Автор: Иване Двали. Источник: https://archive.gov.ge/en/2019-1/ivane-dvalis-fotomatiane-2. [Карточка](https://pastvu.com/p/1244332) · [Файл](../images/pastvu/gagra/later/1244332.jpg) · 1890×1511.
 
+### 1977 — Зимний театр
+
+[![Зимний театр (1977)](../images/pastvu/gagra/later/1854229.jpg)](../images/pastvu/gagra/later/1854229.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1854229) · [Файл](../images/pastvu/gagra/later/1854229.jpg) · 1984×2986.
+
+### 1977 — У зимнего театра
+
+[![У зимнего театра (1977)](../images/pastvu/gagra/later/1854227.jpg)](../images/pastvu/gagra/later/1854227.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/1854227) · [Файл](../images/pastvu/gagra/later/1854227.jpg) · 3032×1972.
+
+Фрагмент подпорной стены, балюстрады и ступеней перед театром, 1977.
+
 ### 1984 — Кинотеатр "Гагра"
 
 [![Кинотеатр "Гагра" (1984)](../images/pastvu/gagra/later/995201.jpg)](../images/pastvu/gagra/later/995201.jpg)
@@ -91,4 +119,3 @@
 [![Кинотеатр "Гагра" (1989)](../images/pastvu/gagra/later/1059470.jpg)](../images/pastvu/gagra/later/1059470.jpg)
 
 Автор: неизвестен. Источник: https://123ru.net/gagra/203588961/. [Карточка](https://pastvu.com/p/1059470) · [Файл](../images/pastvu/gagra/later/1059470.jpg) · 4679×3405.
-
