@@ -54,3 +54,6 @@
 
 
 **Исторический контекст XIX века:** [Кавказская война, форты и Кбааде](../08_CAUCASIAN_WAR/CAUCASIAN_WAR_AND_SOCHI_FORTS.md); [переселение и новые аулы: документы 1867 и 1870 годов](../08_CAUCASIAN_WAR/DISPLACEMENT_AND_RESETTLEMENT.md).
+
+
+Лингвистическое дополнение: [Чирикба 2020, гл.9, с.111–115](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=114) сопоставляет название Хоста с местным Хәа́сҭа и Аридлар с родовым именем Арыдба. Это научные этимологии, соотнесённые с историческими написаниями; не сводить весь этнический и культурный ландшафт к одному роду. [Досье Хосты](../09_RUSSIAN_EMPIRE/KHOSTA_HISTORY.md) · [Адлер](../09_RUSSIAN_EMPIRE/ADLER_HISTORY.md).
