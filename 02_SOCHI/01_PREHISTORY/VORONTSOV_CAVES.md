@@ -66,3 +66,6 @@
 5. [Сочинский национальный парк — Л. Н. Соловьёв и пещерные памятники](https://npsochi.ru/news/issledovatelskaya_deyatelnost_ln_soloveva_na_territorii_sochinskogo_nacionalnogo_parka/).
 
 [К указателю Сочи](../README.md).
+
+
+Воронцовский массив связан с карстовыми истоками Кудепсты по научному исследованию 2023. [Долина Кудепсты](../09_RUSSIAN_EMPIRE/KUDEPSTA_HISTORY.md) и [каньоны Псахо](../14_NATURE/PSAKHO_CANYONS.md) раскрывают связь карста и поверхностных форм рельефа; не смешивать разные пещерные системы и гидрологические ветви.

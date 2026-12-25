@@ -60,3 +60,6 @@
 3. [Приказ №510 официальный документ](https://publication.pravo.gov.ru/document/0001202611160012) (страница не открылась инструментом); [скан регистрации Минюста](https://minjust.consultant.ru/files/60782#page=1); [текст, пп.13 и 40](https://zakonbaza.com/prikaz-minprirody-2026-10-08-510/); [Гарант, дата вступления](https://base.garant.ru/415286825/); [статус прежнего №411](https://docs.cntd.ru/document/499048898).
 4. [Правила посещения СНП](https://npsochi.ru/rules/recreational-site-rules/), [объявления](https://npsochi.ru/press-center/announce/); [сведения о выпуске леопардов](https://www.kavkazzapoved.ru/events/den-peredneaziatskogo-leoparda-v-kavkazskom-zapovednike).
 5. [ЮНЕСКО: Западный Кавказ](https://whc.unesco.org/en/list/900/), [расширение как предложение](https://whc.unesco.org/en/tentativelists/5926/), [решение 1999](https://whc.unesco.org/en/decisions/2546/).
+
+
+Восточные маршруты: [Кудепста: карст, культовый камень и лесной питомник](../09_RUSSIAN_EMPIRE/KUDEPSTA_HISTORY.md) · [Каньоны Псахо](PSAKHO_CANYONS.md). Официальный паспорт экотропы Псахо 2025 фиксирует 300 м, не равных длине природного каньона; закрытия и состояние маршрута проверять.
