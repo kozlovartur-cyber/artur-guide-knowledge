@@ -45,3 +45,6 @@
 7. Leeni Langebraun. Ajalooline eestlaste teekond üle Kaukasuse mägede (Burna – Eesti Aiake), 2014, с.1–5: https://ida.aule.ee/kirjutised/langebraun2014.pdf ; карта: https://ida.aule.ee/geo/index.html — реконструкция маршрутов, не доказанный единственный путь.
 8. Elvi Vaarmann. Anna Vaarmanni mälestused A. H. Tammsaare elust, 2014, с.1–4: https://ida.aule.ee/kirjutised/anna_vaarmann.pdf — семейные воспоминания с историческими фотографиями и редакционными примечаниями.
 9. Контакты музея: https://muzei-ostrovskogo.ru/contact/
+
+
+[Школьный музей Красной Поляны](KRASNAYA_POLYANA_HISTORY_MUSEUM.md), основанный педагогами Цхомария в 1960, является отдельным учреждением от дома Таммсааре. Не смешивать их графики, музейные фонды и тематику.
