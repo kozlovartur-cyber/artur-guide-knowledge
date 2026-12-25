@@ -34,3 +34,6 @@
 4. [Кавказский заповедник, официальный маршрут №8а](https://www.kavkazzapoved.ru/routes/no-8a-urochische-medvezhi-vorota-bzerpinskiy-karniz-lager-kholodnyy) — высота перевала, современный туристический маршрут. Не источник абсолютной археологической даты.
 
 [Торговые пути и Ачипсе](../05_MEDIEVAL/ACHIPSE_AND_PSEASHKHO_ROUTE.md) · [Мегалиты Красной Поляны](../02_DOLMENS/KRASNAYA_POLYANA_MEGALITHS.md) · [К указателю Сочи](../README.md).
+
+
+Связанные, но не тождественные темы: [ацангуары Аибги](../05_MEDIEVAL/AIBGA_ATSANGUARS.md) и [Бзерпинский карниз](../11_KRASNAYA_POLYANA/BZERPINSKY_CORNICE.md). Не смешивать высокогорные стоянки каменного века с пастушескими каменными постройками позднейших эпох.

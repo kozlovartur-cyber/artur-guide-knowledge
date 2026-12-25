@@ -58,3 +58,6 @@
 9. Оператор, экспозиция «Музей друзей»: https://ww3.krasnayapolyanaresort.ru/restoraunts/muzej_druzej_bar — анонс музейного пространства; текущие часы отдельно проверить.
 10. Оператор «Роза Хутор», Горная олимпийская деревня (1100 м): https://rosakhutor.ru/what-to-do/gornaya-olimpiyskaya-derevnya/
 11. Оператор, Rosa Springs (1170 м): https://rosakhutor.ru/what-to-do/termalnyy-kompleks-rosa-springs/
+
+
+Отдельные природные объекты: [хребет Аибга](AIBGA_RIDGE.md), [Поликаря](POLIKARYA_WATERFALL.md) в Восточном секторе курорта Красная Поляна, [Менделиха](MENDELIKHA_WATERFALLS.md) на Роза Хутор, [экоцентр Лаура](LAURA_WILDLIFE_COMPLEX.md) Кавказского заповедника, не одноимённый лыжно-биатлонный объект.
