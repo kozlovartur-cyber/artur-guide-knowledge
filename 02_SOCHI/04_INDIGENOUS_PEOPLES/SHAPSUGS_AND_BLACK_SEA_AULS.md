@@ -68,3 +68,6 @@
 - Где посмотреть этнографию? Филиал Музея истории Сочи на ул. Победы, 97, Лазаревское; режим и наличие конкретного экспоната подтвердить перед выездом.
 
 Связи: [33 водопада](../14_NATURE/THIRTY_THREE_WATERFALLS.md) · [убыхи](UBYKH_PEOPLE_AND_LANGUAGE.md) · [садзы и горные общества](SADZ_AND_MOUNTAIN_ABKHAZ_COMMUNITIES.md).
+
+
+**Исторический контекст XIX века:** [Кавказская война, форты и Кбааде](../08_CAUCASIAN_WAR/CAUCASIAN_WAR_AND_SOCHI_FORTS.md); [переселение и новые аулы: документы 1867 и 1870 годов](../08_CAUCASIAN_WAR/DISPLACEMENT_AND_RESETTLEMENT.md).

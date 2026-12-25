@@ -82,3 +82,6 @@
 
 
 **Исторические фотографии:** [Собор Архангела Михаила — 7 различных видов](../../07_MEDIA/SOCHI_MICHAEL_CATHEDRAL_PHOTOS.md).
+
+
+**Исторический контекст:** [Александрия, Навагинское укрепление и завершение Кавказской войны](../08_CAUCASIAN_WAR/CAUCASIAN_WAR_AND_SOCHI_FORTS.md), [Даховский посад, переселение и гражданский Сочи](../08_CAUCASIAN_WAR/DISPLACEMENT_AND_RESETTLEMENT.md).

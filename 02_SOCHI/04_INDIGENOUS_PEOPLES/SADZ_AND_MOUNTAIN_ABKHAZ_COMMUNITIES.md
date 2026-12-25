@@ -51,3 +51,6 @@
 - Почему язык сохранялся за границей? Через семейное общение и диаспору; статус конкретных говоров требует современной полевой проверки.
 
 Связи: [Абхазский язык и диалекты](../../01_ABKHAZIA/LANGUAGE.md) · [Глава о раннем христианском Цандрипше](../../03_LOCATIONS/TSANDRIPSH_BASILICA.md) · [Красная Поляна: заселение](../11_KRASNAYA_POLYANA/SETTLEMENT_HISTORY.md) · [убыхи](UBYKH_PEOPLE_AND_LANGUAGE.md).
+
+
+**Исторический контекст XIX века:** [Кавказская война, форты и Кбааде](../08_CAUCASIAN_WAR/CAUCASIAN_WAR_AND_SOCHI_FORTS.md); [переселение и новые аулы: документы 1867 и 1870 годов](../08_CAUCASIAN_WAR/DISPLACEMENT_AND_RESETTLEMENT.md).
