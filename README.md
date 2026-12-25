@@ -6,13 +6,13 @@
 Создать проверяемую библиотеку исторических, культурных, географических и практических материалов для подготовки экскурсий и ответов туристам.
 
 ## Текущее состояние (25.12.2026)
-Первый сквозной редакторский цикл завершён. База насчитывает 1562 файла, из них 237 Markdown: 105 тематических досье Сочи, 4 файла аттестации, 17 тематических глав об Абхазии и её культуре, 26 досье абхазских объектов, 8 маршрутов и 8 сценариев, источники, фотогалереи и общие указатели. Существовавшие материалы вычитаны, новые главы подготовлены и проверены в ходе пополнения; это не означает окончательного фактчекинга каждого утверждения.
+Первый сквозной редакторский цикл завершён. База насчитывает 1565 файлов, из них 240 Markdown: 108 тематических досье Сочи, 4 файла аттестации, 17 тематических глав об Абхазии и её культуре, 26 досье абхазских объектов, 8 маршрутов и 8 сценариев, источники, фотогалереи и общие указатели. Существовавшие материалы вычитаны, новые главы подготовлены и проверены в ходе пополнения; это не означает окончательного фактчекинга каждого утверждения.
 
 [Первобытная история Сочи: грот Ахцу](02_SOCHI/01_PREHISTORY/AKHTSU_GROTTO.md) · [Воронцовские пещеры](02_SOCHI/01_PREHISTORY/VORONTSOV_CAVES.md) · [Хостинские пещеры](02_SOCHI/01_PREHISTORY/KHOSTA_CAVE_SITES.md) · [Ацинская стоянка](02_SOCHI/01_PREHISTORY/ATSINSKAYA_CAVE.md).
 
 [Мегалиты Красной Поляны](02_SOCHI/02_DOLMENS/KRASNAYA_POLYANA_MEGALITHS.md) · [древние барельефы](02_SOCHI/02_DOLMENS/DOLMEN_BAS_RELIEFS.md) · [дольмены Куапсе](02_SOCHI/02_DOLMENS/KUAPSE_DOLMENS.md).
 
-[Исторические здравницы Сочи: Орджоникидзе](02_SOCHI/10_SOVIET_SOCHI/ORDZHONIKIDZE_SANATORIUM.md) · [Ворошилова](02_SOCHI/10_SOVIET_SOCHI/VOROSHILOV_SANATORIUM.md) · [Металлург](02_SOCHI/10_SOVIET_SOCHI/METALLURG_SANATORIUM.md) · [Фрунзе](02_SOCHI/10_SOVIET_SOCHI/FRUNZE_SANATORIUM.md) · [Золотой колос](02_SOCHI/10_SOVIET_SOCHI/ZOLOTOI_KOLOS_SANATORIUM.md) · [Авангард и дача Куропаткина](02_SOCHI/10_SOVIET_SOCHI/AVANGARD_SANATORIUM.md) · [Заполярье и дача Трапезникова](02_SOCHI/10_SOVIET_SOCHI/ZAPOLYARYE_SANATORIUM.md).
+[Исторические здравницы Сочи: Орджоникидзе](02_SOCHI/10_SOVIET_SOCHI/ORDZHONIKIDZE_SANATORIUM.md) · [Ворошилова](02_SOCHI/10_SOVIET_SOCHI/VOROSHILOV_SANATORIUM.md) · [Металлург](02_SOCHI/10_SOVIET_SOCHI/METALLURG_SANATORIUM.md) · [Фрунзе](02_SOCHI/10_SOVIET_SOCHI/FRUNZE_SANATORIUM.md) · [Золотой колос](02_SOCHI/10_SOVIET_SOCHI/ZOLOTOI_KOLOS_SANATORIUM.md) · [Авангард и дача Куропаткина](02_SOCHI/10_SOVIET_SOCHI/AVANGARD_SANATORIUM.md) · [Заполярье и дача Трапезникова](02_SOCHI/10_SOVIET_SOCHI/ZAPOLYARYE_SANATORIUM.md) · [Мыс Видный](02_SOCHI/10_SOVIET_SOCHI/MYS_VIDNY_SANATORIUM.md) · [Новая Ривьера](02_SOCHI/10_SOVIET_SOCHI/NOVAYA_RIVIERA_SANATORIUM.md) · [Красная Москва и Гранд-Отель](02_SOCHI/10_SOVIET_SOCHI/KRASNAYA_MOSKVA_SANATORIUM.md).
 
 [Средневековые храмы Сочи: 11 сохранившихся памятников и утраченные храмы](02_SOCHI/05_MEDIEVAL/MEDIEVAL_CHURCHES_OF_SOCHI.md).
 
