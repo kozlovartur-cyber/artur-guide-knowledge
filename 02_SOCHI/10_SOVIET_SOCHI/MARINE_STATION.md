@@ -76,3 +76,8 @@
 - Управление культуры https://www.dksochi.ru/gsochi/culture/s-architecture ; краевой ресурс https://kurortkuban.ru/visit/objects/morvokzal-g-sochi/.
 - Охранные документы: [№119-кн от 22.05.2018](https://base.garant.ru/43683714/), [№298-кн от 21.04.2022](https://base.garant.ru/404522958/) — региональная категория; [Росморпорт о реставрации 04.02.2026](https://www.rosmorport.ru/news/company/61358/).
 - Архив [старые пристани](https://blacksearegion.ru/sochimorport-139.html); [Институт наследия, монография](https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=264); [архитектурный каталог](https://archi.ru/projects/russia/1998/morskoi-vokzal-v-sochi); [проект Бурова](https://arch-sochi.ru/2013/09/proekt-morskogo-vokzala-sochi-arhitektora-a-k-burova/); [архитектура и декор](https://arch-sochi.ru/2013/08/morskoy-vokzal-sochi/); [юбилей и реставрация](https://arch-sochi.ru/2025/12/svoj-70-letnij-yubilej-sochinskij-morvokzal-vstrechaet-s-obnovlyonnoj-bashnej/); [Мосфильм](https://www.mosfilm.ru/cinema/films/brilliantovaya-ruka/) и [кинокарта](https://spec.kino-teatr.ru/kinokarta/map/2831/).
+
+
+## Архивные фотографии
+
+[Семь исторических фотографий Морского вокзала и порта (1948–1979)](../../07_MEDIA/SOCHI_MARINE_STATION_PHOTOS.md): подготовка порта, окончание строительства здания, ранние фасады, сквер с фонтаном и гавань с пассажирскими судами. Показать гостям, сопоставляя различия эпох и ракурсов; права на публичную демонстрацию и распространение фотографий следует проверять отдельно.

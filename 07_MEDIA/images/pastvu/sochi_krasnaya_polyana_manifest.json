@@ -17,10 +17,156 @@
         2546298,
         2415398,
         2376344,
-        2333130
+        2333130,
+        387658,
+        2095354,
+        385036,
+        388801,
+        469054,
+        943942,
+        669053,
+        1776288,
+        599367,
+        401433,
+        281738,
+        413632,
+        1438373
       ],
       "next_page": 1,
-      "status": "partial"
+      "status": "targeted_objects",
+      "scope": "Только основные экскурсионные объекты, 5–10 на объект при наличии хороших различных снимков; личные фото не нужны. Не проводить сплошной отбор по региону.",
+      "object_queue": [
+        {
+          "key": "MARINE_STATION",
+          "title": "Морской вокзал и порт",
+          "selected_count": 7,
+          "status": "complete",
+          "selected_cids": [
+            387658,
+            2095354,
+            385036,
+            388801,
+            469054,
+            943942,
+            669053
+          ]
+        },
+        {
+          "key": "RAILWAY_STATION",
+          "title": "Железнодорожный вокзал Сочи",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "WINTER_THEATRE",
+          "title": "Зимний театр",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "RIVIERA_PARK",
+          "title": "Парк «Ривьера»",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "DENDRARIUM",
+          "title": "Дендрарий",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "MATSESTA",
+          "title": "Мацеста",
+          "selected_count": 1,
+          "status": "partial",
+          "selected_cids": [
+            2550477
+          ]
+        },
+        {
+          "key": "STALIN_DACHA",
+          "title": "Дача Сталина, Зелёная роща",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "AKHUN",
+          "title": "Башня на горе Ахун",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "EAGLE_ROCKS",
+          "title": "Орлиные скалы",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "AGURA",
+          "title": "Агурское ущелье и водопады",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "MICHAEL_CATHEDRAL",
+          "title": "Собор Архангела Михаила",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "YEW_BOXWOOD_GROVE",
+          "title": "Тисо-самшитовая роща, Хоста",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "LOO_CHURCH",
+          "title": "Лооский храм",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "VOLKONKA",
+          "title": "Волконский дольмен и ущелье",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "TEA_SOLOHAUL",
+          "title": "Чайные плантации и Солохаул",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "CULTURE_PARK",
+          "title": "Парк «Южные культуры»",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "OLYMPIC_PARK",
+          "title": "Олимпийский парк / Сириус",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "SKYPARK",
+          "title": "Скайпарк и Ахштырское ущелье",
+          "selected_count": 0,
+          "status": "pending"
+        },
+        {
+          "key": "CAUCASIAN_RIVIERA",
+          "title": "Исторический курорт «Кавказская Ривьера»",
+          "selected_count": 1,
+          "status": "partial",
+          "selected_cids": [
+            2415398
+          ]
+        }
+      ],
+      "next_object": "RAILWAY_STATION"
     },
     "krasnaya_polyana": {
       "region_id": 1195,
@@ -652,7 +798,9 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/date_uncertain/2671584.jpg",
       "era": "date_uncertain",
       "pastvu_url": "https://pastvu.com/p/2671584",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_status": "context_only",
+      "exclusion_reason": "Справочный исторический контекст, не самостоятельная основная экскурсионная достопримечательность по уточнённому заданию. В пообъектную галерею не включён."
     },
     {
       "region": "sochi",
@@ -672,7 +820,8 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/date_uncertain/2550477.jpg",
       "era": "date_uncertain",
       "pastvu_url": "https://pastvu.com/p/2550477",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_section": "MATSESTA"
     },
     {
       "region": "sochi",
@@ -692,7 +841,9 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/pre1917/2549246.jpg",
       "era": "pre1917",
       "pastvu_url": "https://pastvu.com/p/2549246",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_status": "context_only",
+      "exclusion_reason": "Справочный исторический контекст, не самостоятельная основная экскурсионная достопримечательность по уточнённому заданию. В пообъектную галерею не включён."
     },
     {
       "region": "sochi",
@@ -712,7 +863,9 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/pre1917/2546335.jpg",
       "era": "pre1917",
       "pastvu_url": "https://pastvu.com/p/2546335",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_status": "context_only",
+      "exclusion_reason": "Справочный исторический контекст, не самостоятельная основная экскурсионная достопримечательность по уточнённому заданию. В пообъектную галерею не включён."
     },
     {
       "region": "sochi",
@@ -732,7 +885,9 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/pre1917/2546298.png",
       "era": "pre1917",
       "pastvu_url": "https://pastvu.com/p/2546298",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_status": "context_only",
+      "exclusion_reason": "Справочный исторический контекст, не самостоятельная основная экскурсионная достопримечательность по уточнённому заданию. В пообъектную галерею не включён."
     },
     {
       "region": "sochi",
@@ -752,7 +907,8 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/pre1917/2415398.png",
       "era": "pre1917",
       "pastvu_url": "https://pastvu.com/p/2415398",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_section": "CAUCASIAN_RIVIERA"
     },
     {
       "region": "sochi",
@@ -772,7 +928,9 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/pre1917/2376344.jpg",
       "era": "pre1917",
       "pastvu_url": "https://pastvu.com/p/2376344",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_status": "context_only",
+      "exclusion_reason": "Справочный исторический контекст, не самостоятельная основная экскурсионная достопримечательность по уточнённому заданию. В пообъектную галерею не включён."
     },
     {
       "region": "sochi",
@@ -792,7 +950,9 @@
       "image_file": "07_MEDIA/images/pastvu/sochi/pre1917/2333130.jpg",
       "era": "pre1917",
       "pastvu_url": "https://pastvu.com/p/2333130",
-      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16).",
+      "gallery_status": "context_only",
+      "exclusion_reason": "Справочный исторический контекст, не самостоятельная основная экскурсионная достопримечательность по уточнённому заданию. В пообъектную галерею не включён."
     },
     {
       "region": "krasnaya_polyana",
@@ -1564,6 +1724,153 @@
       "gallery_section": "AHCU_ROAD",
       "pastvu_url": "https://pastvu.com/p/784895",
       "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 387658,
+      "year": 1955,
+      "year2": 1955,
+      "title": "Окончание строительства морского вокзала",
+      "author": "С.С. Бобрицкий",
+      "uploaded_by": "🅾🅰 Зануда Картотечная",
+      "source": "http://sochived.info/wp-content/uploads/2013/09/img085-2.jpg",
+      "original_url": "https://pastvu.com/_p/a/n/m/s/nmsey6h0ipm9mhu3el.jpg",
+      "bytes": 972923,
+      "width": 3983,
+      "height": 2805,
+      "git_blob_sha": "319f15c75888fa482aae9e25ec0df37374c682da",
+      "phash": "1001000010101111101010011001000111001110001010101101001101011100",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/387658.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/387658",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 2095354,
+      "year": 1948,
+      "year2": 1949,
+      "title": "Строительство морского порта и судоремонтных мастерских",
+      "author": "Соловьев",
+      "uploaded_by": "Ykle",
+      "source": "МКУ \"Архив г. Сочи\" https://blacksearegion.ru/files/images/984.jpg",
+      "original_url": "https://pastvu.com/_p/a/h/4/4/h44cjqzkod8z1mqgmj.jpg",
+      "bytes": 362115,
+      "width": 1999,
+      "height": 1328,
+      "git_blob_sha": "4044af2e11a3476f26dbb9815a8541f2a6fab9a8",
+      "phash": "1001110110001010100010001111001111100010011011000101110000010111",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/2095354.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/2095354",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 385036,
+      "year": 1955,
+      "year2": 1956,
+      "title": "Морской вокзал",
+      "author": "Не указан",
+      "uploaded_by": "Pirogov",
+      "source": "Почтовая карточка изд. фотохудожественного предприятия Сочинского горместпрома. Сочи. Сентябрь 1957 г.",
+      "original_url": "https://pastvu.com/_p/a/k/n/2/kn2b8uyzg1iixn151f.jpg",
+      "bytes": 260958,
+      "width": 1506,
+      "height": 1001,
+      "git_blob_sha": "f1936d9227fa376683c562f8aec1bbfad471b772",
+      "phash": "1101001011010010001011110010100011010111001000110111110010000101",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/385036.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/385036",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 388801,
+      "year": 1979,
+      "year2": 1979,
+      "title": "Морской вокзал",
+      "author": "В.Панов",
+      "uploaded_by": "🅾🅰 Зануда Картотечная",
+      "source": "http://sochived.info/wp-content/uploads/2012/10/016.jpg , открытка из набора \"Сочи\", 1981.",
+      "original_url": "https://pastvu.com/_p/a/e/o/5/eo5okt4leuzbq8tqq0.jpg",
+      "bytes": 195426,
+      "width": 1024,
+      "height": 691,
+      "git_blob_sha": "4a530453ce3de06c7824da89b7361f70b7fdd6df",
+      "phash": "1100010011111011110110101001010000100101011000101101101000011001",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/388801.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/388801",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 469054,
+      "year": 1958,
+      "year2": 1958,
+      "title": "Морвокзал",
+      "author": "С. Фридлянд",
+      "uploaded_by": "slava31",
+      "source": "https://specialcollections.du.edu/islandora/search/sochi?page=2&type=dismax",
+      "original_url": "https://pastvu.com/_p/a/o/8/e/o8eaxfx6zqdv7fbfcj.jpg",
+      "bytes": 9923854,
+      "width": 6990,
+      "height": 7183,
+      "git_blob_sha": "a270e7b15cc0f8ed2ba88dee2230ef30f24ae09a",
+      "phash": "1101011111000011111010000111100010000010000001110111111100011000",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/469054.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/469054",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 943942,
+      "year": 1966,
+      "year2": 1968,
+      "title": "Морской вокзал",
+      "author": "М. Шухман",
+      "uploaded_by": "PremierAlex",
+      "source": "https://meshok.net/item/128576229",
+      "original_url": "https://pastvu.com/_p/a/4/b/h/4bhg5xrzj0nq2zdjcr.jpg",
+      "bytes": 387322,
+      "width": 1051,
+      "height": 1395,
+      "git_blob_sha": "9201368748fc6b650f9d20256cc0a1955d8014dd",
+      "phash": "1101110111010010011100010110001101101110101110100010000000110001",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/943942.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/943942",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "sochi",
+      "cid": 669053,
+      "year": 1962,
+      "year2": 1962,
+      "title": "Морской вокзал",
+      "author": "С.М. Ермаков",
+      "uploaded_by": "konstantin_er",
+      "source": "архив К.П. Рязанова",
+      "original_url": "https://pastvu.com/_p/a/h/u/2/hu2maf0oyvjfti3lo2.jpg",
+      "bytes": 1122324,
+      "width": 3197,
+      "height": 2186,
+      "git_blob_sha": "c63d87ff9134fb484537eee344f12133ced51189",
+      "phash": "1000001111101001101111011001000100110000100110010111001101111000",
+      "image_file": "07_MEDIA/images/pastvu/sochi/marine_station/669053.jpg",
+      "era": "soviet",
+      "gallery_section": "MARINE_STATION",
+      "pastvu_url": "https://pastvu.com/p/669053",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
     }
   ],
   "aliases": [
@@ -1819,6 +2126,101 @@
       "pastvu_url": "https://pastvu.com/p/915025",
       "reason": "Позирующая группа, неинформативный вид дороги.",
       "selected_cid": null
+    },
+    {
+      "region": "sochi",
+      "cid": 1776288,
+      "year": 1966,
+      "year2": 1968,
+      "title": "Морской вокзал",
+      "author": "Нефёдов Станислав Владимирович",
+      "uploaded_by": "Ростислав",
+      "source": "Скан негатива из личного архива",
+      "original_url": "https://pastvu.com/_p/a/8/x/n/8xn8dbkn4zext7z6f6.jpg",
+      "bytes": 1077900,
+      "width": 2161,
+      "height": 3318,
+      "git_blob_sha": "d09d12f53e5099d71c9130f95be4712a9da8146f",
+      "phash": "1100111111011101111100000010101111001100000000000011001100101110",
+      "pastvu_url": "https://pastvu.com/p/1776288",
+      "reason": "Личный портрет на пристани, главный объект не показан."
+    },
+    {
+      "region": "sochi",
+      "cid": 599367,
+      "year": 1958,
+      "year2": 1965,
+      "title": "Вид южного мола",
+      "author": "Не указан",
+      "uploaded_by": "PremierAlex",
+      "source": "https://meshok.net/item/52611425_Фотография_г_СОЧИ_Морской_вокзал_1950_е_г_2_шт#gal",
+      "original_url": "https://pastvu.com/_p/a/r/a/q/raqxdb7m7bju7cqhno.jpg",
+      "bytes": 105156,
+      "width": 939,
+      "height": 692,
+      "git_blob_sha": "82a42df3b474aa56d957ae599dd7b18d91e35749",
+      "phash": "1101110110100100101100101000101100001001110010001011001100110111",
+      "pastvu_url": "https://pastvu.com/p/599367",
+      "reason": "Близкая панорама со стороны воды, ниже качество; выбраны 387658 и 943942."
+    },
+    {
+      "region": "sochi",
+      "cid": 401433,
+      "year": 1973,
+      "year2": 1973,
+      "title": "У южного мола",
+      "author": "Не указан",
+      "uploaded_by": "slava31",
+      "source": "http://ok.ru/sochigorod/album/52912848175226/771050899834",
+      "original_url": "https://pastvu.com/_p/a/m/b/5/mb5ofqzlqoqvnlq8wn.jpg",
+      "bytes": 243806,
+      "width": 1024,
+      "height": 747,
+      "git_blob_sha": "1007eb5df645248aa315ec6146c05d0ff87505e9",
+      "phash": "1000000011001111101011110100101100101100001001010101011111011000",
+      "pastvu_url": "https://pastvu.com/p/401433",
+      "reason": "Пляж и отдыхающие, не самостоятельный вид вокзала."
+    },
+    {
+      "region": "sochi",
+      "cid": 281738,
+      "year": 1967,
+      "year2": 1967,
+      "title": "Сочинский пляж.",
+      "author": "Не указан",
+      "uploaded_by": "Skobar",
+      "source": "Семейный архив.",
+      "original_url": "https://pastvu.com/_p/a/2/y/e/2yewy4mzvu0fhgp9ac.jpg",
+      "bytes": 1748284,
+      "width": 3088,
+      "height": 2096,
+      "git_blob_sha": "77401365ebb3fe1b61cd931162ab73ea5d1f839a",
+      "phash": "1100010111001000101101111001100000110111101000000110111001001011",
+      "pastvu_url": "https://pastvu.com/p/281738",
+      "reason": "Пляж и купающиеся; для подборки Морвокзала неинформативно."
+    },
+    {
+      "region": "sochi",
+      "cid": 413632,
+      "year": 1961,
+      "year2": 1961,
+      "title": "Морской вокзал",
+      "author": "Георгий Ведерников",
+      "uploaded_by": "🅾🅰 Зануда Картотечная",
+      "source": "Личный архив Виктора Ведерникова",
+      "original_url": "https://pastvu.com/_p/a/e/l/6/el6iuklp6910wzonzb.jpg",
+      "bytes": 566826,
+      "width": 1427,
+      "height": 2057,
+      "git_blob_sha": "585691ba9e5ded8987c9da27440a92195010506a",
+      "phash": "1001111011001100101101010000101000001110001111010010110110010011",
+      "pastvu_url": "https://pastvu.com/p/413632",
+      "reason": "Личный портрет на галерее мола; архитектура второстепенна."
+    },
+    {
+      "cid": 1438373,
+      "pastvu_url": "https://pastvu.com/p/1438373",
+      "reason": "PastVu: карточка деактивирована, скачивание отсутствует. Активный вариант 385036 связан самой карточкой, сохранён отдельно."
     }
   ],
   "notes": [
