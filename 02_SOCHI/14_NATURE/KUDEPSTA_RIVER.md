@@ -29,3 +29,6 @@
 - [М.А. Ренева, обзор гидронимов, 2023](https://npsochi.ru/upload/iblock/be1/yvakaerqth55qh83nxdfk7spqw01rtum.pdf#page=5).
 - [СНП: предварительное описание усадьбы](https://npsochi.ru/news/usadba_znatnogo_gorca/).
 - [Кудепста, история](../09_RUSSIAN_EMPIRE/KUDEPSTA_HISTORY.md) · [Псахо](PSAKHO_CANYONS.md) · [Воронцовские пещеры](../01_PREHISTORY/VORONTSOV_CAVES.md) · [садзы](../04_INDIGENOUS_PEOPLES/SADZ_AND_MOUNTAIN_ABKHAZ_COMMUNITIES.md).
+
+
+Дополнительные связанные досье: [усадьба на Псахо](../05_MEDIEVAL/PSAKHO_NOBLE_ESTATE.md) и [Кудепстинский лесопарк](KUDEPSTA_CORK_FOREST.md).

@@ -31,3 +31,5 @@
 Для расширенного рассказа на 5 минут показать на фото различия обеих форм, раскрыть связь Псахо с Кудепстой и карстовыми массивами. В зависимости от маршрута рассказ может занять больше времени без необходимости заходить в сложные участки.
 
 **Источники:** [Ренева, Марков 2023, с.51–53](https://npsochi.ru/upload/iblock/d90/00lqf7zwp65iver4rqq7e23kwim0x39o.pdf#page=10), [СНП: Псахо река каньонов](https://npsochi.ru/news/psakho-reka-kanonov/?ELEMENT_CODE=psakho-reka-kanonov), [паспорт экотропы 2025](https://npsochi.ru/upload/medialibrary/e28/ihy6bhmyngfb7i8iqu3g30d4yzyybdd9.pdf#page=1), [официальный маршрут](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/ekologicheskaya-tropa-kanon-psakho/). Фото научной статьи и парка оставлены ссылками.
+
+[Усадьба знатного горца](../05_MEDIEVAL/PSAKHO_NOBLE_ESTATE.md): отдельный исследованный комплекс, датировка XIV — начало XIX века, гипотеза о знатном владельце и недоказанная связь с Торнау. Доступ не установлен.
