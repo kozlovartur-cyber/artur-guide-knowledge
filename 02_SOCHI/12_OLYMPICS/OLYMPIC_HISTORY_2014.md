@@ -65,3 +65,5 @@
 12. МОК, Marketing Report Sochi 2014, с. 118–119: https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Games/Winter-Games/Games-Sochi-2014-Winter-Olympic-Games/IOC-Marketing-and-Broadcasting-Various-files/IOC-Marketing-Report-Sochi-2014.pdf#page=60.
 13. IPC, [история открытия](https://www.paralympic.org/sochi-2014/opening-ceremony), [результаты](https://www.paralympic.org/sochi-2014/results), [обзор Игр](https://www.paralympic.org/sochi-2014).
 14. Банк России, [дизайн, 15.03.2013](https://www.cbr.ru/press/pr/?file=130315_1700031.htm), [выпуск 30.10.2013](https://cbr.ru/press/pr/?file=131030_090005money-sochi.htm), [тираж](https://www.cbr.ru/press/pr/?file=30122013_180257money-sochi.htm), [первая памятная банкнота](https://www.cbr.ru/press/regevent/?id=1470), [изображения](https://www.cbr.ru/cash_circulation/memorable_banknotes/100rub/).
+
+В Центральном Сочи [Музей спортивной славы](SOCHI_SPORTS_GLORY_MUSEUM.md) открыт 8.06.2010; хранит заявочную книгу, контракт, предметы истории олимпийских и паралимпийских эстафет. Не смешивать его с музеями Сириуса.

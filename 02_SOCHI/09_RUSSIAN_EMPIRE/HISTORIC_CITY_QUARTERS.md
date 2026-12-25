@@ -95,3 +95,5 @@
 
 
 [Якорь и пушка](ANCHOR_AND_CANNON_MONUMENT.md), [Фитофантазия](../14_NATURE/FITOFANTAZIYA_GARDEN.md), [сад российско-японской дружбы](../14_NATURE/RUSSIAN_JAPANESE_FRIENDSHIP_GARDEN.md) и [сочинский стиль Венчагова](../14_NATURE/VENCHAGOV_SOCHI_GARDEN_STYLE.md) соединяют исторический бульвар с ландшафтной историей курорта. Отличать авторские композиции от их более позднего восстановления.
+
+Сопоставить [два дореволюционных парка](PRIMORSKY_AND_FRUNZE_PARKS.md) по планам 1910–1915, [Центральный рынок](../10_SOVIET_SOCHI/SOCHI_CENTRAL_MARKET.md) и [городской музей](../10_SOVIET_SOCHI/SOCHI_HISTORY_MUSEUM.md), который в XX веке сменил несколько адресов.
