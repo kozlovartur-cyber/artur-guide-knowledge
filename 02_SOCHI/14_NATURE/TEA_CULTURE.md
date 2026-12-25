@@ -46,3 +46,7 @@
 3. [Малюкова и соавт., 2025, чай Уч-Дере](https://www.agrobiology.ru/3-2025malukova-html.html); [Белоус, Платонова, 2022](https://journal.subtropras.ru/upload/ec/e85/e857a6a419bed37a28d01c711613b29f.pdf#page=1), DOI 10.31360/2225-3068-2022-83-145-157.
 4. [Музей «Сочинское чаепитие»](https://sochimuseum-history.ru/blog/5/3472) — музейные материалы 2023, выставка завершилась.
 5. [РАН: исследования чая](https://new.ras.ru/press-center/bolee-100-let-v-sochi-vedutsya-issledovaniya-samogo-severnogo-chaya/) — опубликованная справка, доступна в поисковом индексе.
+
+
+## Фотоматериалы
+[Чайные плантации и Солохаул: 9 фотографий с атрибуцией](../../07_MEDIA/SOCHI_TEA_SOLOHAUL_PHOTOS.md). Исторический групповой портрет Кошмана — отдельная ссылка.
