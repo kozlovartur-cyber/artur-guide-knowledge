@@ -33,3 +33,6 @@
 4. [Музей: история учреждения](https://warheroes.amarial.com/) · [интервью директора, 2024](https://sputnik-abkhazia.ru/20241126/khranitel-pamyati-30-let-gudautskomu-muzeyu-otechestvennoy-voyny-1052974471.html).
 
 Связи: [Лыхны](LYKHNY.md) · [Бамборский храм](BAMBORA_TEMPLE.md) · [Мюссера](MUSSERA_LIANOZOV.md) · [Отхара](OTKHARA_MCHISHTA.md).
+
+
+[Аапста и Аацинское ущелье](AAPSTA_AATSY.md) — природная опция, гидрография и трассирование карстовых вод. [Ачандара и Дыдрыпшь-ныха](ACHANDARA_DYDRYPSH.md) — традиции и их изменение по Р. Зельницкой (2023), только уважительный рассказ без обещания посещения святыни.
