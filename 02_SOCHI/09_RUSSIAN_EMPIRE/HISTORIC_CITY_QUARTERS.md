@@ -92,3 +92,6 @@
 
 
 Переход к массовому курорту 1960–1980-х: [гостиница «Москва»](../10_SOVIET_SOCHI/MOSKVA_HOTEL.md), [«Жемчужина»](../10_SOVIET_SOCHI/ZHEMCHUZHINA_HOTEL.md), [«Магнолия»](../10_SOVIET_SOCHI/MAGNOLIA_SOCHI_HOTEL.md) и [«Камелия»](../10_SOVIET_SOCHI/KAMELIA_NAUKA_RESORT.md) — самостоятельные досье по проектам и архивной хронологии.
+
+
+[Якорь и пушка](ANCHOR_AND_CANNON_MONUMENT.md), [Фитофантазия](../14_NATURE/FITOFANTAZIYA_GARDEN.md), [сад российско-японской дружбы](../14_NATURE/RUSSIAN_JAPANESE_FRIENDSHIP_GARDEN.md) и [сочинский стиль Венчагова](../14_NATURE/VENCHAGOV_SOCHI_GARDEN_STYLE.md) соединяют исторический бульвар с ландшафтной историей курорта. Отличать авторские композиции от их более позднего восстановления.
