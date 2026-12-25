@@ -91,3 +91,7 @@
 14. [Российский футбольный союз: «Фишт»](https://www.rfs.ru/stadium/31).
 15. [Карточка проекта Чаши](https://archi.ru/projects/russia/8759/chasha-olimpiiskogo-ognya), [«Архитектура Сочи», 2014](https://arch-sochi.ru/2014/03/sochinskaya-chasha-olimpiyskogo-ognya/), [Президентская библиотека: фотография 2018 и описание](https://www.prlib.ru/item/1160298).
 16. [Изготовитель «Хоризонт-Иванов»: фотографии производства и монтажа, обновлено 03.11.2026](https://www.horizontivanov.com/projects/firebird-sochi/?pid=379).
+
+
+## Фотоматериалы
+[Олимпийский парк и Имеретинская низменность: 10 фотографий 2006–2016](../../07_MEDIA/SOCHI_OLYMPIC_PARK_PHOTOS.md).

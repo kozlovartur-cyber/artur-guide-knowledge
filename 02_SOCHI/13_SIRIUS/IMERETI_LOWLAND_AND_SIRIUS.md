@@ -68,3 +68,7 @@ XXII зимние Олимпийские игры прошли 7–23 февра
 - [Археология Весёлого](VESELOE_ARCHAEOLOGY.md) и [современный олимпийский храм](OLYMPIC_SAVIOUR_CHURCH.md).
 - [Образование, наука, культура](EDUCATION_SCIENCE_CULTURE.md).
 - [История Игр](../12_OLYMPICS/OLYMPIC_HISTORY_2014.md), [прибрежные арены](../12_OLYMPICS/COASTAL_CLUSTER.md), [горные арены](../12_OLYMPICS/MOUNTAIN_CLUSTER.md), [маршрут](../../04_ROUTES/SIRIUS_OLYMPIC_PARK.md), [сценарий](../../05_GUIDE_SCRIPTS/SIRIUS_OLYMPIC_PARK.md).
+
+
+## Фотоматериалы
+[Олимпийский парк и Имеретинская низменность: 10 фотографий 2006–2016](../../07_MEDIA/SOCHI_OLYMPIC_PARK_PHOTOS.md).
