@@ -135,3 +135,6 @@
 
 
 **Ландшафтные остановки:** [Фитофантазия](../02_SOCHI/14_NATURE/FITOFANTAZIYA_GARDEN.md) рядом с театром и [Якорь и пушка](../02_SOCHI/09_RUSSIAN_EMPIRE/ANCHOR_AND_CANNON_MONUMENT.md) рядом с библиотекой — по пути без отдельного переезда. [Сад российско-японской дружбы](../02_SOCHI/14_NATURE/RUSSIAN_JAPANESE_FRIENDSHIP_GARDEN.md) — дополнительный короткий зелёный перерыв при наличии времени. Проверять доступность после работ; не менять приоритет Мацесты.
+
+
+**Дополнительная историческая опция** — [музей Хосты](../02_SOCHI/09_RUSSIAN_EMPIRE/KHOSTA_HISTORY_MUSEUM.md), проверять график. [Дача Квитко](../02_SOCHI/09_RUSSIAN_EMPIRE/KVITKO_DACHA.md) — рассказ без посещения; [Белые скалы](../02_SOCHI/14_NATURE/NAVALISHCHENSKOE_WHITE_ROCKS.md) закрыты, в [Чёртовых воротах](../02_SOCHI/14_NATURE/DEVILS_GATE_KHOSTA.md) только осмотр с разрешённой открытой тропы, сам каньон/русло закрыты для посетителей.
