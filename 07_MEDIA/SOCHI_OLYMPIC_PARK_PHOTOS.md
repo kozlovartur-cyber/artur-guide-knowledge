@@ -24,7 +24,7 @@
 
 ![Стадион «Фишт»](images/sochi/olympic_park/fisht_2014.jpg)
 
-[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fisht_Olympic_Stadium.jpg) · 4032×1812 · Автор: SKas. CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений. 28.03.2014 по карточке и EXIF, то есть после завершения Олимпийских и Паралимпийских игр. Портал и олимпийское оформление сохранились. Церемонии открытия/закрытия размещались здесь.
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fisht_Olympic_Stadium.jpg) · 4032×1812 · Автор: SKas. CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений. 28.03.2014 по карточке и EXIF, то есть после завершения Олимпийских и Паралимпийских игр. Портал и олимпийское оформление сохранились. Здесь проходили церемонии открытия и закрытия Игр.
 
 ## Ледовый дворец «Большой» · 2014
 
@@ -63,3 +63,5 @@
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fisht_Olympic_Stadium_and_2014_Winter_Olympics_cauldron_in_Sochi%2C_2016.jpg) · 4160×3120 · Автор: FingerWiki. CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений. 09.07.2016; послеолимпийский вид открытой площади с чашей и стадионом. Чаша — элемент архитектурного ансамбля; отдельно проверить права публичной публикации.
 
 **Дополнительная ссылка вне счётчика:** [общий вид парка, 14.03.2014, Паралимпиада](https://commons.wikimedia.org/wiki/File:Sochi_Olympic_park.jpg), SKas, CC BY-SA 4.0.
+
+Для объяснения масштаба преобразований показать бухту 2006 года, стройку 2011-го и орбитальный снимок 2014-го; затем различить назначение шести объектов по досье прибрежного кластера. Фото Медальной площади 2016 года отражает олимпийское наследие, а не проведение соревнований.
