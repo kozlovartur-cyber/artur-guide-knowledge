@@ -84,3 +84,6 @@ XXII зимние Олимпийские игры прошли 7–23 февра
 
 
 Новые отдельные сюжеты: [Сочи Парк](SOCHI_THEME_PARK.md) открыт этапами 2014; [набережная](IMERETI_EMBANKMENT.md) и [порт](IMERETI_PORT.md) строились к Играм; [Буран](SIRIUS_BURAN_SCIENCE.md) доставлен 2017; [филиал Фанагории](PHANAGORIA_MUSEUM_SIRIUS.md) открыт 2021.
+
+
+Отдельные объекты: [станция Сириус](../15_ENGINEERING/SIRIUS_RAILWAY_STATION.md) — прежний Имеретинский курорт официально переименован в 2026, [местный музей](SIRIUS_HISTORY_MUSEUM.md), [Главный медиацентр](SIRIUS_MAIN_MEDIA_CENTRE.md), [архитектура Образовательного центра](SIRIUS_EDUCATION_ARCHITECTURE.md).

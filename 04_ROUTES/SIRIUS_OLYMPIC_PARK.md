@@ -46,3 +46,6 @@
 
 
 **Дополнительные семейные и историко-научные варианты:** [Сочи Парк](../02_SOCHI/13_SIRIUS/SOCHI_THEME_PARK.md) — отдельная длительная остановка; [набережная](../02_SOCHI/13_SIRIUS/IMERETI_EMBANKMENT.md) и [порт](../02_SOCHI/13_SIRIUS/IMERETI_PORT.md) — внешний обзор при подходящей погоде; [Буран](../02_SOCHI/13_SIRIUS/SIRIUS_BURAN_SCIENCE.md), [Фанагория](../02_SOCHI/13_SIRIUS/PHANAGORIA_MUSEUM_SIRIUS.md) — музейные программы по расписанию. Не включать автоматически все платные объекты в обзорный маршрут.
+
+
+Название транспортного узла актуализировано: [станция Сириус](../02_SOCHI/15_ENGINEERING/SIRIUS_RAILWAY_STATION.md), ранее Имеретинский курорт; [вокзал Адлер](../02_SOCHI/15_ENGINEERING/ADLER_RAILWAY_STATION.md) другой. Дополнительные темы: [местный музей](../02_SOCHI/13_SIRIUS/SIRIUS_HISTORY_MUSEUM.md), [Главный медиацентр](../02_SOCHI/13_SIRIUS/SIRIUS_MAIN_MEDIA_CENTRE.md), [архитектура центра](../02_SOCHI/13_SIRIUS/SIRIUS_EDUCATION_ARCHITECTURE.md).
