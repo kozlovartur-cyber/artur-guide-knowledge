@@ -534,3 +534,9 @@
 - [Музей, выставка 2017 о В.К. Константинове](https://www.sochimuseum-history.ru/blog/5/2597) — биография, коллекции, явная опечатка в годе выпуска института; [история музея](https://sochimuseum-history.ru/page/8) — основа коллекций, решение 09.07.1920.
 - [СНП, «Два лома в ущелье Ахцу»](https://npsochi.ru/working/istoriko-kulturnoe-nasledie/dva-loma-v-ushchele-akhtsu/) — историческое свидетельство по индексированному тексту статьи; не разрешение на доступ.
 - [Минтранс, 22.08.2005](https://mintrans.gov.ru/press-center/news/1357) — открытие 19.08.2005 и реконструкция прежней трассы; [годовой обзор](https://www.mintrans.gov.ru/press-center/news/128). Не смешивать 4 км реконструированного участка с длиной одного тоннеля, или старую трассу с сооружениями 2013.
+
+
+### Коренные народы Сочи, первое досье (25.12.2026)
+- [Музейная карточка надгробия Хаввы, 1792–1793](https://ar.culture.ru/ru/subject/nadgrobie), арабская надпись, Н.Г. Волкова 1962 и публикация Лаврова; первичная работа Лаврова ещё не сверена.
+- Н.Г. Волкова, «Этнический состав населения Северного Кавказа в XVIII — начале XX века», 1974, [поисковый текст](https://djvu.online/file/V1QQOiDXEgzbe), сведения о Саше, Вардане и расселении; проверить страницы и первичные свидетельства.
+- [Glottolog, Ubykh](https://glottolog.org/resource/languoid/id/ubyk1235); [LINGUIST List, 1993, об Эсенче и фонологии](https://linguistlist.org/issues/4/437/); [CNRS, Pangloss, 2021, PDF с.2](https://www.fondcnrs.fr/sites/default/files/press_info/2021-01/PR_CNRS_Pangloss_OK.pdf#page=2) — записи Дюмезиля 1968; [З.Ю. Кумахова, ИЯ РАН](https://iling-ran.ru/web/ru/history/memoria/kumakhova) — свидетельство о работе Эсенча в СССР в 1990.
