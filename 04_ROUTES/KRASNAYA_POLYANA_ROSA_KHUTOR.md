@@ -44,3 +44,6 @@
 
 
 **Сезонное дополнение, не часть зимнего маршрута:** [Поликаря](../02_SOCHI/11_KRASNAYA_POLYANA/POLIKARYA_WATERFALL.md) и [Менделиха](../02_SOCHI/11_KRASNAYA_POLYANA/MENDELIKHA_WATERFALLS.md) — разные курорты и разные маршруты. [Бзерпинский карниз](../02_SOCHI/11_KRASNAYA_POLYANA/BZERPINSKY_CORNICE.md) — самостоятельное горное направление, не автомобильная остановка. [Аибга](../02_SOCHI/11_KRASNAYA_POLYANA/AIBGA_RIDGE.md) и [ацангуары](../02_SOCHI/05_MEDIEVAL/AIBGA_ATSANGUARS.md) — рассказы с обзорных точек; не вести к необорудованным археологическим памятникам.
+
+
+**Темы при движении по долине, без дополнительных остановок:** [Мзымта](../02_SOCHI/14_NATURE/MZYMTA_RIVER.md), [история ГЭС](../02_SOCHI/15_ENGINEERING/KRASNAYA_POLYANA_HPP.md), [Юрий Ефремов](../02_SOCHI/11_KRASNAYA_POLYANA/YURI_EFREMOV.md), [Ачипсинские водопады](../02_SOCHI/11_KRASNAYA_POLYANA/ACHIPSE_WATERFALLS.md). Заводская территория закрыта для свободного осмотра, водопады — не автодостопримечательность.

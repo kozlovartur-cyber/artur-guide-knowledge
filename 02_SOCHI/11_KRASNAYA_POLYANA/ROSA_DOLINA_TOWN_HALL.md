@@ -62,3 +62,6 @@
 17. Аллея славы, карточка Загитовой: https://rosaalley.com/person/zagitova-alina
 18. Оператор, первая годовщина музея, 2019: https://rosakhutor.ru/news/muzey-arkheologii-primet-uchastie-v-nochi-iskusstv/
 19. Оператор, пополнение коллекции, 2019: https://rosakhutor.ru/news/muzey-arkheologii-roza-khutor-popolnil-svoyu-ekspozitsiyu/
+
+
+На набережной уместен отдельный [рассказ о Мзымте](../14_NATURE/MZYMTA_RIVER.md): 89 км по ГВР и научная топонимическая версия связи с медозюями (Ефремов 1963, Поспелов 1988). Образный перевод «бешеная» не установлен.
