@@ -32,3 +32,6 @@
 
 
 - [Эшерские мегалиты](../03_LOCATIONS/ESHER_MEGALITHS.md) — бронзовый век и исследования погребений; [Эшерское городище](../03_LOCATIONS/ESHER_SETTLEMENT.md) — местные и античные слои; [Каманы](../03_LOCATIONS/KAMANY.md) — история почитания и дискуссия о географии Коман; [Псху](../03_LOCATIONS/PSKHU.md) — горные общины и перелом XIX в.
+
+
+- [Яштух](../03_LOCATIONS/YASHTUKH_PALEOLITHIC.md) — палеолит; [Келасурская стена](../03_LOCATIONS/KELASUR_WALL.md), [Замок Баграта](../03_LOCATIONS/BAGRAT_CASTLE.md) — средневековые памятники и спорные даты; [Сухумский маяк](../03_LOCATIONS/SUKHUM_LIGHTHOUSE.md) — развитие морской инфраструктуры XIX века.

@@ -30,3 +30,6 @@
 6. [УП-149, п.12](https://www.minkult.apsny.land/images/docs/Ukaz_spisok%20OIKN.pdf#page=1).
 
 Связи: [Эшерские мегалиты](ESHER_MEGALITHS.md) · [Сухум: археология](SUKHUM_ARCHAEOLOGY_AND_URBAN_HISTORY.md) · [Гумиста](GUMISTA.md).
+
+
+[Яштух](YASHTUKH_PALEOLITHIC.md) — ещё более ранние открытые палеолитические местонахождения у Сухума, не часть античного городища.
