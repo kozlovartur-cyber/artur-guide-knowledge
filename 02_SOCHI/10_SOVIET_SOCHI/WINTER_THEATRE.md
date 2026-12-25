@@ -81,3 +81,7 @@
 - Управление культуры Сочи: https://www.dksochi.ru/news/1229-den-rozhdeniya-zimnego-teatra ; https://www.dksochi.ru/gsochi/culture/s-concert-halls.
 - СКФО: https://www.skfo.online/wintertheater/ ; брендбук с.14 https://www.skfo.online/wp-content/uploads/2022/04/brandbook-1.pdf#page=14.
 - Музейная хроника вручения награды: https://www.sochimuseum-history.ru/blog/5/3071.
+
+
+## Фотоархив
+[Зимний театр — 11 оригинальных фотографий и архивные ссылки](../../07_MEDIA/SOCHI_WINTER_THEATRE_PHOTOS.md). В частности, три крупные фотографии фигур фронтона 2018 года помогают сопоставить их сохранившиеся атрибуты с исследованием И. Ю. Злизина; исходное авторство самих скульптур по современным снимкам не устанавливается.
