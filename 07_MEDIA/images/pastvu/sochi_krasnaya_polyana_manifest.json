@@ -46,13 +46,13 @@
       ],
       "next_page": 1,
       "status": "targeted_objects",
-      "scope": "Только основные экскурсионные объекты, 5–10 на объект при наличии хороших различных снимков; личные фото не нужны. Не проводить сплошной отбор по региону.",
+      "scope": "По уточнению 25.12 11:11 МСК, Морской вокзал, ж/д вокзал, старая дорога Ахцу, Зимний театр, Ривьера и Дендрарий — допустимо 15–20 разных качественных снимков; остальные основные объекты 5–10. Не заполнять похожими или личными кадрами.",
       "object_queue": [
         {
           "key": "MARINE_STATION",
           "title": "Морской вокзал и порт",
           "selected_count": 7,
-          "status": "complete",
+          "status": "expand_pending",
           "selected_cids": [
             387658,
             2095354,
@@ -61,13 +61,17 @@
             469054,
             943942,
             669053
+          ],
+          "target_range": [
+            15,
+            20
           ]
         },
         {
           "key": "RAILWAY_STATION",
           "title": "Железнодорожный вокзал Сочи",
           "selected_count": 6,
-          "status": "complete",
+          "status": "expand_pending",
           "selected_cids": [
             1792678,
             384542,
@@ -77,25 +81,41 @@
           ],
           "external_selected": [
             "railway_station_1939_commons"
+          ],
+          "target_range": [
+            15,
+            20
           ]
         },
         {
           "key": "WINTER_THEATRE",
           "title": "Зимний театр",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            15,
+            20
+          ]
         },
         {
           "key": "RIVIERA_PARK",
           "title": "Парк «Ривьера»",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            15,
+            20
+          ]
         },
         {
           "key": "DENDRARIUM",
           "title": "Дендрарий",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            15,
+            20
+          ]
         },
         {
           "key": "MATSESTA",
@@ -104,79 +124,131 @@
           "status": "partial",
           "selected_cids": [
             2550477
+          ],
+          "target_range": [
+            5,
+            10
           ]
         },
         {
           "key": "STALIN_DACHA",
           "title": "Дача Сталина, Зелёная роща",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "AKHUN",
           "title": "Башня на горе Ахун",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "EAGLE_ROCKS",
           "title": "Орлиные скалы",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "AGURA",
           "title": "Агурское ущелье и водопады",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "MICHAEL_CATHEDRAL",
           "title": "Собор Архангела Михаила",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "YEW_BOXWOOD_GROVE",
           "title": "Тисо-самшитовая роща, Хоста",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "LOO_CHURCH",
           "title": "Лооский храм",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "VOLKONKA",
           "title": "Волконский дольмен и ущелье",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "TEA_SOLOHAUL",
           "title": "Чайные плантации и Солохаул",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "CULTURE_PARK",
           "title": "Парк «Южные культуры»",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "OLYMPIC_PARK",
           "title": "Олимпийский парк / Сириус",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "SKYPARK",
           "title": "Скайпарк и Ахштырское ущелье",
           "selected_count": 0,
-          "status": "pending"
+          "status": "pending",
+          "target_range": [
+            5,
+            10
+          ]
         },
         {
           "key": "CAUCASIAN_RIVIERA",
@@ -185,6 +257,10 @@
           "status": "partial",
           "selected_cids": [
             2415398
+          ],
+          "target_range": [
+            5,
+            10
           ]
         }
       ],
@@ -614,7 +690,7 @@
           206554
         ],
         "note": "Существующие фотографии дороги без доказанной точной локализации в Ахцу. Греческий мостик отдельно, не отождествлять.",
-        "status": "selected_initial_complete",
+        "status": "expand_pending",
         "processed_cids": [
           769690,
           658313,
@@ -637,7 +713,11 @@
         "external_selected": [
           "karakash_1913_fig3"
         ],
-        "disposition": "6 отобранных оригиналов (5 PastVu и 1 музейная иллюстрация); 5 исключены. 769690: точное место съёмки по карточке требует уточнения, карта и обсуждение связывают кадр с Ахцу."
+        "disposition": "6 отобранных оригиналов (5 PastVu и 1 музейная иллюстрация); 5 исключены. 769690: точное место съёмки по карточке требует уточнения, карта и обсуждение связывают кадр с Ахцу.",
+        "target_range": [
+          15,
+          20
+        ]
       }
     }
   },
