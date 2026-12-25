@@ -5,6 +5,7 @@
 - [История: рабочая хронология и навигатор по эпохам](HISTORY.md) · [От античности до Абхазского царства](HISTORY_ANTIQUITY_TO_KINGDOM.md) · [Анакопия](ANACOPIA.md) · [Леоны](RESEARCH_NOTES_LEON_I_II_III.md).
 - [Культура и обычаи Абхазии](CULTURE.md) — [семейные и свадебные традиции](CUSTOMS_FAMILY_AND_WEDDING.md); [апсуара, гостеприимство и застолье](CUSTOMS_APSUARA_HOSPITALITY.md); [очажная цепь и святыня старого Сочи](CUSTOMS_HEARTH_CHAIN.md).
 - [Традиционное жилище и усадьба](CUSTOMS_TRADITIONAL_DWELLING.md) · [Родовые святыни и моления](CUSTOMS_SACRED_SITES_AND_RELIGION.md) · [Поминальная обрядность](CUSTOMS_MOURNING_AND_MEMORY.md).
+- [Ремёсла и национальный костюм](CUSTOMS_CRAFTS_AND_COSTUME.md) · [Кухня, сады, чай и виноделие](CUSTOMS_CUISINE_GARDENS_AND_WINE.md) · [Эпос, фольклор, музыка и танцы](CUSTOMS_FOLKLORE_MUSIC_AND_DANCE.md).
 - [Абхазский язык для туристов](LANGUAGE.md) — особенности, история, мини-разговорник и рассказы гида.
 - [География: рельеф, климат, реки, карст и природоохранные территории](GEOGRAPHY.md).
 - [Правители](RULERS.md) — правители и политические деятели; справочный раздел, подробная проработка отложена на заключительный этап.
