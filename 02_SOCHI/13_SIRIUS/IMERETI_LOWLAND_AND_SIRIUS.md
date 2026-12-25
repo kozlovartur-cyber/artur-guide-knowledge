@@ -78,3 +78,6 @@ XXII зимние Олимпийские игры прошли 7–23 февра
 
 
 Отдельные истории олимпийских зданий: [Фишт](../12_OLYMPICS/FISHT_STADIUM.md) · [Большой](../12_OLYMPICS/BOLSHOY_ICE_DOME.md) · [Шайба](../12_OLYMPICS/SHAYBA_ARENA.md) · [Айсберг](../12_OLYMPICS/ICEBERG_SKATING_PALACE.md) · [Сириус Арена](../12_OLYMPICS/ADLER_ARENA_SIRIUS.md) · [Ледяной куб](../12_OLYMPICS/ICE_CUBE_MARTIAL_ARTS.md).
+
+
+Дальнейшие слои наследия: [Автодром](SIRIUS_AUTODROM.md) с 2014, [новый Концертный центр](SIRIUS_CONCERT_CENTRE.md) с 2025, [Чаша и Медальная площадь](MEDAL_PLAZA_CAULDRON.md) 2014. Различать исторический и современный режим доступа.

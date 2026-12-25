@@ -40,3 +40,6 @@
 
 
 Подготовка по внешним объектам: [Фишт](../02_SOCHI/12_OLYMPICS/FISHT_STADIUM.md), [Большой](../02_SOCHI/12_OLYMPICS/BOLSHOY_ICE_DOME.md), [Шайба](../02_SOCHI/12_OLYMPICS/SHAYBA_ARENA.md), [Айсберг](../02_SOCHI/12_OLYMPICS/ICEBERG_SKATING_PALACE.md), [Сириус Арена](../02_SOCHI/12_OLYMPICS/ADLER_ARENA_SIRIUS.md), [Академия единоборств](../02_SOCHI/12_OLYMPICS/ICE_CUBE_MARTIAL_ARTS.md). Вход, время, мероприятия — отдельно сверять; не обещать проход внутрь или проведение тренировок при гостях.
+
+
+Дополнительные точки: [чаша и Медальная площадь](../02_SOCHI/13_SIRIUS/MEDAL_PLAZA_CAULDRON.md), [Автодром](../02_SOCHI/13_SIRIUS/SIRIUS_AUTODROM.md), [новый Концертный центр](../02_SOCHI/13_SIRIUS/SIRIUS_CONCERT_CENTRE.md). Шоу фонтана, музей, выступления и доступ проверять в день посещения. Не добавлять длительные платные опции без согласования.
