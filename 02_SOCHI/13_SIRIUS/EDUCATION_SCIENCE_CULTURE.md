@@ -56,3 +56,6 @@
 18. [ИА РАН: герма](https://archaeolog.ru/online-museum/onlayn-vystavka-svideteli-proshlogo-iskusstvo-i-remeslo-v-arkheologicheskikh-nakhodkakh/germa); [исследования Фанагории](https://archaeolog.ru/about/history/expeditions-1990-present/issledovaniya-fanagorii-ia-ran).
 19. [Анонс планетария](https://siriushotels.ru/guide/sirius-otkryvaet-novye-marshruty-k-zvyezdam-15-dekabrya-otkroetsya-planetariy/); [действующая страница сеансов](https://siriushotels.ru/sirius-planetarium/).
 20. [ИНТЦ, справка](https://www.sirius.gov.ru/tpost/kak-sirius-stal-territoriey-dlya-voploshcheniya-idey-i-tekhnologiy-budushchego-gid-po-intts); [итоги первых пяти лет](https://www.sirius.gov.ru/tpost/federalnaya-territoriya-sirius-itogi-pervykh-pyati-let-raboty-/).
+
+
+**Спортивное наследие:** [Шайба](../12_OLYMPICS/SHAYBA_ARENA.md), [Айсберг](../12_OLYMPICS/ICEBERG_SKATING_PALACE.md), [Сириус Арена](../12_OLYMPICS/ADLER_ARENA_SIRIUS.md), [Академия единоборств на месте Ледяного куба](../12_OLYMPICS/ICE_CUBE_MARTIAL_ARTS.md). По данным администрации 2026 объекты служат секциям, тренировкам и мероприятиям; Олимпиада и образовательное учреждение имеют разные хронологии.

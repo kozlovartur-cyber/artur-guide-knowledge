@@ -75,3 +75,6 @@ XXII зимние Олимпийские игры прошли 7–23 февра
 
 
 **Археология раннего христианства:** [базилика земель совхоза «Южные культуры»](../05_MEDIEVAL/SOUTHERN_CULTURES_LOST_BASILICA.md) утрачена, но сохранились музейные детали VI в.; храм [Весёлого](VESELOE_ARCHAEOLOGY.md) — другой памятник, раскопанный 2010–2011. [11 сохранившихся храмов и спорные позиции](../05_MEDIEVAL/MEDIEVAL_CHURCHES_OF_SOCHI.md).
+
+
+Отдельные истории олимпийских зданий: [Фишт](../12_OLYMPICS/FISHT_STADIUM.md) · [Большой](../12_OLYMPICS/BOLSHOY_ICE_DOME.md) · [Шайба](../12_OLYMPICS/SHAYBA_ARENA.md) · [Айсберг](../12_OLYMPICS/ICEBERG_SKATING_PALACE.md) · [Сириус Арена](../12_OLYMPICS/ADLER_ARENA_SIRIUS.md) · [Ледяной куб](../12_OLYMPICS/ICE_CUBE_MARTIAL_ARTS.md).
