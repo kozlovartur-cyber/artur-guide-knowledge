@@ -183,3 +183,6 @@
 23. СНП, питомник и программа восстановления: https://npsochi.ru/news/dobrovoltsy-v-pitomnike-sochinskogo-natsionalnogo-parka/ ; научный мониторинг реинтродукций: https://npsochi.ru/science/about/now/vosstanovlenie-vidov/obsledovanie-reintroduktsionnykh-posadok-samshita/ (по индексированному тексту), https://npsochi.ru/science/about/now/monitoring/monitoring-kultur-samshita-v-kepshinskom-lesnichestve-cochinskogo-natsionalnogo-parka/ ; https://npsochi.ru/news/monitoring_reintrodukcionnyh_kultur_samshita_v_verhne_cochinskom_uchastkovom_lesnichestve_sochinskogo_nacionalnogo_parka/ .
 24. Центр защиты леса Краснодарского края, обследования 2025: https://krasnodar.rcfh.ru/presscenter/novosti/tsentr-zashchity-lesa-krasnodarskogo-kraya-podgotovil-otchyet-o-provedenii-lesopatologicheskogo-2025/ — мониторинг инвазивных организмов и прогноз на 2026.
 25. Апсныпресс, сообщение о мероприятии ФАО и АбНИЛОСа 19–20 октября 2023: https://www.apsnypress.info/ru/item/8002-eko-aktsiyu-po-vosstanovleniyu-samshitovykh-lesov-proveli-v-pitsunde — посадки в Пицундо-Мюссерском заповеднике.
+
+
+**Фотографии:** [Тисо-самшитовая роща — 9 различных видов](../../07_MEDIA/SOCHI_YEW_BOXWOOD_GROVE_PHOTOS.md).
