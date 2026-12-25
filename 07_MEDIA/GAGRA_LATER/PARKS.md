@@ -486,3 +486,71 @@
 [![Грот Ш. Руставели (1967)](../images/pastvu/gagra/later/779413.jpg)](../images/pastvu/gagra/later/779413.jpg)
 
 Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/779413) · [Файл](../images/pastvu/gagra/later/779413.jpg) · 4117×2630.
+
+### 1965–1970 — Приморский парк у ресторана "Гагрипш"
+
+[![Приморский парк у ресторана "Гагрипш" (1965–1970)](../images/pastvu/gagra/later/638144.jpg)](../images/pastvu/gagra/later/638144.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=60461677. [Карточка](https://pastvu.com/p/638144) · [Файл](../images/pastvu/gagra/later/638144.jpg) · 1450×1000.
+
+### 1955–1960 — Фонтан "Стрелец"
+
+[![Фонтан "Стрелец" (1955–1960)](../images/pastvu/gagra/later/624342.jpg)](../images/pastvu/gagra/later/624342.jpg)
+
+Автор: неизвестен. Источник: скан фотографии из личного собрания. [Карточка](https://pastvu.com/p/624342) · [Файл](../images/pastvu/gagra/later/624342.jpg) · 4025×5657.
+
+### 1978 — Гагра. В Приморском парке
+
+[![Гагра. В Приморском парке (1978)](../images/pastvu/gagra/later/616764.jpg)](../images/pastvu/gagra/later/616764.jpg)
+
+Автор: Валерий. Источник: Личный архив. [Карточка](https://pastvu.com/p/616764) · [Файл](../images/pastvu/gagra/later/616764.jpg) · 2216×3463.
+
+### 1978 — Гагра. В Приморском парке
+
+[![Гагра. В Приморском парке (1978)](../images/pastvu/gagra/later/616763.jpg)](../images/pastvu/gagra/later/616763.jpg)
+
+Автор: Валерий. Источник: Личный архив. [Карточка](https://pastvu.com/p/616763) · [Файл](../images/pastvu/gagra/later/616763.jpg) · 3359×2260.
+
+### 1957 — Гагра. В парке
+
+[![Гагра. В парке (1957)](../images/pastvu/gagra/later/581098.jpg)](../images/pastvu/gagra/later/581098.jpg)
+
+Автор: Не указан. Источник: Домашний архив. [Карточка](https://pastvu.com/p/581098) · [Файл](../images/pastvu/gagra/later/581098.jpg) · 5000×3416.
+
+### 1983 — Пеликан в парке
+
+[![Пеликан в парке (1983)](../images/pastvu/gagra/later/573241.jpg)](../images/pastvu/gagra/later/573241.jpg)
+
+Автор: Андрей Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/amskhalaya/album/26046/. [Карточка](https://pastvu.com/p/573241) · [Файл](../images/pastvu/gagra/later/573241.jpg) · 4586×3056.
+
+### 1983 — Павлин в парке
+
+[![Павлин в парке (1983)](../images/pastvu/gagra/later/573245.jpg)](../images/pastvu/gagra/later/573245.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573245) · [Файл](../images/pastvu/gagra/later/573245.jpg) · 4576×3056.
+
+### 1983 — Вид на Комсомольский парк
+
+[![Вид на Комсомольский парк (1983)](../images/pastvu/gagra/later/573227.jpg)](../images/pastvu/gagra/later/573227.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573227) · [Файл](../images/pastvu/gagra/later/573227.jpg) · 4213×2859.
+
+### 1983 — Лебеди в пруду
+
+[![Лебеди в пруду (1983)](../images/pastvu/gagra/later/573212.jpg)](../images/pastvu/gagra/later/573212.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573212) · [Файл](../images/pastvu/gagra/later/573212.jpg) · 4501×3001.
+
+### 1983 — Гагры, пеликаны в парке
+
+[![Гагры, пеликаны в парке (1983)](../images/pastvu/gagra/later/573236.jpg)](../images/pastvu/gagra/later/573236.jpg)
+
+Автор: Андрей Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/amskhalaya/album/26046/. [Карточка](https://pastvu.com/p/573236) · [Файл](../images/pastvu/gagra/later/573236.jpg) · 4512×3023.
+
+### 1982 — С волком в Комсомольском парке
+
+[![С волком в Комсомольском парке (1982)](../images/pastvu/gagra/later/567899.jpg)](../images/pastvu/gagra/later/567899.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/567899) · [Файл](../images/pastvu/gagra/later/567899.jpg) · 4575×3056.
+
+Название «С волком» приведено по семейной карточке; вид животного отдельно не удостоверен.

@@ -175,3 +175,15 @@
 [![Кафе "Рица" (1979)](../images/pastvu/gagra/later/904128.jpg)](../images/pastvu/gagra/later/904128.jpg)
 
 Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/904128) · [Файл](../images/pastvu/gagra/later/904128.jpg) · 4085×2859.
+
+### 1981–1982 — Кафе "Рица"
+
+[![Кафе "Рица" (1981–1982)](../images/pastvu/gagra/later/641334.jpg)](../images/pastvu/gagra/later/641334.jpg)
+
+Автор: А.Клюев. Источник: https://meshok.net/pic.php?id=39165920. [Карточка](https://pastvu.com/p/641334) · [Файл](../images/pastvu/gagra/later/641334.jpg) · 1217×885.
+
+### 1982 — У винного магазина на проспекте Ш. Руставели (ныне - проспект В. Ардзинба)
+
+[![У винного магазина на проспекте Ш. Руставели (ныне - проспект В. Ардзинба) (1982)](../images/pastvu/gagra/later/620272.jpg)](../images/pastvu/gagra/later/620272.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/620272) · [Файл](../images/pastvu/gagra/later/620272.jpg) · 2012×1493.

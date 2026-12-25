@@ -932,3 +932,57 @@
 [![Санаторий "Рица" (1982)](../images/pastvu/gagra/later/891127.jpg)](../images/pastvu/gagra/later/891127.jpg)
 
 Автор: Сергей Бессмертный. Источник: Архив автора. [Карточка](https://pastvu.com/p/891127) · [Файл](../images/pastvu/gagra/later/891127.jpg) · 1623×1105.
+
+### 1938 — Гостиница Рица
+
+[![Гостиница Рица (1938)](../images/pastvu/gagra/later/645702.jpg)](../images/pastvu/gagra/later/645702.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=62750771. [Карточка](https://pastvu.com/p/645702) · [Файл](../images/pastvu/gagra/later/645702.jpg) · 926×602.
+
+### 1938–1939 — Дом отдыха "Рица"
+
+[![Дом отдыха "Рица" (1938–1939)](../images/pastvu/gagra/later/644588.jpg)](../images/pastvu/gagra/later/644588.jpg)
+
+Автор: И.Панов. Источник: https://meshok.net/pic.php?id=33285477. [Карточка](https://pastvu.com/p/644588) · [Файл](../images/pastvu/gagra/later/644588.jpg) · 1069×1595.
+
+### 1953–1954 — Санаторий "Рица"
+
+[![Санаторий "Рица" (1953–1954)](../images/pastvu/gagra/later/637779.jpg)](../images/pastvu/gagra/later/637779.jpg)
+
+Автор: Не указан. Источник: https://meshok.net/pics/46673067.jpg. [Карточка](https://pastvu.com/p/637779) · [Файл](../images/pastvu/gagra/later/637779.jpg) · 1094×1678.
+
+### 1952–1960 — Абхазия Санаторий АМРА
+
+[![Абхазия Санаторий АМРА (1952–1960)](../images/pastvu/gagra/later/628447.jpg)](../images/pastvu/gagra/later/628447.jpg)
+
+Автор: В.И.Берг. Источник: Семейный альбом. [Карточка](https://pastvu.com/p/628447) · [Файл](../images/pastvu/gagra/later/628447.jpg) · 2702×1902.
+
+### 1980–1985 — Пансионат имени Челюскинцев
+
+[![Пансионат имени Челюскинцев (1980–1985)](../images/pastvu/gagra/later/630487.jpg)](../images/pastvu/gagra/later/630487.jpg)
+
+Автор: неизвестен. Источник: скан слайда из личного собрания. [Карточка](https://pastvu.com/p/630487) · [Файл](../images/pastvu/gagra/later/630487.jpg) · 4223×2969.
+
+### 1980–1985 — Пансионат имени Челюскинцев
+
+[![Пансионат имени Челюскинцев (1980–1985)](../images/pastvu/gagra/later/630486.jpg)](../images/pastvu/gagra/later/630486.jpg)
+
+Автор: неизвестен. Источник: скан слайда из личного собрания. [Карточка](https://pastvu.com/p/630486) · [Файл](../images/pastvu/gagra/later/630486.jpg) · 4074×2838.
+
+### 1968 — Дом отдыха «Чайка», причал
+
+[![Дом отдыха «Чайка», причал (1968)](../images/pastvu/gagra/later/581500.jpg)](../images/pastvu/gagra/later/581500.jpg)
+
+Автор: Марк Джинголд. Источник: https://img-fotki.yandex.ru/get/43546/97833783.11ea/0_17d91b_363d51a8_orig. [Карточка](https://pastvu.com/p/581500) · [Файл](../images/pastvu/gagra/later/581500.jpg) · 1369×2096.
+
+### 1968 — 1-й корпус санатория "Рица", бывшая Новая гостиница в Гагре
+
+[![1-й корпус санатория "Рица", бывшая Новая гостиница в Гагре (1968)](../images/pastvu/gagra/later/581532.jpg)](../images/pastvu/gagra/later/581532.jpg)
+
+Автор: Марк Джинголд. Источник: https://img-fotki.yandex.ru/get/47501/97833783.11ea/0_17d91c_430627cb_orig. [Карточка](https://pastvu.com/p/581532) · [Файл](../images/pastvu/gagra/later/581532.jpg) · 845×1266.
+
+### 1983 — Гагра, лифт санатория "Колхида"
+
+[![Гагра, лифт санатория "Колхида" (1983)](../images/pastvu/gagra/later/573202.jpg)](../images/pastvu/gagra/later/573202.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573202) · [Файл](../images/pastvu/gagra/later/573202.jpg) · 4501×3001.

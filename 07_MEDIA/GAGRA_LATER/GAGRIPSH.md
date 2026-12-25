@@ -214,3 +214,15 @@
 [![Гагры. Ресторан "Гагрипш" (1960–1970)](../images/pastvu/gagra/later/949623.jpg)](../images/pastvu/gagra/later/949623.jpg)
 
 Автор: неизвестен. Источник: http://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh_okonchanie/2-1-0-82. [Карточка](https://pastvu.com/p/949623) · [Файл](../images/pastvu/gagra/later/949623.jpg) · 1024×771.
+
+### 1955–1959 — Ресторан Гагрипш
+
+[![Ресторан Гагрипш (1955–1959)](../images/pastvu/gagra/later/654245.jpg)](../images/pastvu/gagra/later/654245.jpg)
+
+Автор: Не указан. Источник: фотоальбом Владимира Сергеева на ЯндексФотках https://fotki.yandex.ru/next/users/sergeev-wowan/album/130598/view/697385?page=55. [Карточка](https://pastvu.com/p/654245) · [Файл](../images/pastvu/gagra/later/654245.jpg) · 1534×1143.
+
+### 1983 — Гагры вид на Гагрипш от фонтана Стрелец
+
+[![Гагры вид на Гагрипш от фонтана Стрелец (1983)](../images/pastvu/gagra/later/573237.jpg)](../images/pastvu/gagra/later/573237.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573237) · [Файл](../images/pastvu/gagra/later/573237.jpg) · 2954×4683.

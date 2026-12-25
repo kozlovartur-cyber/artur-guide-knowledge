@@ -456,3 +456,39 @@
 [![У выхода на причал (1960–1965)](../images/pastvu/gagra/later/850191.jpg)](../images/pastvu/gagra/later/850191.jpg)
 
 Автор: неизвестен. Источник: скан негатива из личного собрания. [Карточка](https://pastvu.com/p/850191) · [Файл](../images/pastvu/gagra/later/850191.jpg) · 3259×2195.
+
+### 1928 — Гагры. Девушки в море
+
+[![Гагры. Девушки в море (1928)](../images/pastvu/gagra/later/647281.webp)](../images/pastvu/gagra/later/647281.webp)
+
+Автор: Не указан. Источник: https://meshok.net/pic.php?id=63478583. [Карточка](https://pastvu.com/p/647281) · [Файл](../images/pastvu/gagra/later/647281.webp) · 1961×1267.
+
+### 1978 — Гагра. Вид на набережную с пирса
+
+[![Гагра. Вид на набережную с пирса (1978)](../images/pastvu/gagra/later/616762.jpg)](../images/pastvu/gagra/later/616762.jpg)
+
+Автор: Валерий. Источник: Личный архив. [Карточка](https://pastvu.com/p/616762) · [Файл](../images/pastvu/gagra/later/616762.jpg) · 3295×2202.
+
+### 1954 — Гагра
+
+[![Гагра (1954)](../images/pastvu/gagra/later/574367.jpg)](../images/pastvu/gagra/later/574367.jpg)
+
+Автор: Неизвестно. Источник: Личный архив. [Карточка](https://pastvu.com/p/574367) · [Файл](../images/pastvu/gagra/later/574367.jpg) · 4925×3886.
+
+### 1983 — Вид на причал
+
+[![Вид на причал (1983)](../images/pastvu/gagra/later/573220.jpg)](../images/pastvu/gagra/later/573220.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573220) · [Файл](../images/pastvu/gagra/later/573220.jpg) · 4533×2990.
+
+### 1983 — Гагра, вид с причала в сторону пансионата "Скала"
+
+[![Гагра, вид с причала в сторону пансионата "Скала" (1983)](../images/pastvu/gagra/later/573216.jpg)](../images/pastvu/gagra/later/573216.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573216) · [Файл](../images/pastvu/gagra/later/573216.jpg) · 4565×2980.
+
+### 1983 — Гагры, вид на пляж с причала
+
+[![Гагры, вид на пляж с причала (1983)](../images/pastvu/gagra/later/573249.jpg)](../images/pastvu/gagra/later/573249.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573249) · [Файл](../images/pastvu/gagra/later/573249.jpg) · 4543×3044.
