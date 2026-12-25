@@ -37,3 +37,6 @@
 - Научная работа 2023: https://sciencejournals.ru/view-article/?a=IzvGeo2308010Lesnikova&j=izvgeo&n=8&v=87&y=2023 (раздел о III типе подземных вод).
 - ИГН АН СССР, 1940, печатная с.166: https://www.ginras.ru/library/pdf/ign53_1940.pdf#page=167 ; гидрогеология СНП: https://npsochi.ru/upload/iblock/266/7y4c9qrkzfwc8uq0611krjcp1e3bhequ.pdf#page=97.
 - Горячий Ключ: https://gorkluch.ru/about/info/news/20754/ (официальная муниципальная хроника 1864).
+
+
+**Исторические фотографии:** [Мацеста, 10 различных видов](../../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md).
