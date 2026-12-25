@@ -30,3 +30,6 @@
 - ОВОС дендропарка 2022 с.11, цитирует приказ 482-кн: https://ovos.ecom.su/bitstream/handle/123456789/228/b2a1596a7aac742589933ff207e56901.pdf?isAllowed=y&sequence=1
 - Ростех, 2021: https://rostec.ru/media/news/pod-solntsem-sochi-o-sanatorii-rostekha-zelenaya-roshcha/
 - Музей, практические условия и изложение истории: https://dachastalina.ru/.
+
+
+**Фотографии:** [дача и музейная экспозиция — 9 различных современных видов](../../07_MEDIA/SOCHI_STALIN_DACHA_PHOTOS.md). Исторические изображения с невыясненными правами оставлены ссылками.
