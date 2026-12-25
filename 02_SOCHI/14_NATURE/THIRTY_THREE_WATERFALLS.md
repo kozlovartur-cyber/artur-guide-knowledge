@@ -57,3 +57,6 @@
 3. [Ремонт 2021](https://npsochi.ru/news/33_vodopada_gotovyatsya_vstrechat_gostey/); [частичное восстановление 2022](https://npsochi.ru/news/33-vodopada-prodolzhayut-vosstanavlivat/); [осмотр 2023](https://npsochi.ru/news/i-o-direktora-sochinskogo-natsionalnogo-parka-sovmestno-s-glavoy-sochi-alekseem-kopaygorodskim-prodo/); [модернизация 2024](https://npsochi.ru/news/33-vodopada-vodopady-psydakh-i-shapsug-zmeykovskie-vodopady-stoimost-biletov-na-obekty-uvelichitsya-/).
 4. [Ограничение 18.12.2025](https://npsochi.ru/press-center/announce/vnimanie/) и [текущие объявления](https://npsochi.ru/press-center/announce/); [правила СНП](https://npsochi.ru/rules/recreational-site-rules/); [о защите птиц](https://npsochi.ru/news/otkazhites-ot-foto-s-dikimi-zhivotnymi/).
 Связи: [Солохаул](../09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md) (выше в бассейне Шахе), [чай](TEA_CULTURE.md).
+
+
+**Предания и их происхождение:** [свод легенд Сочи с источниками](../16_LEGENDS/SOCHI_LEGENDS_AND_SOURCES.md), [Ахын и сакральный ландшафт Шахе](../16_LEGENDS/AKHYN_AND_SACRED_LANDSCAPES.md).

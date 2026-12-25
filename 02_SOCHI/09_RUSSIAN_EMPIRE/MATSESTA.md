@@ -166,3 +166,6 @@
 
 
 **Исторические фотографии:** [Мацеста, 18 различных видов](../../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md).
+
+
+**Предания и их происхождение:** [свод легенд Сочи с источниками](../16_LEGENDS/SOCHI_LEGENDS_AND_SOURCES.md), [Ахын и сакральный ландшафт Шахе](../16_LEGENDS/AKHYN_AND_SACRED_LANDSCAPES.md).
