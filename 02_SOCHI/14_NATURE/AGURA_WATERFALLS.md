@@ -49,3 +49,6 @@
 5. [СНП: пересыхание и восстановление стока 2022](https://npsochi.ru/news/agurskie-vodopady-vnov-napolnilis-vodoy-posle-peresykhaniya/); [объявления, в том числе 26.08 и 30.09.2026](https://npsochi.ru/press-center/announce/); [правила посещения](https://npsochi.ru/rules/recreational-site-rules/).
 6. [А.В. Твёрдый: Агура](https://budetinteresno.info/toponim/tverdiy/perevod_39.html); [Агура (Агара, Агира), сборная словарная статья](https://budetinteresno.info/toponim/agura___agaraagira_.htm) — этимологические версии, сверять книжные оригиналы. В справочнике Твёрдого и каталоге СНП различаются высоты водопадов; для современного экскурсионного маршрута ориентир — данные СНП, без претензии на независимый замер.
 Связи: [Мацеста](../09_RUSSIAN_EMPIRE/MATSESTA.md), [Орлиные скалы](EAGLE_ROCKS.md).
+
+
+**Фотографии:** [Агура и Чёртова купель — 7 различных видов](../../07_MEDIA/SOCHI_AGURA_PHOTOS.md).
