@@ -49,3 +49,6 @@
 4. А.Г. Агабабян. [Проблемы современного изучения абхазского святилища Лдзаа-ныха](https://apsnyteka.org/file/Arkheologiya_i_ethnografiya_pontysko_kavkazskogo_regiona_I.pdf#page=51), 2013, с.51 и далее, по полевым исследованиям 2012.
 5. [Бигуаа 2020, Хараниевцы](https://journals.iea.ras.ru/vestantrop/article/view/105); [2021, Адлейбовы](https://journals.iea.ras.ru/vestantrop/article/view/686), [PDF](https://journals.iea.ras.ru/vestantrop/article/download/686/839/1587); [2023, Маршаны](https://journals.iea.ras.ru/vestantrop/article/view/1036); [2025, Джапуа](https://journals.iea.ras.ru/vestantrop/article/view/1487) — публикации журнала «Вестник антропологии».
 6. [МИД Абхазии, официальное объяснение символики](https://www.mfaapsny.org/ru/helpful-information/symbols/) и [дублирующая официальная страница таможенного комитета](https://customsra.com/simvolika/), проверено 25.12.2026.
+
+
+[Лыхны и Лыхнашта](../03_LOCATIONS/LYKHNY.md) — самостоятельная карточка храма, поляны, дворца и народных собраний. Не смешивать христианское богослужение и традиционные святыни, не обещать участия в закрытых обрядах.

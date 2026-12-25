@@ -103,3 +103,6 @@
 
 
 **Дополнительная подготовка вне актуального перечня 30 объектов:** [Головинка и тюльпановое дерево](../09_RUSSIAN_EMPIRE/GOLOVINKA_AND_TULIP_TREE.md), [Хоста и Народный дом](../09_RUSSIAN_EMPIRE/KHOSTA_HISTORY.md), [храм Преображения](../07_CHURCHES/KHOSTA_TRANSFIGURATION_CHURCH.md), [Адлер](../09_RUSSIAN_EMPIRE/ADLER_HISTORY.md). Включение справок в базу не означает включения их в официальный экзаменационный список.
+
+
+**Навигационная сверка 26.12.2026:** все 30 ссылок основной таблицы ведут к существующим материалам. Дополнительные связи: №9 [Уч-Дере](../10_SOVIET_SOCHI/UCH_DERE_TEA_HOUSES.md), №13 [насосная станция Жолтовского](../15_ENGINEERING/MATSESTA_ZHOLTOVSKY_PUMP_STATION.md) и [виадуки](../15_ENGINEERING/SOCHI_MATSESTA_VIADUCTS.md), №18 [Завокзальный мемориал](../10_SOVIET_SOCHI/ZAVOKZALNY_MEMORIAL.md), №26 [Крестовая пустынь](../07_CHURCHES/KRESTOVAYA_PUSTYN_SOLOHAUL.md). Связи расширяют подготовку, но не изменяют перечень.

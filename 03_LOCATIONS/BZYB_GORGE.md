@@ -89,3 +89,6 @@
 - [Чирикба В.А., словарь 2022, с.69](https://abkhazworld.com/aw/Pdf/v_chirikba_dictionary_of_geographical_names_of_abkhazia_and_other_states.pdf#page=70) и с.163; [Бгажба, 1964, каталог РГБ](https://search.rsl.ru/ru/record/01005961828), с.255 цитируется [в исследовании гидронимии Садзе-Джигетии](https://www.apsuara.ru/portal/book/export/html/12); оригинальная страница отдельно не сверена.
 - Хварцкия М.Х., Полякова Н.Е., Очередной А.К. *Мачагуа — памятник среднего каменного века в Абхазии*, СПб., 2014, [ИИМК РАН, полевые материалы](https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdaniya/vazhneishie-izdaniya-iimk-ran/pdf/hvarckiya-m.-x.-polyakova-n.-e.-ocherednoi-a.-k.-machagua-2014-pamyatnik-srednego-kamennogo-veka-v-abhazii.-spb.-kopi-r-2005.-2014-140-xxxiv-s#page=13).
 - Тванба Т., Тания И.В. *Склоновые процессы в бассейне реки Бзып и связанные с ними опасные природные явления в Рицинском реликтовом национальном парке*, 2024, [с.128–131](https://uust.ru/media/documents/digital-publications/2024/084.pdf#page=129). Авторы приводят параметры водосбора по Абхазской энциклопедии и результаты собственных наблюдений 2020–2022 гг. Не переносить исторические наблюдения на прогноз дня поездки.
+
+
+[Гегский водопад и гидрографическая цепочка Юпшара — Гега — Бзыбь](GEGA_WATERFALL.md): отдельный материал к рассказу о карсте, не обязательная остановка.
