@@ -492,3 +492,45 @@
 [![Гагры, вид на пляж с причала (1983)](../images/pastvu/gagra/later/573249.jpg)](../images/pastvu/gagra/later/573249.jpg)
 
 Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573249) · [Файл](../images/pastvu/gagra/later/573249.jpg) · 4543×3044.
+
+### 1978 — Набережная и пляж
+
+[![Набережная и пляж (1978)](../images/pastvu/gagra/later/557106.jpg)](../images/pastvu/gagra/later/557106.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/557106) · [Файл](../images/pastvu/gagra/later/557106.jpg) · 4149×2826.
+
+### 1920–1930 — Курорт Гагры
+
+[![Курорт Гагры (1920–1930)](../images/pastvu/gagra/later/557479.jpg)](../images/pastvu/gagra/later/557479.jpg)
+
+Автор: Неизвестно. Источник: Личный архив. [Карточка](https://pastvu.com/p/557479) · [Файл](../images/pastvu/gagra/later/557479.jpg) · 1610×1025.
+
+### 1953–1957 — Гагра. Приморский бульвар
+
+[![Гагра. Приморский бульвар (1953–1957)](../images/pastvu/gagra/later/550948.jpg)](../images/pastvu/gagra/later/550948.jpg)
+
+Автор: Не указан. Источник: Не указан. [Карточка](https://pastvu.com/p/550948) · [Файл](../images/pastvu/gagra/later/550948.jpg) · 2446×1655.
+
+### 1951 — На набережной
+
+[![На набережной (1951)](../images/pastvu/gagra/later/550603.jpg)](../images/pastvu/gagra/later/550603.jpg)
+
+Автор: Калашников Н.А.. Источник: Одна из фотографий, найденных в заброшенном здании под снос. [Карточка](https://pastvu.com/p/550603) · [Файл](../images/pastvu/gagra/later/550603.jpg) · 3097×2236.
+
+### 1970 — Гагра, набережная около Приморского парка
+
+[![Гагра, набережная около Приморского парка (1970)](../images/pastvu/gagra/later/522909.jpg)](../images/pastvu/gagra/later/522909.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть этого архива выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/32816/. [Карточка](https://pastvu.com/p/522909) · [Файл](../images/pastvu/gagra/later/522909.jpg) · 4373×3013.
+
+### 1930–1940 — Гагры ночью
+
+[![Гагры ночью (1930–1940)](../images/pastvu/gagra/later/472619.jpg)](../images/pastvu/gagra/later/472619.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/472619) · [Файл](../images/pastvu/gagra/later/472619.jpg) · 2793×2002.
+
+### 1937–1939 — Гагра. Набережная
+
+[![Гагра. Набережная (1937–1939)](../images/pastvu/gagra/later/452867.jpg)](../images/pastvu/gagra/later/452867.jpg)
+
+Автор: И. Панов. Источник: Почтовая карточка изд. Фотохудожник - ГУФП, Москва 1939 г. Отпеч. в Крымфототресте, г. Симферополь http://images-02.delcampe-static.net/img_large/auction/000/374/081/976_002.jpg. [Карточка](https://pastvu.com/p/452867) · [Файл](../images/pastvu/gagra/later/452867.jpg) · 800×511.

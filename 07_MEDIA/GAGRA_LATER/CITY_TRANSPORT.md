@@ -1034,3 +1034,65 @@
 [![Гагра, вид с верхней станции канатной дороги (1983)](../images/pastvu/gagra/later/573199.jpg)](../images/pastvu/gagra/later/573199.jpg)
 
 Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/573199) · [Файл](../images/pastvu/gagra/later/573199.jpg) · 4575×3023.
+
+### 1920–1930 — Гагры
+
+[![Гагры (1920–1930)](../images/pastvu/gagra/later/557481.jpg)](../images/pastvu/gagra/later/557481.jpg)
+
+Автор: Неизвестен. Источник: Личный архив. [Карточка](https://pastvu.com/p/557481) · [Файл](../images/pastvu/gagra/later/557481.jpg) · 1609×1087.
+
+### 1978 — Гагра дом у причала
+
+[![Гагра дом у причала (1978)](../images/pastvu/gagra/later/557074.jpg)](../images/pastvu/gagra/later/557074.jpg)
+
+Автор: Сильва Георгиевна Мсхалая. Источник: Семейный архив и часть его выложена тут: https://fotki.yandex.ru/users/silva-mskhalaya/album/149404/. [Карточка](https://pastvu.com/p/557074) · [Файл](../images/pastvu/gagra/later/557074.jpg) · 4287×2969.
+
+### 1955 — Гагра
+
+[![Гагра (1955)](../images/pastvu/gagra/later/550944.jpg)](../images/pastvu/gagra/later/550944.jpg)
+
+Автор: Отец. Источник: Не указан. [Карточка](https://pastvu.com/p/550944) · [Файл](../images/pastvu/gagra/later/550944.jpg) · 2387×1602.
+
+Автор обозначен в исходной карточке «Отец»; имя не указано.
+
+### 1952–1958 — Станция Гагрипш
+
+[![Станция Гагрипш (1952–1958)](../images/pastvu/gagra/later/550141.jpg)](../images/pastvu/gagra/later/550141.jpg)
+
+Автор: Не указан. Источник: Не указан. [Карточка](https://pastvu.com/p/550141) · [Файл](../images/pastvu/gagra/later/550141.jpg) · 2286×1541.
+
+### 1982–1985 — Гагра
+
+[![Гагра (1982–1985)](../images/pastvu/gagra/later/506550.jpg)](../images/pastvu/gagra/later/506550.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/506550) · [Файл](../images/pastvu/gagra/later/506550.jpg) · 4138×2816.
+
+### 1982–1985 — Автобусная остановка
+
+[![Автобусная остановка (1982–1985)](../images/pastvu/gagra/later/506552.jpg)](../images/pastvu/gagra/later/506552.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/506552) · [Файл](../images/pastvu/gagra/later/506552.jpg) · 4117×2838.
+
+### 1982–1985 — Памятник погибшим в Великой Отечественной войне
+
+[![Памятник погибшим в Великой Отечественной войне (1982–1985)](../images/pastvu/gagra/later/506551.jpg)](../images/pastvu/gagra/later/506551.jpg)
+
+Автор: Не указан. Источник: Не указан. [Карточка](https://pastvu.com/p/506551) · [Файл](../images/pastvu/gagra/later/506551.jpg) · 4042×2630.
+
+### 1982–1985 — Станция Гагрипш
+
+[![Станция Гагрипш (1982–1985)](../images/pastvu/gagra/later/506558.jpg)](../images/pastvu/gagra/later/506558.jpg)
+
+Автор: Не указан. Источник: Скан слайда из личного архива. [Карточка](https://pastvu.com/p/506558) · [Файл](../images/pastvu/gagra/later/506558.jpg) · 3774×2456.
+
+### 1955–1960 — Гагра
+
+[![Гагра (1955–1960)](../images/pastvu/gagra/later/484597.jpg)](../images/pastvu/gagra/later/484597.jpg)
+
+Автор: Не указан. Источник: скан фотографии из личного собрания.. [Карточка](https://pastvu.com/p/484597) · [Файл](../images/pastvu/gagra/later/484597.jpg) · 3185×2118.
+
+### 1960–1965 — Гагра
+
+[![Гагра (1960–1965)](../images/pastvu/gagra/later/426955.jpg)](../images/pastvu/gagra/later/426955.jpg)
+
+Автор: Исаак Гринберг. Источник: семейный фотоархив. [Карточка](https://pastvu.com/p/426955) · [Файл](../images/pastvu/gagra/later/426955.jpg) · 1632×1009.

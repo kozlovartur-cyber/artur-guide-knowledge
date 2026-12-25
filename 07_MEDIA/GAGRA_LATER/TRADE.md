@@ -187,3 +187,15 @@
 [![У винного магазина на проспекте Ш. Руставели (ныне - проспект В. Ардзинба) (1982)](../images/pastvu/gagra/later/620272.jpg)](../images/pastvu/gagra/later/620272.jpg)
 
 Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/620272) · [Файл](../images/pastvu/gagra/later/620272.jpg) · 2012×1493.
+
+### 1964 — Площадь Гагарина
+
+[![Площадь Гагарина (1964)](../images/pastvu/gagra/later/564210.jpg)](../images/pastvu/gagra/later/564210.jpg)
+
+Автор: Не указан. Источник: https://ok.ru/rodnoekudi/album/53477080039529/771660396393. [Карточка](https://pastvu.com/p/564210) · [Файл](../images/pastvu/gagra/later/564210.jpg) · 1024×684.
+
+### 1962–1965 — Гагра. У фонтана "Три грации"
+
+[![Гагра. У фонтана "Три грации" (1962–1965)](../images/pastvu/gagra/later/469637.jpg)](../images/pastvu/gagra/later/469637.jpg)
+
+Автор: Не указан. Источник: фотоархив. [Карточка](https://pastvu.com/p/469637) · [Файл](../images/pastvu/gagra/later/469637.jpg) · 1986×2695.
