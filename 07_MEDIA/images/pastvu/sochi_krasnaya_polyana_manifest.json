@@ -475,7 +475,7 @@
           ]
         }
       ],
-      "next_object": "AHCU_ROAD"
+      "next_object": "MATSESTA"
     },
     "krasnaya_polyana": {
       "region_id": 1195,
@@ -894,6 +894,18 @@
           {
             "url": "https://etoretro.ru/pic29406.htm",
             "note": "Открытка 1900–1910, проверить права."
+          },
+          {
+            "url": "https://russiainphoto.ru/photos/318291/",
+            "note": "Иван Шагин, 1957–58, МАММ/МДФ, ссылка без скачивания; права не уточнены."
+          },
+          {
+            "url": "https://www.prlib.ru/item/370622",
+            "note": "Н. Сысоев, «Скала у тоннеля», 1935, Президентская библиотека; ограничение копирования, только ссылка."
+          },
+          {
+            "url": "https://funsochi.ru/blogs/funsochi/2014/old-road",
+            "note": "Внутренность скального тоннеля, 2014; права не уточнены, только ссылка."
           }
         ],
         "existing_route_cids": [
@@ -901,7 +913,7 @@
           206554
         ],
         "note": "Существующие фотографии дороги без доказанной точной локализации в Ахцу. Греческий мостик отдельно, не отождествлять.",
-        "status": "expand_pending",
+        "status": "selected",
         "processed_cids": [
           769690,
           658313,
@@ -912,19 +924,32 @@
           1325297,
           784895,
           1859484,
-          915025
+          915025,
+          659280,
+          655379,
+          1240825,
+          1499993,
+          670338,
+          429691,
+          229398,
+          1798503
         ],
         "selected_cids": [
           769690,
           658313,
           741874,
           1450173,
-          784895
+          784895,
+          659280,
+          429691
         ],
         "external_selected": [
-          "karakash_1913_fig3"
+          "karakash_1913_fig3",
+          "ahcu_wolinski_1992",
+          "ahcu_gallery_2019",
+          "ahcu_nature_2019"
         ],
-        "disposition": "6 отобранных оригиналов (5 PastVu и 1 музейная иллюстрация); 5 исключены. 769690: точное место съёмки по карточке требует уточнения, карта и обсуждение связывают кадр с Ахцу.",
+        "disposition": "11 разных отобранных оригиналов (7 PastVu, 1 научная иллюстрация, 3 Commons). Из 13 новых кандидатов 8 исключены, в том числе 4 личных и 1 подтверждённый дубль; 2 карты с условной локализацией помечены.",
         "target_range": [
           15,
           20
@@ -3411,6 +3436,50 @@
       "gallery_section": "RAILWAY_STATION",
       "comment": "Редкий чистый вариант снимка И. Н. Панова: второй вокзал с двумя башенками. Карточка датирует 1934–1935; в исторических обзорах второе здание обычно датировано 1939 годом. «Архитектура Сочи» указывает начало строительства в 1934 году. Дата съёмки и ввода требуют архивного уточнения.",
       "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1912,
+      "year2": 1916,
+      "title": "Скалы «Пронеси, Господи!» по дороге на Красную Поляну",
+      "author": "И.Г. Сутковой",
+      "bytes": 330788,
+      "width": 897,
+      "height": 1436,
+      "git_blob_sha": "2532e0df4a8bdb523761d05bdccff6ff5e7249cf",
+      "phash": "1100101011010000101111110010011011000001001010001101110100011011",
+      "cid": 659280,
+      "uploaded_by": "PremierAlex",
+      "source": "https://meshok.net/item/66342340",
+      "original_url": "https://pastvu.com/_p/a/y/g/b/ygbvszkfh2arcpcch9.jpg",
+      "pastvu_url": "https://pastvu.com/p/659280",
+      "image_file": "07_MEDIA/images/pastvu/krasnaya_polyana/ahcu/659280.jpg",
+      "era": "pre1917",
+      "gallery_section": "AHCU_ROAD",
+      "comment": "Дореволюционная открытка И. Г. Суткового №70 изд. писчебумажного магазина «Труд». Крутой скальный борт и узкий участок шоссе; название «Пронеси, Господи!» прямо в подписи карточки.",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1977,
+      "year2": 1979,
+      "title": "По дороге на Красную Поляну",
+      "author": "В.И.Панов",
+      "bytes": 1214686,
+      "width": 585,
+      "height": 833,
+      "git_blob_sha": "c8622ed09a1fe01982917e04db21a49c27e67e85",
+      "phash": "1111000000111111101100100101000110101111000100000000011111101010",
+      "cid": 429691,
+      "uploaded_by": "Patriarche",
+      "source": "https://fotki.yandex.ru/next/users/morozova-post/album/147751/view/393592; изд. Министерства связи СССР, МТ Гознака, 20.08.1979",
+      "original_url": "https://pastvu.com/_p/a/n/v/i/nvi4uup95m6dl6jg0y.png",
+      "pastvu_url": "https://pastvu.com/p/429691",
+      "image_file": "07_MEDIA/images/pastvu/krasnaya_polyana/ahcu/429691.png",
+      "era": "soviet",
+      "gallery_section": "AHCU_ROAD",
+      "comment": "Цветная советская открытка В. И. Панова, издание 20.08.1979; парапет, река и скала. Название общее, привязка PastVu к району Ахцу; точная точка съёмки дополнительно не установлена.",
+      "rights_note": "Частная некоммерческая фототека; права на публичное или коммерческое использование отдельно не проверены (PastVu §1.15–1.16)."
     }
   ],
   "aliases": [
@@ -5071,6 +5140,148 @@
       "url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0%2C_%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%2C_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C_56%2C_%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%A1%D0%BE%D1%87%D0%B8.jpg",
       "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; файл страницы без изменений.",
       "reason": "Близкий ракурс дворика; выбран общий вид и фото деталей, без повторения."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1998,
+      "year2": 1998,
+      "title": "Дорога на Красную Поляну",
+      "author": "Ekchtout",
+      "bytes": 1457390,
+      "width": 787,
+      "height": 1194,
+      "git_blob_sha": "f3ed3dee66576cc5f7ce7215738ca99879c6ceab",
+      "phash": "1110010001100110110001111000011000111100110111000111110100000001",
+      "cid": 655379,
+      "uploaded_by": "Ekchtout",
+      "source": "https://www.facebook.com/groups/1223845037731468/permalink/1414323388683631/",
+      "original_url": "https://pastvu.com/_p/a/u/n/z/unzz71dgxfs5grs6jr.png",
+      "pastvu_url": "https://pastvu.com/p/655379",
+      "reason": "Два позирующих человека; исключено по просьбе Артура."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1953,
+      "year2": 1953,
+      "title": "По пути на Красную поляну",
+      "author": "Не указан",
+      "bytes": 110768,
+      "width": 742,
+      "height": 510,
+      "git_blob_sha": "807b13e15b94d699dfd433585eedefbc842fc909",
+      "phash": "1111111000010110100000010111110100101001110000000101101010101101",
+      "cid": 1240825,
+      "uploaded_by": "sochi1961",
+      "source": "https://gopatrida.ru",
+      "original_url": "https://pastvu.com/_p/a/b/8/e/b8e7x3tfoi9hdpg2ug.jpg",
+      "pastvu_url": "https://pastvu.com/p/1240825",
+      "reason": "Позирующая группа туристов, исключено."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1935,
+      "year2": 1936,
+      "title": "По пути на Красную поляну",
+      "author": "Не указан",
+      "bytes": 933278,
+      "width": 2709,
+      "height": 1898,
+      "git_blob_sha": "91130b0575a394984b6ef4f8e9ffd88729b74d0a",
+      "phash": "1101011000110100101001010011010110001001101101010000111111100001",
+      "cid": 1499993,
+      "uploaded_by": "ТrаvеIеrCar",
+      "source": "Личный архив",
+      "original_url": "https://pastvu.com/_p/a/3/b/e/3beqwuguvpnpbrpptk.jpg",
+      "pastvu_url": "https://pastvu.com/p/1499993",
+      "reason": "Личная группа на дороге; исключено."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1988,
+      "year2": 1990,
+      "title": "Пейзаж по дороге на Красную Поляну",
+      "author": "Не указан",
+      "bytes": 1056578,
+      "width": 1200,
+      "height": 1767,
+      "git_blob_sha": "f4cb71755aea91266ffa855daee8be5aeaca6ffb",
+      "phash": "1000011111000100100010111111001100111000000011011101011100110010",
+      "cid": 670338,
+      "uploaded_by": "PremierAlex",
+      "source": "http://photoshare.ru/album345790.html",
+      "original_url": "https://pastvu.com/_p/a/z/r/u/zru488bj4ex9vyctqh.jpg",
+      "pastvu_url": "https://pastvu.com/p/670338",
+      "reason": "Человек на ближнем плане, не добавлено."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1960,
+      "year2": 1961,
+      "title": "Городской пляж",
+      "author": "Не указан",
+      "bytes": 324260,
+      "width": 2479,
+      "height": 1626,
+      "git_blob_sha": "d4c7e3dfe2ce33096482292cb6d3220d40c51dc1",
+      "phash": "1101001011110010101011001100111110001001101000011001011001101000",
+      "cid": 229398,
+      "uploaded_by": "avdot1952",
+      "source": "Почтовая карточка. Издание фотохудожественного предприятия управления местной промышленностью г. Сочи. Январь 1962 г.",
+      "original_url": "https://pastvu.com/_p/a/5/a/m/5amlvhpqrhedvu35tv.jpg",
+      "pastvu_url": "https://pastvu.com/p/229398",
+      "reason": "Городской пляж, не Ахцу; ошибочная ссылка, исключено."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1953,
+      "year2": 1954,
+      "title": "Дорога на Красную Поляну",
+      "author": "М. Альперт и Г. Петрусов",
+      "bytes": 427690,
+      "width": 1068,
+      "height": 1558,
+      "git_blob_sha": "3852abe13d985ee639293795f4aa8cce66927270",
+      "phash": "1100101111001100100110101000101110000111001100101001011100110010",
+      "cid": 1798503,
+      "uploaded_by": "Ekchtout",
+      "source": "https://meshok.net/item/243294754",
+      "original_url": "https://pastvu.com/_p/a/j/m/b/jmblwi9049j6hbz74q.jpg",
+      "pastvu_url": "https://pastvu.com/p/1798503",
+      "reason": "Тот же снимок Альперта и Петрусова, что 769690 (pHash distance 2, совпадает композиция); оставить прежний вариант."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 2019,
+      "year2": 2019,
+      "title": "На краю пропасти",
+      "author": "Ilya Iakovlev7",
+      "bytes": 9616828,
+      "width": 5984,
+      "height": 3366,
+      "git_blob_sha": "739955e879b88da7f8f91f5254777fbe2c1508a6",
+      "phash": "1111000001100000000111101111010000001111011111100000000010111111",
+      "id": "ahcu_edge_2019",
+      "source": "Wikimedia Commons; На_краю_пропасти.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0_%D0%BA%D1%80%D0%B0%D1%8E_%D0%BF%D1%80%D0%BE%D0%BF%D0%B0%D1%81%D1%82%D0%B8.jpg",
+      "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений.",
+      "reason": "Вид на пропасть без читаемого полотна дороги, не относится к требуемой подборке."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 2016,
+      "year2": 2016,
+      "title": "Дорога на Красную Поляну",
+      "author": "Semgfx",
+      "bytes": 376156,
+      "width": 1280,
+      "height": 719,
+      "git_blob_sha": "3139427ce7052f8fe7be09810d14ee209069761c",
+      "phash": "1001100011011001110100101010011010100110110000011010000110111101",
+      "id": "ahcu_road_2016",
+      "source": "Wikimedia Commons; Дорога_на_Красную_Поляну.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%83%D1%8E_%D0%9F%D0%BE%D0%BB%D1%8F%D0%BD%D1%83.jpg",
+      "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений.",
+      "reason": "Общая снежная панорама ущелья без отчётливо читаемой старой дороги."
     }
   ],
   "notes": [
@@ -5547,6 +5758,66 @@
       "era": "soviet",
       "gallery_section": "RAILWAY_STATION",
       "comment": "Цветной кадр со стороны ротонды железнодорожных касс, датирован 15.09.1973. Другой ракурс и крупный план сооружения. Атрибуция: © Vyacheslav Argenberg."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 1992,
+      "year2": 1992,
+      "title": "Дорога через ущелье Ахцу, 1992",
+      "author": "Andrzej Wolinski",
+      "bytes": 432423,
+      "width": 1179,
+      "height": 1600,
+      "git_blob_sha": "4c5f518f262ae1fa72a86b314a7d8a3b3afe20c2",
+      "phash": "1111100011000110111010011000111011000100011111100000010010011100",
+      "id": "ahcu_wolinski_1992",
+      "source": "Wikimedia Commons; Sochi_-_Soczi_-_wąwóz_\"Ahzu\"_33km_drogi_do_Krasnej_Polany_1992_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sochi_-_Soczi_-_w%C4%85w%C3%B3z_%22Ahzu%22_33km_drogi_do_Krasnej_Polany_1992_-_panoramio.jpg",
+      "rights_note": "CC BY-SA 3.0; https://creativecommons.org/licenses/by-sa/3.0/; оригинал без изменений.",
+      "image_file": "07_MEDIA/images/ahcu/ahcu_wolinski_1992.jpg",
+      "era": "modern",
+      "gallery_section": "AHCU_ROAD",
+      "comment": "1992 по подписи автора; 08.02.2009 — дата первоначальной загрузки Panoramio. Вид действовавшего шоссе на карнизе, низкий парапет, машина и небольшая второстепенная фигура."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 2019,
+      "year2": 2019,
+      "title": "Сквозь горы по Царской дороге",
+      "author": "Ilya Iakovlev7",
+      "bytes": 8520607,
+      "width": 5984,
+      "height": 3366,
+      "git_blob_sha": "8a95a46bf12c8283c2c9eeb05f876533e238cf71",
+      "phash": "1100000011001101100111010001100111110011111001110001111000001000",
+      "id": "ahcu_gallery_2019",
+      "source": "Wikimedia Commons; Сквозь_горы_по_Царской_дороге.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B2%D0%BE%D0%B7%D1%8C_%D0%B3%D0%BE%D1%80%D1%8B_%D0%BF%D0%BE_%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5.jpg",
+      "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений.",
+      "image_file": "07_MEDIA/images/ahcu/ahcu_gallery_2019.jpg",
+      "era": "modern",
+      "gallery_section": "AHCU_ROAD",
+      "comment": "Современный вид старого полотна с поздней открытой защитной галереей, снято 19.05.2019. Не отождествлять бетонную галерею с тоннелем Константинова."
+    },
+    {
+      "region": "krasnaya_polyana",
+      "year": 2019,
+      "year2": 2019,
+      "title": "Природа берет свое",
+      "author": "Ilya Iakovlev7",
+      "bytes": 11836439,
+      "width": 5984,
+      "height": 3366,
+      "git_blob_sha": "a69ebf0d2e13e8db05b6b7697f62ab18c819837a",
+      "phash": "1001011110110110101001101000001110111000000011111110000000111001",
+      "id": "ahcu_nature_2019",
+      "source": "Wikimedia Commons; Природа_берет_свое.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0_%D0%B1%D0%B5%D1%80%D0%B5%D1%82_%D1%81%D0%B2%D0%BE%D0%B5.jpg",
+      "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений.",
+      "image_file": "07_MEDIA/images/ahcu/ahcu_nature_2019.jpg",
+      "era": "modern",
+      "gallery_section": "AHCU_ROAD",
+      "comment": "Современный вид закрытой дороги и порталов, 19.05.2019; заметно зарастание. Сравнение с 1999 годом показывает изменение состояния сооружений."
     }
   ]
 }
