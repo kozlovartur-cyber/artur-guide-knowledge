@@ -539,12 +539,20 @@
         {
           "key": "VOLKONKA",
           "title": "Волконский дольмен и ущелье",
-          "selected_count": 0,
-          "status": "pending",
+          "selected_count": 5,
+          "status": "selected",
           "target_range": [
             5,
             10
-          ]
+          ],
+          "external_selected": [
+            "volkonka_front2_2017",
+            "volkonka_interior_2011",
+            "volkonka_floor_2011",
+            "volkonka_brothers_2020",
+            "volkonka_other_2006"
+          ],
+          "review_note": "7 кандидатов проверены визуально; 5 различных кадров включены, похожий фасад и кадр с людьми исключены. Одна версия Wikimedia 3840 px."
         },
         {
           "key": "TEA_SOLOHAUL",
@@ -600,7 +608,7 @@
           ]
         }
       ],
-      "next_object": "VOLKONKA"
+      "next_object": "TEA_SOLOHAUL"
     },
     "krasnaya_polyana": {
       "region_id": 1195,
@@ -6227,6 +6235,44 @@
       "era": "modern",
       "gallery_section": "LOO_CHURCH",
       "reason": "Современные мелкие предметы на камнях, не архитектурные остатки; не включён."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_front1_2010",
+      "year": 2010,
+      "year2": 2010,
+      "title": "Дольмен близ Сочи",
+      "author": "Materialscientist",
+      "source": "Wikimedia Commons; SochiDolmen1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:SochiDolmen1.JPG",
+      "rights_note": "CC BY-SA 3.0; https://creativecommons.org/licenses/by-sa/3.0/; оригинал без изменений.",
+      "bytes": 757900,
+      "width": 2184,
+      "height": 1676,
+      "git_blob_sha": "6c1580e5b0f90fae1d89213cb0ed939ea412e43e",
+      "phash": "1000010110000110111100100000110010100100110101010110111100101111",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "reason": "Близкий фронтальный ракурс, конкурирует с 2017; дата съёмки неизвестна (опубликовано 17.10.2010; EXIF не используется для точной датировки)."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_back_2011",
+      "year": 2011,
+      "year2": 2011,
+      "title": "Чашечное углубление сзади",
+      "author": "Tropican",
+      "source": "Wikimedia Commons; Чашечное_углубление_сзади_на_волконском_дольмене-монолите.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D1%88%D0%B5%D1%87%D0%BD%D0%BE%D0%B5_%D1%83%D0%B3%D0%BB%D1%83%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D1%81%D0%B7%D0%B0%D0%B4%D0%B8_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%BC_%D0%B4%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D0%B5-%D0%BC%D0%BE%D0%BD%D0%BE%D0%BB%D0%B8%D1%82%D0%B5.jpg",
+      "rights_note": "CC BY-SA 3.0; https://creativecommons.org/licenses/by-sa/3.0/; оригинал без изменений.",
+      "bytes": 258761,
+      "width": 1024,
+      "height": 768,
+      "git_blob_sha": "4f07d00fa30245a6bdb56223edf31b8c164ac0df",
+      "phash": "1100100111010000111001001111100000000011001100111100110011100111",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "reason": "Люди занимают значимую часть кадра; не включён в отбор."
     }
   ],
   "notes": [
@@ -7650,6 +7696,106 @@
       "gallery_section": "LOO_CHURCH",
       "image_file": "07_MEDIA/images/sochi/loo_church/behind_2016.jpg",
       "comment": "Остатки стен и каменные конструкции за южной стеной; назначение отдельных остатков требует археологической атрибуции, 15.04.2016."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_front2_2017",
+      "year": 2017,
+      "year2": 2017,
+      "title": "Волконский дольмен, долина Годлик",
+      "author": "Helengorl",
+      "source": "Wikimedia Commons; Дольмен_в_долине_р._Годлик,_конец_4_-_начало_2_тысячелетия_до_н.э.,_Волхонское_ущелье,_Большое_Сочи.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD_%D0%B2_%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D0%B5_%D1%80._%D0%93%D0%BE%D0%B4%D0%BB%D0%B8%D0%BA%2C_%D0%BA%D0%BE%D0%BD%D0%B5%D1%86_4_-_%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%BE_2_%D1%82%D1%8B%D1%81%D1%8F%D1%87%D0%B5%D0%BB%D0%B5%D1%82%D0%B8%D1%8F_%D0%B4%D0%BE_%D0%BD.%D1%8D.%2C_%D0%92%D0%BE%D0%BB%D1%85%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D1%83%D1%89%D0%B5%D0%BB%D1%8C%D0%B5%2C_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B5_%D0%A1%D0%BE%D1%87%D0%B8.jpg",
+      "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; оригинал без изменений.",
+      "bytes": 2731922,
+      "width": 3216,
+      "height": 2176,
+      "git_blob_sha": "d11a10b3d23f0bed1a8cb064b15b3d24e20a6c99",
+      "phash": "1001101010101111000110001001110011111101000001111100000010101001",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "image_file": "07_MEDIA/images/sochi/volkonka/front2_2017.jpg",
+      "comment": "Фронтальная поверхность и входное отверстие, 21.07.2017; человек на заднем плане случайный."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_interior_2011",
+      "year": 2011,
+      "year2": 2011,
+      "title": "Внутри Волконского дольмена-монолита",
+      "author": "Tropican",
+      "source": "Wikimedia Commons; Внутри_волконского_дольмена_монолита.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B8_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D0%B0_%D0%BC%D0%BE%D0%BD%D0%BE%D0%BB%D0%B8%D1%82%D0%B0.jpg",
+      "rights_note": "CC BY-SA 3.0; https://creativecommons.org/licenses/by-sa/3.0/; оригинал без изменений.",
+      "bytes": 175613,
+      "width": 1024,
+      "height": 768,
+      "git_blob_sha": "76f874d341c1ecedab1960a7a3d4cbc9d8a9e295",
+      "phash": "1100000101000001001100001111110001111101100101110111011110000100",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "image_file": "07_MEDIA/images/sochi/volkonka/interior_2011.jpg",
+      "comment": "Каменная камера и круглый проём, 19.07.2011; снимок архитектурной детали, не рекомендация проникать внутрь."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_floor_2011",
+      "year": 2011,
+      "year2": 2011,
+      "title": "Лунка пола Волконского дольмена",
+      "author": "Tropican",
+      "source": "Wikimedia Commons; Лунка_пола_волконского_дольмена.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%83%D0%BD%D0%BA%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B0_%D0%B2%D0%BE%D0%BB%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D0%B0.jpg",
+      "rights_note": "CC BY-SA 3.0; https://creativecommons.org/licenses/by-sa/3.0/; оригинал без изменений.",
+      "bytes": 156569,
+      "width": 1024,
+      "height": 768,
+      "git_blob_sha": "ccc7d8370eb478567af524fd42f58c5660c91544",
+      "phash": "1101010001011100000011110111001000110110000101100111011101011000",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "image_file": "07_MEDIA/images/sochi/volkonka/floor_2011.jpg",
+      "comment": "Углубление на полу камеры, 19.07.2011; назначение углубления фотография не доказывает."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_brothers_2020",
+      "year": 2020,
+      "year2": 2020,
+      "title": "Река Годлик между скалами «Два брата»",
+      "author": "Aleda12",
+      "source": "Wikimedia Commons; Godlich_River_flowing_between_the_rocks_of_\"Two_Brothers\".jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Godlich_River_flowing_between_the_rocks_of_%22Two_Brothers%22.jpg",
+      "rights_note": "CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/; версия Wikimedia 3840 px, полноразмерный оригинал по карточке.",
+      "bytes": 5630126,
+      "width": 3840,
+      "height": 2560,
+      "git_blob_sha": "e2212d340dd02ce728b37202959ec3cbc134081a",
+      "phash": "1011010000100010110010101001101101101101111001000001011011101001",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "image_file": "07_MEDIA/images/sochi/volkonka/brothers_2020.jpg",
+      "comment": "Река Годлик между скалами «Два брата», 18.03.2020; самостоятельный природный объект ущелья."
+    },
+    {
+      "region": "sochi",
+      "id": "volkonka_other_2006",
+      "year": 2006,
+      "year2": 2006,
+      "title": "Дольмен (Волконка)",
+      "author": "Tanya Dedyukhina",
+      "source": "Wikimedia Commons; Дольмен_-_panoramio_(2).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD_-_panoramio_(2).jpg",
+      "rights_note": "CC BY 3.0; https://creativecommons.org/licenses/by/3.0/; оригинал без изменений.",
+      "bytes": 3037102,
+      "width": 2816,
+      "height": 2112,
+      "git_blob_sha": "99fee72cee3a628f44c367343a902cca68232ef5",
+      "phash": "1001001010010010110100110110100110001101111001110110101010101000",
+      "era": "modern",
+      "gallery_section": "VOLKONKA",
+      "image_file": "07_MEDIA/images/sochi/volkonka/other_2006.jpg",
+      "comment": "Общий вид фасада и окружающей площадки 04.06.2006 (дата и местность по карточке Panoramio; визуально совпадают характерная плита, отверстие и форма монолитной скалы)."
     }
   ]
 }

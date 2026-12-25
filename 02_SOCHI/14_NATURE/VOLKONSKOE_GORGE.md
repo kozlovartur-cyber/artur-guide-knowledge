@@ -46,3 +46,7 @@
 3. [Реконструкция СНП 2022](https://npsochi.ru/news/zavershena-rekonstruktsiya-turisticheskogo-obekta-natsparka-volkonskoe-ushchele/).
 4. [ИА РАН: исследования дольменов 2001–2010](https://archaeolog.ru/about/history/expeditions-1990-present/20012010-gg--issledovaniya-dolmennykh-pamyatnikov-zapadnogo-kavkaza); Марковин В.И., 1978 — см. региональный обзор.
 5. [Годлих — словарная статья](https://budetinteresno.info/toponim/godlih___godlikgolieh_.htm), оригинальная книга не сверена; [правила СНП](https://npsochi.ru/rules/recreational-site-rules/).
+
+
+## Фотоматериалы
+[Волконский дольмен и ущелье: 5 фотографий с атрибуцией](../../07_MEDIA/SOCHI_VOLKONKA_PHOTOS.md).
