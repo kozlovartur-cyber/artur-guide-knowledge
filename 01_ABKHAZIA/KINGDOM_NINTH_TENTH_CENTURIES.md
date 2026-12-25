@@ -28,3 +28,5 @@
 2. J. Giunashvili. [ABḴĀZ, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/abkaz/).
 3. C. Baumer. History of the Caucasus, I, 2021, [приложение III](https://lib.ysu.am/open_books/413858_1.pdf#page=316).
 4. [Виноградов, Белецкий, Бамборский храм, 2012](https://publications.hse.ru/pubs/share/folder/yeffk4lyc4/66443263.pdf#page=1).
+
+[Моквский собор](../03_LOCATIONS/MOKVA_CATHEDRAL.md) — Леон III и рукопись 1300 года; [Бедия](../03_LOCATIONS/BEDIA_CATHEDRAL.md) — Баграт III, золотой потир и дискуссия о датировке пластики; [Илор](../03_LOCATIONS/ILOR_CHURCH.md) — эпиграфика XI века. Датировки правления не равнозначны точным годам основания храмов.

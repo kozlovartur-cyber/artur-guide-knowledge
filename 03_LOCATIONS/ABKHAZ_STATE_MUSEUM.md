@@ -34,3 +34,5 @@
 3. [Отделы и предметы](https://abgosmuzei.ru/otdelyi), [контакты и режим](https://abgosmuzei.ru/contacts).
 4. [Джопуа и Нюшков 2019, Вестник Танаиса, с.126 PDF](https://museum-tanais.ru/sites/default/files/news_files/2019_vestnik_tanaisa_5_tom_1_0.pdf#page=126).
 Связи: [Сухум](SUKHUM.md) · [археология Сухума](SUKHUM_ARCHAEOLOGY_AND_URBAN_HISTORY.md) · [абхазские ремёсла](../01_ABKHAZIA/CUSTOMS_CRAFTS_AND_COSTUME.md).
+
+[Свинцовый саркофаг ранневизантийского Гиеноса](OCHAMCHIRA_GYENOS.md): находка 2021 года передана в музей, исследована и реставрирована совместной экспедицией; наличие в фондах не гарантирует показ в день визита.
