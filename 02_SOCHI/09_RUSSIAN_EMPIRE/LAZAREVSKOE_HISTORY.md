@@ -39,3 +39,5 @@
 **Источники:** [музей](https://sochimuseum-history.ru/page/61), [Лазаревская ЦБС](https://lazlibrary.ru/page/134), [Институт наследия, 2020](https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=240), [епархиальный вестник 2024](https://sochi-eparhia.ru/wp-content/uploads/2024/10/Orthodoxy-N11_Web.pdf#page=21), [архив](https://guides.rusarchives.ru/funds/144/rayonnye-komitety-kpss-g-sochi). Режим музея перепроверять.
 
 Природные экскурсии вокруг посёлка: [Мамедово и Берендеево царство](../14_NATURE/MAMEDOVO_GORGE_BERENDEY.md), [Свирское ущелье](../14_NATURE/SVIRSKOE_GORGE.md), [Крабовое](../14_NATURE/CRAB_GORGE.md), [Аше и водопады](../14_NATURE/ASHE_PSYDAKH_SHAPSUG.md). Проверять действующие тропы и погоду.
+
+Дополнительные связанные исследования: [отдельное досье музея и дома Попандопуло](LAZAREVSKOE_ETHNOGRAPHIC_MUSEUM.md), [Тхагапш](TKHAGAPSH_HISTORY.md), [Чудо-Красотка](../14_NATURE/CHUDO_KRASOTKA.md), [Наджиго](../14_NATURE/NADZHIGO_WATERFALLS.md).
