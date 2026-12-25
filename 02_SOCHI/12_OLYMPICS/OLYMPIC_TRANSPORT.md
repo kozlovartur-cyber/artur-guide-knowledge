@@ -49,3 +49,6 @@
 
 5. [Дирекция железнодорожных вокзалов: проект солнечной энергетики](https://dzvr.ru/news/?ELEMENT_ID=324); [архитектор Даниленко, проект 2013](https://arch-sochi.ru/2013/09/novyiy-vokzal-v-adlere-gotovitsya-k-vvodu-v-ekspluatatsiyu/); [благоустройство и коллекторы, 2013](https://arch-sochi.ru/2013/05/na-stantsii-adler-spetsialistyi-pristupili-k-blagoustroystvu/); [архитектурный обзор 2015](https://arch-sochi.ru/2015/12/arhitektura-olimpiadyi-poltora-goda-spustya/amp/).
 6. [«Студия 44»: вокзал на Венецианской биеннале 2018](https://studio44.ru/vokzal-olimpijskij-park-v-sochi-stal-eksponentom-rossijskogo-pavilona-na-biennale-v-venecii/).
+
+
+Связанные примеры подготовки городской курортной инфраструктуры к Играм: [Дагомыс](../10_SOVIET_SOCHI/DAGOMYS_RESORT_COMPLEX.md) и [Камелия](../10_SOVIET_SOCHI/KAMELIA_NAUKA_RESORT.md) — гостиничные объекты с реконструкцией или новым вводом к 2014; [Москва](../10_SOVIET_SOCHI/MOSKVA_HOTEL.md) — проект, не завершённый к Олимпиаде, а не спортивная арена.

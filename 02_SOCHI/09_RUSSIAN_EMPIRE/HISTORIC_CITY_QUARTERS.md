@@ -89,3 +89,6 @@
 
 
 Дополнены отдельные досье по исторической прогулке: [дом Политиди и Эллинский спуск](POLITIDI_HOUSE_AND_HELLENIC_DESCENT.md), [казначейство](SOCHI_TREASURY_BUILDING.md), [кинотеатр «Стерео» и сквер Ментона](../10_SOVIET_SOCHI/STEREO_CINEMA_AND_SQUARE.md), [гостиница «Приморская»](../10_SOVIET_SOCHI/PRIMORSKAYA_HOTEL.md). Отдельно различены дореволюционная и советская архитектура, степень подлинности и реконструкции.
+
+
+Переход к массовому курорту 1960–1980-х: [гостиница «Москва»](../10_SOVIET_SOCHI/MOSKVA_HOTEL.md), [«Жемчужина»](../10_SOVIET_SOCHI/ZHEMCHUZHINA_HOTEL.md), [«Магнолия»](../10_SOVIET_SOCHI/MAGNOLIA_SOCHI_HOTEL.md) и [«Камелия»](../10_SOVIET_SOCHI/KAMELIA_NAUKA_RESORT.md) — самостоятельные досье по проектам и архивной хронологии.
