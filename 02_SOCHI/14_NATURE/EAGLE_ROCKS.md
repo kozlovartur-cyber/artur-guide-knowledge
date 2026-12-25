@@ -46,3 +46,6 @@
 4. [Музей «Искусство Омска»: биография Капралова](https://www.omch.ru/pages/kapralov-aleksandr-nikolaevich); [Омская научная библиотека: современная скульптура](https://www.lib.omsk.ru/VIII_Resursy/8_4_bibl_prod/skulpt/html/avt5.html). Для истории местного пересказа и 1998 — [вторичное туристическое описание](https://a-sochi.com/places/15934), не свидетельство древнего происхождения.
 5. [СНП: восстановление дороги](https://npsochi.ru/news/doroga-na-orlinye-skaly-otkryta/); [объявления](https://npsochi.ru/press-center/announce/); [правила посещения](https://npsochi.ru/rules/recreational-site-rules/).
 Связи: [Агура](AGURA_WATERFALLS.md), [Мацеста](../09_RUSSIAN_EMPIRE/MATSESTA.md), [Красная Поляна](../11_KRASNAYA_POLYANA/RESORTS_AND_ALTITUDES.md).
+
+
+**Фотографии:** [Орлиные скалы — 5 различных видов и отдельный официальный источник фотографии Прометея](../../07_MEDIA/SOCHI_EAGLE_ROCKS_PHOTOS.md).
