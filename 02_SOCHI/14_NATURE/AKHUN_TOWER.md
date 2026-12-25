@@ -53,3 +53,6 @@
 4. [Приказ СНП о закрытии с 01.12.2022 (PDF)](https://npsochi.ru/upload/iblock/bbc/k69wpknpnzze3r1m274jtd2qnql25vdu.pdf#page=1); [официальный отчёт 2024](https://npsochi.ru/news/podgotovka-k-letnemu-sezonu/); [публикация об аварийном состоянии 2019](https://arch-sochi.ru/2019/09/bashnya-ahun-oficzialno-priznana-avarijnoj/); [сообщение 2020](https://arch-sochi.ru/2020/01/bashnyu-ahun-otkroyut-dlya-poseshhenij-k-kurortnomu-sezonu/).
 5. [А.В. Твёрдый: Ахун](https://budetinteresno.info/toponim/tverdiy/perevod_296.html); [сборная статья](https://budetinteresno.info/toponim/ahun___ohunahinahin_____.htm); [правила СНП](https://npsochi.ru/rules/recreational-site-rules/).
 Связи: [Агура](AGURA_WATERFALLS.md), [Орлиные скалы](EAGLE_ROCKS.md).
+
+
+**Исторические виды:** [Башня Ахун — 7 различных снимков](../../07_MEDIA/SOCHI_AKHUN_PHOTOS.md).
