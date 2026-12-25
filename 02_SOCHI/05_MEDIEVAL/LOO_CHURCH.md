@@ -36,3 +36,6 @@
 3. [Экспонат музея истории Сочи, Культура.РФ](https://ar.culture.ru/ru/subject/arhitekturnaya-detal-iz-hrama-v-loo) — фото резной детали.
 4. [Доклад Б.Б. Овчинниковой 1995](https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdanija/pdf/Tserk_archeo_02_1995.pdf#page=96) — исходная научная публикация.
 5. [Изложение работ Воронова и Овчинниковой](https://arch-sochi.ru/2012/05/vizantiyskiy-hram-v-loo/) — история датировок, оригинал Воронова 1979 с.91–93 отдельно сверить.
+
+
+**Фотографии:** [Лооский храм — 8 разных видов и ссылка на фотограмметрическую модель](../../07_MEDIA/SOCHI_LOO_CHURCH_PHOTOS.md).
