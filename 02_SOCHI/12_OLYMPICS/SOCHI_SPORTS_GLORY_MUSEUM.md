@@ -31,3 +31,5 @@
 - [Официальная страница отдела](https://sochimuseum-history.ru/page/52), [история](https://sochimuseum-history.ru/page/55), [экспозиции](https://sochimuseum-history.ru/page/56), [выставка 2026](https://sochimuseum-history.ru/blog/30/4050).
 - [История Олимпиады 2014](OLYMPIC_HISTORY_2014.md) · [Медальная площадь и чаша](../13_SIRIUS/MEDAL_PLAZA_CAULDRON.md) · [Музей истории города](../10_SOVIET_SOCHI/SOCHI_HISTORY_MUSEUM.md).
 - Уточнять режим и наличие конкретного экспоната; не воспроизводить музейные фотографии без прав.
+
+Связанная история: [Центральный стадион имени Метревели](../10_SOVIET_SOCHI/SOCHI_CENTRAL_STADIUM_METREVELI.md), открыт 16.09.1966; имя присвоено в 2016 по музейной хронике.

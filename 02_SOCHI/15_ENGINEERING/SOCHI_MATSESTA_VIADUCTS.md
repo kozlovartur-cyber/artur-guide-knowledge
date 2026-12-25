@@ -52,3 +52,5 @@
 - [Мацеста: газета 1936 и очерк Соколова 1950 в републикации](https://arch-sochi.ru/2016/02/matsestinskiy-viaduk/) · [работы 2012](https://arch-sochi.ru/2012/11/nachalas-restavratsiya-chetyireh-sochinskih-mostov/).
 - [Исследование культурного ландшафта, 2020, PDF с.151](https://upload.wikimedia.org/wikipedia/commons/f/fa/%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B0%D0%BD%D0%B4%D1%88%D0%B0%D1%84%D1%82_%D1%80%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%BE%D0%B2._%D0%A2%D0%BE%D0%BC_2_%E2%84%961_%282020%29.pdf#page=151).
 - [Мацеста](../09_RUSSIAN_EMPIRE/MATSESTA.md) · [Светлана и дачи](../09_RUSSIAN_EMPIRE/SVETLANA_AND_JACOBSON_DACHAS.md) · [Ривьера](../09_RUSSIAN_EMPIRE/RIVIERA_PARK.md).
+
+[Насосная станция Жолтовского 1934](MATSESTA_ZHOLTOVSKY_PUMP_STATION.md) — не часть несущей конструкции виадука, а отдельный памятник у него. В 2022 установлена объединённая зона охраны обоих объектов; актуальные границы сверять по краевому приказу №394-кн.

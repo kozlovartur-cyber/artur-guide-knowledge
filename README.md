@@ -6,7 +6,7 @@
 Создать проверяемую библиотеку исторических, культурных, географических и практических материалов для подготовки экскурсий и ответов туристам.
 
 ## Текущее состояние (26.12.2026)
-Первый сквозной редакторский цикл завершён. База насчитывает 1664 файла, из них 339 Markdown: 207 тематических досье Сочи, 4 файла аттестации, 17 тематических глав об Абхазии и её культуре, 26 досье абхазских объектов, 8 маршрутов и 8 сценариев, источники, фотогалереи и общие указатели. Существовавшие материалы вычитаны, новые главы подготовлены и проверены в ходе пополнения; это не означает окончательного фактчекинга каждого утверждения.
+Первый сквозной редакторский цикл завершён. База насчитывает 1669 файлов, из них 344 Markdown: 212 тематических досье Сочи, 4 файла аттестации, 17 тематических глав об Абхазии и её культуре, 26 досье абхазских объектов, 8 маршрутов и 8 сценариев, источники, фотогалереи и общие указатели. Существовавшие материалы вычитаны, новые главы подготовлены и проверены в ходе пополнения; это не означает окончательного фактчекинга каждого утверждения.
 
 [Первобытная история Сочи: грот Ахцу](02_SOCHI/01_PREHISTORY/AKHTSU_GROTTO.md) · [Воронцовские пещеры](02_SOCHI/01_PREHISTORY/VORONTSOV_CAVES.md) · [Хостинские пещеры](02_SOCHI/01_PREHISTORY/KHOSTA_CAVE_SITES.md) · [Ацинская стоянка](02_SOCHI/01_PREHISTORY/ATSINSKAYA_CAVE.md).
 
@@ -139,3 +139,5 @@
 [Музей истории города Сочи](02_SOCHI/10_SOVIET_SOCHI/SOCHI_HISTORY_MUSEUM.md) · [Музей спортивной славы](02_SOCHI/12_OLYMPICS/SOCHI_SPORTS_GLORY_MUSEUM.md) · [Завокзальный мемориал](02_SOCHI/10_SOVIET_SOCHI/ZAVOKZALNY_MEMORIAL.md) · [Приморский парк и парк Фрунзе](02_SOCHI/09_RUSSIAN_EMPIRE/PRIMORSKY_AND_FRUNZE_PARKS.md) · [Центральный рынок](02_SOCHI/10_SOVIET_SOCHI/SOCHI_CENTRAL_MARKET.md).
 
 [Навагинская и Торговая галерея](02_SOCHI/10_SOVIET_SOCHI/NAVAGINSKAYA_TRADE_GALLERY.md) · [Главпочтамт](02_SOCHI/10_SOVIET_SOCHI/SOCHI_MAIN_POST_OFFICE.md) · [Поцелуевский гастроном](02_SOCHI/09_RUSSIAN_EMPIRE/CHERNOMORDIKOV_POTSELUEV_GASTRONOME.md) · [Светлана, дача Якобсона](02_SOCHI/09_RUSSIAN_EMPIRE/SVETLANA_AND_JACOBSON_DACHAS.md) · [Три виадука Сочи — Мацеста](02_SOCHI/15_ENGINEERING/SOCHI_MATSESTA_VIADUCTS.md).
+
+[Насосная станция Жолтовского на Мацесте](02_SOCHI/15_ENGINEERING/MATSESTA_ZHOLTOVSKY_PUMP_STATION.md) · [Горный воздух](02_SOCHI/10_SOVIET_SOCHI/GORNY_VOZDUKH_ZARYA.md) · [Санаторий Кирова](02_SOCHI/10_SOVIET_SOCHI/KIROV_LENGORZDRAV_SANATORIUM.md) · [Центральный стадион Метревели](02_SOCHI/10_SOVIET_SOCHI/SOCHI_CENTRAL_STADIUM_METREVELI.md) · [Автовокзал](02_SOCHI/15_ENGINEERING/SOCHI_BUS_TERMINAL.md).
