@@ -534,3 +534,67 @@
 [![Гагра. Набережная (1937–1939)](../images/pastvu/gagra/later/452867.jpg)](../images/pastvu/gagra/later/452867.jpg)
 
 Автор: И. Панов. Источник: Почтовая карточка изд. Фотохудожник - ГУФП, Москва 1939 г. Отпеч. в Крымфототресте, г. Симферополь http://images-02.delcampe-static.net/img_large/auction/000/374/081/976_002.jpg. [Карточка](https://pastvu.com/p/452867) · [Файл](../images/pastvu/gagra/later/452867.jpg) · 800×511.
+
+### 1961–1965 — Набережная в Приморском парке
+
+[![Набережная в Приморском парке (1961–1965)](../images/pastvu/gagra/later/419196.png)](../images/pastvu/gagra/later/419196.png)
+
+Автор: неизвестно. Источник: Семейный архив, с пленки. [Карточка](https://pastvu.com/p/419196) · [Файл](../images/pastvu/gagra/later/419196.png) · 3564×2431.
+
+### 1961 — Гагра. У пирса
+
+[![Гагра. У пирса (1961)](../images/pastvu/gagra/later/414834.jpg)](../images/pastvu/gagra/later/414834.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/vad-velichko/album/172423. [Карточка](https://pastvu.com/p/414834) · [Файл](../images/pastvu/gagra/later/414834.jpg) · 821×548.
+
+Необычная прибрежная архитектурная деталь видна на фото; автор и назначение не установлены.
+
+### 1961 — Гагра. Вид с пирса
+
+[![Гагра. Вид с пирса (1961)](../images/pastvu/gagra/later/414831.jpg)](../images/pastvu/gagra/later/414831.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/vad-velichko/album/172423. [Карточка](https://pastvu.com/p/414831) · [Файл](../images/pastvu/gagra/later/414831.jpg) · 981×644.
+
+### 1978–1979 — Морвокзал
+
+[![Морвокзал (1978–1979)](../images/pastvu/gagra/later/375752.jpg)](../images/pastvu/gagra/later/375752.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375752) · [Файл](../images/pastvu/gagra/later/375752.jpg) · 1280×905.
+
+### 1963 — Побережье Гагры с вертолета
+
+[![Побережье Гагры с вертолета (1963)](../images/pastvu/gagra/later/357131.jpg)](../images/pastvu/gagra/later/357131.jpg)
+
+Автор: Не указан. Источник: домашний фотоархив. [Карточка](https://pastvu.com/p/357131) · [Файл](../images/pastvu/gagra/later/357131.jpg) · 1379×1004.
+
+### 1966 — Набережная в Гагре
+
+[![Набережная в Гагре (1966)](../images/pastvu/gagra/later/356823.jpg)](../images/pastvu/gagra/later/356823.jpg)
+
+Автор: Георгий Злобин. Источник: домашний фотоархив. [Карточка](https://pastvu.com/p/356823) · [Файл](../images/pastvu/gagra/later/356823.jpg) · 1580×1053.
+
+### 1960–1962 — Вид с пристани
+
+[![Вид с пристани (1960–1962)](../images/pastvu/gagra/later/335032.jpg)](../images/pastvu/gagra/later/335032.jpg)
+
+Автор: Не указан. Источник: архив семьи Нордгаймер. [Карточка](https://pastvu.com/p/335032) · [Файл](../images/pastvu/gagra/later/335032.jpg) · 2592×1719.
+
+### 1927–1931 — Старые Гагры
+
+[![Старые Гагры (1927–1931)](../images/pastvu/gagra/later/288268.jpg)](../images/pastvu/gagra/later/288268.jpg)
+
+Автор: Не указан. Источник: Архив Веры Чаплиной. [Карточка](https://pastvu.com/p/288268) · [Файл](../images/pastvu/gagra/later/288268.jpg) · 3259×2076.
+
+Снимок в архиве Веры Чаплиной; конкретное авторство и точная дата не установлены.
+
+### 1968 — Морской вокзал. Причал. Статуя пловчихи
+
+[![Морской вокзал. Причал. Статуя пловчихи (1968)](../images/pastvu/gagra/later/222947.jpg)](../images/pastvu/gagra/later/222947.jpg)
+
+Автор: В.Титов. Источник: Личный архив.. [Карточка](https://pastvu.com/p/222947) · [Файл](../images/pastvu/gagra/later/222947.jpg) · 1072×1330.
+
+### 1971 — Пляжный десант
+
+[![Пляжный десант (1971)](../images/pastvu/gagra/later/200192.jpg)](../images/pastvu/gagra/later/200192.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/200192) · [Файл](../images/pastvu/gagra/later/200192.jpg) · 1574×2254.

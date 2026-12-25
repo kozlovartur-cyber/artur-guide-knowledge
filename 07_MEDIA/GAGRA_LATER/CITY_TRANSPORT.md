@@ -1096,3 +1096,106 @@
 [![Гагра (1960–1965)](../images/pastvu/gagra/later/426955.jpg)](../images/pastvu/gagra/later/426955.jpg)
 
 Автор: Исаак Гринберг. Источник: семейный фотоархив. [Карточка](https://pastvu.com/p/426955) · [Файл](../images/pastvu/gagra/later/426955.jpg) · 1632×1009.
+
+### 1978–1979 — Площадь у ж/д платформы "Павильон"
+
+[![Площадь у ж/д платформы "Павильон" (1978–1979)](../images/pastvu/gagra/later/375762.jpg)](../images/pastvu/gagra/later/375762.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375762) · [Файл](../images/pastvu/gagra/later/375762.jpg) · 1280×850.
+
+### 1978–1979 — Нижняя станция канатной дороги
+
+[![Нижняя станция канатной дороги (1978–1979)](../images/pastvu/gagra/later/375750.jpg)](../images/pastvu/gagra/later/375750.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375750) · [Файл](../images/pastvu/gagra/later/375750.jpg) · 864×1310.
+
+### 1978–1979 — Речка Гагрипш
+
+[![Речка Гагрипш (1978–1979)](../images/pastvu/gagra/later/375747.jpg)](../images/pastvu/gagra/later/375747.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375747) · [Файл](../images/pastvu/gagra/later/375747.jpg) · 1280×894.
+
+### 1978–1979 — Станция канатной дороги
+
+[![Станция канатной дороги (1978–1979)](../images/pastvu/gagra/later/375739.jpg)](../images/pastvu/gagra/later/375739.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375739) · [Файл](../images/pastvu/gagra/later/375739.jpg) · 881×1310.
+
+### 1969–1975 — Платформа «Абаата»
+
+[![Платформа «Абаата» (1969–1975)](../images/pastvu/gagra/later/364831.jpg)](../images/pastvu/gagra/later/364831.jpg)
+
+Автор: Не указан. Источник: https://vk.com/wall-72200068_985. [Карточка](https://pastvu.com/p/364831) · [Файл](../images/pastvu/gagra/later/364831.jpg) · 1164×819.
+
+### 1979 — Гагра. Автобусная остановка
+
+[![Гагра. Автобусная остановка (1979)](../images/pastvu/gagra/later/363857.jpg)](../images/pastvu/gagra/later/363857.jpg)
+
+Автор: Seppo Tuominen. Источник: https://plus.google.com/photos/107662816033590055002/albums/5708299175103209089. [Карточка](https://pastvu.com/p/363857) · [Файл](../images/pastvu/gagra/later/363857.jpg) · 1532×1038.
+
+### 1969 — Пожарное депо и Охотничий домик принца Ольденбургского
+
+[![Пожарное депо и Охотничий домик принца Ольденбургского (1969)](../images/pastvu/gagra/later/358846.jpg)](../images/pastvu/gagra/later/358846.jpg)
+
+Автор: Филатов. Источник: Личный архив. [Карточка](https://pastvu.com/p/358846) · [Файл](../images/pastvu/gagra/later/358846.jpg) · 553×819.
+
+Названия зданий — по карточке; фотография не заменяет архивную опись, современное состояние не утверждается.
+
+### 1960 — Перед станцией Гагрипш
+
+[![Перед станцией Гагрипш (1960)](../images/pastvu/gagra/later/348254.jpg)](../images/pastvu/gagra/later/348254.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/humus777/album/400419. [Карточка](https://pastvu.com/p/348254) · [Файл](../images/pastvu/gagra/later/348254.jpg) · 1280×873.
+
+### 1960 — Станция Гагрипш
+
+[![Станция Гагрипш (1960)](../images/pastvu/gagra/later/348258.jpg)](../images/pastvu/gagra/later/348258.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/humus777/album/400419. [Карточка](https://pastvu.com/p/348258) · [Файл](../images/pastvu/gagra/later/348258.jpg) · 1280×873.
+
+### 1980–1989 — У Чёрного моря
+
+[![У Чёрного моря (1980–1989)](../images/pastvu/gagra/later/305012.jpg)](../images/pastvu/gagra/later/305012.jpg)
+
+Автор: Не указан. Источник: книга Железные дороги СССР 1989. [Карточка](https://pastvu.com/p/305012) · [Файл](../images/pastvu/gagra/later/305012.jpg) · 3917×2321.
+
+### 1928 — Старые Гагры
+
+[![Старые Гагры (1928)](../images/pastvu/gagra/later/288276.jpg)](../images/pastvu/gagra/later/288276.jpg)
+
+Автор: Не указан. Источник: Архив Веры Чаплиной. [Карточка](https://pastvu.com/p/288276) · [Файл](../images/pastvu/gagra/later/288276.jpg) · 3791×5512.
+
+Снимок в архиве Веры Чаплиной; конкретное авторство и точка съёмки не установлены.
+
+### 1958–1960 — Проспект Нартаа
+
+[![Проспект Нартаа (1958–1960)](../images/pastvu/gagra/later/236682.jpg)](../images/pastvu/gagra/later/236682.jpg)
+
+Автор: Семен Фридлянд. Источник: http://digitaldu.coalliance.org/fedora/repository/codu:1716. [Карточка](https://pastvu.com/p/236682) · [Файл](../images/pastvu/gagra/later/236682.jpg) · 1928×1297.
+
+### 1968 — Стенд "Курорт Гагра"
+
+[![Стенд "Курорт Гагра" (1968)](../images/pastvu/gagra/later/222927.jpg)](../images/pastvu/gagra/later/222927.jpg)
+
+Автор: В.Титов. Источник: Личный архив.. [Карточка](https://pastvu.com/p/222927) · [Файл](../images/pastvu/gagra/later/222927.jpg) · 1300×898.
+
+Стенд отражает курортную схему указанного периода; не современная карта.
+
+### 1958 — Отдых перед дорогой
+
+[![Отдых перед дорогой (1958)](../images/pastvu/gagra/later/214544.jpg)](../images/pastvu/gagra/later/214544.jpg)
+
+Автор: И.И. Пономарёв. Источник: Семейный архив. [Карточка](https://pastvu.com/p/214544) · [Файл](../images/pastvu/gagra/later/214544.jpg) · 1840×1261.
+
+### 1953 — Гагры. Здание станции Гагрипш
+
+[![Гагры. Здание станции Гагрипш (1953)](../images/pastvu/gagra/later/191016.jpg)](../images/pastvu/gagra/later/191016.jpg)
+
+Автор: Дымма А.Н.. Источник: Личный архив. [Карточка](https://pastvu.com/p/191016) · [Файл](../images/pastvu/gagra/later/191016.jpg) · 2662×1822.
+
+1953 — дата карточки, не дата открытия станции.
+
+
+### Как менялось железнодорожное сообщение в Гагре
+
+По краеведческому исследованию [«Черноморская железная дорога. Эпопея великого строительства», часть IV](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/chernomorskaja_zheleznaja_doroga_ehpopeja_velikogo_stroitelstva_chast_iv/2-1-0-71), обслуживание дальних пассажиров перенесли к станции Гагра-Товарная в 1951 году; здание нового пассажирского вокзала по проекту Зои Поченцовой-Орлинской открыли в 1955-м, а в 1959-м станцию переименовали в Гагру. Прежняя пассажирская станция стала платформой для местных поездов (позднее «Павильон Гагра»). Это сведения из опубликованной краеведческой реконструкции; первичные приказы и строительные документы в данном пакете не сверены. Не смешивать прежнее здание станции Гагрипш с новым вокзалом. Фото [191016](https://pastvu.com/p/191016) датировано 1953 годом и помогает сопоставить внешний вид платформы с [550141](https://pastvu.com/p/550141) (1952–1958) и [506558](https://pastvu.com/p/506558) (1982–1985).

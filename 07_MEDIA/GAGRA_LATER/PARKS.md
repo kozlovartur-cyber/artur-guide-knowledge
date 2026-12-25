@@ -624,3 +624,71 @@
 Автор: Не указан. Источник: архив семьи Нордгаймер. [Карточка](https://pastvu.com/p/426902) · [Файл](../images/pastvu/gagra/later/426902.jpg) · 2189×1599.
 
 Название скульптуры — по фотоархиву; точные автор и дата создания не установлены.
+
+### 1961–1965 — В Комсомольском парке
+
+[![В Комсомольском парке (1961–1965)](../images/pastvu/gagra/later/419922.png)](../images/pastvu/gagra/later/419922.png)
+
+Автор: неизвестен. Источник: Семейный архив, с пленки. [Карточка](https://pastvu.com/p/419922) · [Файл](../images/pastvu/gagra/later/419922.png) · 3599×2455.
+
+### 1960–1965 — Приморский парк. Скульптура "Медведица с медвежатами"
+
+[![Приморский парк. Скульптура "Медведица с медвежатами" (1960–1965)](../images/pastvu/gagra/later/418995.png)](../images/pastvu/gagra/later/418995.png)
+
+Автор: неизвестно. Источник: Семейный архив. [Карточка](https://pastvu.com/p/418995) · [Файл](../images/pastvu/gagra/later/418995.png) · 3549×2414.
+
+### 1978–1979 — Бассейны в Комсомольском парке
+
+[![Бассейны в Комсомольском парке (1978–1979)](../images/pastvu/gagra/later/375756.jpg)](../images/pastvu/gagra/later/375756.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375756) · [Файл](../images/pastvu/gagra/later/375756.jpg) · 866×1310.
+
+### 1978–1979 — Комсомольский парк
+
+[![Комсомольский парк (1978–1979)](../images/pastvu/gagra/later/375763.jpg)](../images/pastvu/gagra/later/375763.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/zaharenko-varka/album/308250. [Карточка](https://pastvu.com/p/375763) · [Файл](../images/pastvu/gagra/later/375763.jpg) · 1280×843.
+
+### 1979 — Скульптура «Медея»
+
+[![Скульптура «Медея» (1979)](../images/pastvu/gagra/later/363859.jpg)](../images/pastvu/gagra/later/363859.jpg)
+
+Автор: Seppo Tuominen. Источник: https://plus.google.com/photos/107662816033590055002/albums/5708299175103209089. [Карточка](https://pastvu.com/p/363859) · [Файл](../images/pastvu/gagra/later/363859.jpg) · 1530×1039.
+
+### 1969 — Грот Шота Руставели
+
+[![Грот Шота Руставели (1969)](../images/pastvu/gagra/later/358110.jpg)](../images/pastvu/gagra/later/358110.jpg)
+
+Автор: Филатов. Источник: Личный архив. [Карточка](https://pastvu.com/p/358110) · [Файл](../images/pastvu/gagra/later/358110.jpg) · 582×819.
+
+### 1960 — Зооуголок в Приморском парке
+
+[![Зооуголок в Приморском парке (1960)](../images/pastvu/gagra/later/348247.jpg)](../images/pastvu/gagra/later/348247.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/humus777/album/400419. [Карточка](https://pastvu.com/p/348247) · [Файл](../images/pastvu/gagra/later/348247.jpg) · 1280×873.
+
+### 1960 — Скульптура в Приморском парке
+
+[![Скульптура в Приморском парке (1960)](../images/pastvu/gagra/later/348257.jpg)](../images/pastvu/gagra/later/348257.jpg)
+
+Автор: Не указан. Источник: https://fotki.yandex.ru/users/humus777/album/400419. [Карточка](https://pastvu.com/p/348257) · [Файл](../images/pastvu/gagra/later/348257.jpg) · 1280×873.
+
+### 1958 — Фонтан «Стрелец»
+
+[![Фонтан «Стрелец» (1958)](../images/pastvu/gagra/later/237825.jpg)](../images/pastvu/gagra/later/237825.jpg)
+
+Автор: Семён Фридлянд. Источник: https://specialcollections.du.edu/islandora/object/codu%3A13451. [Карточка](https://pastvu.com/p/237825) · [Файл](../images/pastvu/gagra/later/237825.jpg) · 1248×1991.
+
+### 1985–1990 — Памятник Ш.Руставели
+
+[![Памятник Ш.Руставели (1985–1990)](../images/pastvu/gagra/later/222968.jpg)](../images/pastvu/gagra/later/222968.jpg)
+
+Автор: Не указан. Источник: http://www.softmixer.com/2013/07/blog-post_4278.html. [Карточка](https://pastvu.com/p/222968) · [Файл](../images/pastvu/gagra/later/222968.jpg) · 893×1330.
+
+### 1958 — Вожди
+
+[![Вожди (1958)](../images/pastvu/gagra/later/214543.jpg)](../images/pastvu/gagra/later/214543.jpg)
+
+Автор: И.И. Пономарёв. Источник: Семейный архив. [Карточка](https://pastvu.com/p/214543) · [Файл](../images/pastvu/gagra/later/214543.jpg) · 1840×1261.
+
+Название автора карточки; личности, автор скульптуры и точное место установки отдельно не проверены.

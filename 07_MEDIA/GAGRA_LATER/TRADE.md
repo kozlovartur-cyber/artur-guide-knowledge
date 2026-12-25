@@ -199,3 +199,15 @@
 [![Гагра. У фонтана "Три грации" (1962–1965)](../images/pastvu/gagra/later/469637.jpg)](../images/pastvu/gagra/later/469637.jpg)
 
 Автор: Не указан. Источник: фотоархив. [Карточка](https://pastvu.com/p/469637) · [Файл](../images/pastvu/gagra/later/469637.jpg) · 1986×2695.
+
+### 1958 — Фонтан "Три грации"
+
+[![Фонтан "Три грации" (1958)](../images/pastvu/gagra/later/414054.jpg)](../images/pastvu/gagra/later/414054.jpg)
+
+Автор: Не указан. Источник: Семейный архив. [Карточка](https://pastvu.com/p/414054) · [Файл](../images/pastvu/gagra/later/414054.jpg) · 1696×1126.
+
+### 1988 — Площадь Гагарина
+
+[![Площадь Гагарина (1988)](../images/pastvu/gagra/later/230703.jpg)](../images/pastvu/gagra/later/230703.jpg)
+
+Автор: Не указан. Источник: Архив Домашний. [Карточка](https://pastvu.com/p/230703) · [Файл](../images/pastvu/gagra/later/230703.jpg) · 1017×1414.

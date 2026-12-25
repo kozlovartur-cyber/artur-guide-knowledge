@@ -159,3 +159,9 @@
 Автор: А. Клюев. Источник: https://123ru.net/blogs/211009464/. [Карточка](https://pastvu.com/p/1058926) · [Файл](../images/pastvu/gagra/later/1058926.jpg) · 900×598.
 
 Подпись открытки «Дом культуры» приведена по карточке; это не подтверждение нынешнего назначения здания.
+
+### 1958–1960 — Дом культуры, г. Гагра, Абхазия
+
+[![Дом культуры, г. Гагра, Абхазия (1958–1960)](../images/pastvu/gagra/later/236683.jpg)](../images/pastvu/gagra/later/236683.jpg)
+
+Автор: Семен Фридлянд. Источник: http://digitaldu.coalliance.org/fedora/repository/codu:12652. [Карточка](https://pastvu.com/p/236683) · [Файл](../images/pastvu/gagra/later/236683.jpg) · 2002×1287.
