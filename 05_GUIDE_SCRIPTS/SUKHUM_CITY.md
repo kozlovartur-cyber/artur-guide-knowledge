@@ -44,3 +44,6 @@
 Оставьте гостям время на кофе и впечатления: «Сухум — город не одного здания и не одной эпохи. Сегодня мы увидели науку о растениях, археологию, купеческую архитектуру и городскую память. В этом смысле каждая прогулка здесь может быть другой».
 
 Источники дополнительно: [ТПП Абхазии, история набережной, 2018](https://www.tppra.org/news/publication/sukhumskaya-naberezhnaya-8229.html), [история названий улиц, 2017](https://sputnik-abkhazia.ru/20170527/odonimiya-suxuma-ili-istoriya-nazvanij-suxumskix-ulic-1020952503.html). Проверено 23.12.2026.
+
+
+**Расширенные истории по интересам гостей:** [театр Алоизи и Чанба](../03_LOCATIONS/SUKHUM_DRAMA_THEATRE.md), [государственный музей](../03_LOCATIONS/ABKHAZ_STATE_MUSEUM.md), [Нацгалерея: возрождение](../03_LOCATIONS/SUKHUM_ART_GALLERY.md), [греческий приход и собор](../03_LOCATIONS/SUKHUM_ANNUNCIATION_CATHEDRAL.md), [вокзал](../03_LOCATIONS/SUKHUM_RAILWAY_STATION.md), [маяк и инженерная связь с Парижем](../03_LOCATIONS/SUKHUM_LIGHTHOUSE.md). Включать подходящие короткие блоки, а не все материалы за один день.
