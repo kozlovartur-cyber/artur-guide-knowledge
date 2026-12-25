@@ -528,3 +528,9 @@
 - Л.В. Набокова, «Модернизация социокультурного пространства причерноморских адыгов», 2013, [PDF с.2](https://lib.mkgtu.ru/images/stories/journal-vmgtu/2013-02/033.pdf#page=2) — история послевоенного расселения и современная культура.
 - [Архив ИА РАН, опись полевых отчётов 1969–1971, с.139, №329](https://archaeolog.ru/media/series/arhiv/Archive_5_1969_71.pdf#page=139): Марковин, Ф-1, Р-1, №4017, 4017а; отдельно описание только описи. [Марковин, Российская археология, 1999, №1, с.68](https://archaeolog.ru/media/books_sov_archaeology/1999_book01.pdf#page=71) — классификация и принципы исследования.
 - [Кавказский заповедник, история научных исследований](https://www.kavkazzapoved.ru/articles/istoriya-nauchnykh-issledovaniy-v-kavkazskom-zapovednike), Лазук и стационар Хоста; [история учреждения и территории](https://www.kavkazzapoved.ru/ot-kubanskoy-okhoty-k-zapovedniku-istoricheskie-svedeniya), 1931. 
+
+
+### Старое шоссе и обход Ахцу (25.12.2026)
+- [Музей, выставка 2017 о В.К. Константинове](https://www.sochimuseum-history.ru/blog/5/2597) — биография, коллекции, явная опечатка в годе выпуска института; [история музея](https://sochimuseum-history.ru/page/8) — основа коллекций, решение 09.07.1920.
+- [СНП, «Два лома в ущелье Ахцу»](https://npsochi.ru/working/istoriko-kulturnoe-nasledie/dva-loma-v-ushchele-akhtsu/) — историческое свидетельство по индексированному тексту статьи; не разрешение на доступ.
+- [Минтранс, 22.08.2005](https://mintrans.gov.ru/press-center/news/1357) — открытие 19.08.2005 и реконструкция прежней трассы; [годовой обзор](https://www.mintrans.gov.ru/press-center/news/128). Не смешивать 4 км реконструированного участка с длиной одного тоннеля, или старую трассу с сооружениями 2013.
