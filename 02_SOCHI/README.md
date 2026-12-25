@@ -6,7 +6,7 @@
 - [Горные панорамы: Орлиные скалы, Ахун, Красная Поляна, Роза Пик, Кардывач](18_PANORAMAS/GUIDE_PANORAMAS_SOCHI_AND_KRASNAYA_POLYANA.md), три компасные схемы.
 - [Мацеста](09_RUSSIAN_EMPIRE/MATSESTA.md) (история, источники XIX века, водолечебница, железная дорога, чай и гидрохимия) · [20 фотографий](../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md) · [археология Мацесты и гончарная печь](05_MEDIEVAL/MATSESTA_MEDIEVAL_SETTLEMENT.md).
 - [Старое шоссе через Ахцу](15_ENGINEERING/ADLER_KRASNAYA_POLYANA_ROAD.md) · [11 различных изображений](../07_MEDIA/AHCU_ROAD_PHOTOS.md).
-- [19 фотоподборок Сочи, 209 активных снимков](../07_MEDIA/SOCHI_PHOTOS.md) · [Красная Поляна, 30 активных снимков](../07_MEDIA/KRASNAYA_POLYANA_PHOTOS.md).
+- [19 фотоподборок Сочи, 209 активных снимков](../07_MEDIA/SOCHI_PHOTOS.md) · [Красная Поляна, 39 активных снимков](../07_MEDIA/KRASNAYA_POLYANA_PHOTOS.md).
 - [Большой Сочи и Мацеста: маршрут](../04_ROUTES/SOCHI_CITY_MATSESTA.md) · [сценарий](../05_GUIDE_SCRIPTS/SOCHI_CITY_MATSESTA.md).
 - [Красная Поляна и Роза Хутор: маршрут](../04_ROUTES/KRASNAYA_POLYANA_ROSA_KHUTOR.md) · [сценарий](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
 - [Олимпийский парк: маршрут](../04_ROUTES/SIRIUS_OLYMPIC_PARK.md) · [сценарий](../05_GUIDE_SCRIPTS/SIRIUS_OLYMPIC_PARK.md).
