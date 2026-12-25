@@ -41,3 +41,6 @@
 Природные экскурсии вокруг посёлка: [Мамедово и Берендеево царство](../14_NATURE/MAMEDOVO_GORGE_BERENDEY.md), [Свирское ущелье](../14_NATURE/SVIRSKOE_GORGE.md), [Крабовое](../14_NATURE/CRAB_GORGE.md), [Аше и водопады](../14_NATURE/ASHE_PSYDAKH_SHAPSUG.md). Проверять действующие тропы и погоду.
 
 Дополнительные связанные исследования: [отдельное досье музея и дома Попандопуло](LAZAREVSKOE_ETHNOGRAPHIC_MUSEUM.md), [Тхагапш](TKHAGAPSH_HISTORY.md), [Чудо-Красотка](../14_NATURE/CHUDO_KRASOTKA.md), [Наджиго](../14_NATURE/NADZHIGO_WATERFALLS.md).
+
+
+[Подробная гидрология и биоценоз Псезуапсе](../14_NATURE/PSEZUAPSE_RIVER.md): 39/43 км в исследованиях разных лет, связь долины с аульской историей.
