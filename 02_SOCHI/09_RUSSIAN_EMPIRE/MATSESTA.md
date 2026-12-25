@@ -105,4 +105,4 @@
 - [Музейный макет и предание о Мацесте](https://ar.culture.ru/myv/subject/model-skulpturnoy-kompozicii-macesta) и [музейная история герба](https://www.sochimuseum-history.ru/blog/5/2424).
 
 
-**Исторические фотографии:** [Мацеста, 10 различных видов](../../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md).
+**Исторические фотографии:** [Мацеста, 18 различных видов](../../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md).
