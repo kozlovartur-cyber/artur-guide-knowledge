@@ -38,3 +38,6 @@
 
 
 **Опциональные природно-краеведческие сюжеты:** [Чвижепсе](../02_SOCHI/11_KRASNAYA_POLYANA/CHVIZHEPSE_MINERAL_WATERS.md) — по дороге к посёлку; [пчеловодство](../02_SOCHI/11_KRASNAYA_POLYANA/RED_POLYANA_BEEKEEPING.md) — рассказ либо заранее согласованная гостевая пасека. [Пслух и верхняя Мзымта](../02_SOCHI/11_KRASNAYA_POLYANA/UPPER_MZYMTA_MINERAL_SPRINGS.md), [водопад Кейва](../02_SOCHI/11_KRASNAYA_POLYANA/KEYVA_WATERFALL.md) — темы для рассказа, а не обязательные зимние остановки. Текущий доступ, режим охраны и санитарные условия проверять; не обещать питьё у произвольных источников.
+
+
+**Семейная опция, по согласованию:** [экоцентр Лаура](../02_SOCHI/11_KRASNAYA_POLYANA/LAURA_WILDLIFE_COMPLEX.md), примерно 45–75 минут плюс проезд. Перед выездом проверить условия посещения, время и стоимость. Сюжеты по пути: [Кавказский заповедник](../02_SOCHI/14_NATURE/CAUCASUS_RESERVE.md), [зубры](../02_SOCHI/14_NATURE/CAUCASUS_BISON.md), [возвращение леопарда](../02_SOCHI/14_NATURE/PERSIAN_LEOPARD_REINTRODUCTION.md). Не обещать встречу конкретных животных.

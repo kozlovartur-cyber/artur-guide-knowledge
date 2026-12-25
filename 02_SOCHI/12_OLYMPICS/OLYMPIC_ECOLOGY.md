@@ -55,3 +55,6 @@
 
 6. Барышев И. А., Веселов А. Е., Ефремов Д. А., Ручьёв М. А., Павлов Д. С. *Benthic Disturbance-Recovery Dynamics after Construction Impact in Mountain River Mzymta*, 2017, т.17, с. 1245–1251 (таб. 2–3 и выводы): https://www.trjfas.org/uploads/pdf_1138.pdf#page=4, DOI 10.4194/1303-2712-v17_6_17.
 7. Павлов Д. С. и соавт. *Current State of Conditions for Reproduction of the Black Sea Trout Salmo trutta labrax in the Mzymta River*, Journal of Ichthyology, 2018, 58(1), с.93–103: https://doi.org/10.1134/S0032945218010101 ; [авторское резюме в AGRIS](https://agris.fao.org/search/en/records/65df69164c5aef494fe28f20).
+
+
+Отдельные природоохранные проекты: [возвращение леопарда](../14_NATURE/PERSIAN_LEOPARD_REINTRODUCTION.md), программа включена постановлением №613 от 27.07.2009, а также модернизация [экоцентра Лаура](../11_KRASNAYA_POLYANA/LAURA_WILDLIFE_COMPLEX.md) к Играм. Наличие этих проектов не доказывает отсутствия отрицательных последствий строительства.
