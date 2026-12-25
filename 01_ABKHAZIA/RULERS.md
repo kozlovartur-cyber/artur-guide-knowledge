@@ -1,7 +1,7 @@
 # Правители Абхазии и Абхазского царства
 
 **Статус:** рабочий хронологический список  
-**Основной ориентир по датам:** Christoph Baumer, *History of the Caucasus*, vol. I (2021), Appendix III, p. 311, с отсылкой к *Divan of the Ap’xazian Kings*, опубликованному в Rapp (2003), pp. 481–484.  
+**Основной ориентир по датам:** Christoph Baumer, *History of the Caucasus*, vol. I (2021), Appendix III, pp. 310–311, с отсылкой к *Divan of the Ap’xazian Kings*, опубликованному в Rapp (2003), pp. 481–484.  
 **Дополнительная сверка:** А. В. Аргун (2021), разделы о ранней династии и царях X века.
 
 > Все даты, кроме оговорённых отдельно в источнике Baumer, приблизительны. Список не означает, что все ранние генеалогические сведения одинаково надёжны. Варианты титулатуры и последовательности требуют отдельной проверки.
@@ -33,8 +33,10 @@
 Существуют разные интерпретации ранних хроник и генеалогии Леонов. Giuli Alasania (2007) оспаривает распространённое прочтение свидетельств о двух Леонах VIII века. А. В. Аргун предлагает подробную реконструкцию двух последовательных правителей. В окончательной биографической карточке необходимо сопоставить аргументы обеих сторон с первоисточниками.
 
 ## Источники
-1. Baumer, Christoph. *History of the Caucasus. Volume I: At the Crossroads of Empires*. 2021. Appendix III, p. 311; note 63, p. 337.
+1. Baumer, Christoph. *History of the Caucasus. Volume I: At the Crossroads of Empires*. 2021. Appendix III, pp. 310–311; note 63, p. 337.
 2. Rapp, Stephen H. *Studies in Medieval Georgian Historiography: Early Texts and Eurasian Contexts*. 2003. *Divan of the Ap’xazian Kings*, pp. 481–484.
 3. Аргун А. В. *Путешествие в глубь веков по Музею Абхазского царства. Летопись абхазских царей*. Новый Афон, 2021.
 4. Giunashvili, Jamshid. “ABḴĀZ.” *Encyclopaedia Iranica*, 1982/2018.
 5. Alasania, Giuli. “On the Personality of the Creator of the Abkhaz Kingdom.” *Bulletin of the Georgian National Academy of Sciences*, vol. 175, no. 3, 2007.
+
+25.12.2026: список сопоставлен строка за строкой с [текстом приложения III, с.310–311](https://lib.ysu.am/open_books/413858_1.pdf#page=316). Даты совпадают; Baumer отдельно исключает Баграта II из своей общей оговорки о приблизительности. Это сверка одного научного списка, а не независимое доказательство каждого царствования. [Общий исторический очерк](HISTORY_ANTIQUITY_TO_KINGDOM.md) · [Заметка о Леонах](RESEARCH_NOTES_LEON_I_II_III.md).

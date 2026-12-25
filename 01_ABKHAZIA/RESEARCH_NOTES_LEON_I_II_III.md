@@ -7,7 +7,7 @@
 - Леон II — правитель 766/767–811, обычно связываемый с царским титулом и оформлением Абхазского царства.
 - Леон III — правитель X века, приблизительно 960–969, сын Георгия II.
 
-Это разграничение подтверждается списком правителей у Christoph Baumer (2021, Appendix III, p. 311) и согласуется с хронологией Леона III у А. В. Аргуна (2021, с. 21–22).
+Это разграничение подтверждается списком правителей у Christoph Baumer (2021, Appendix III, pp. 310–311) и согласуется с хронологией Леона III у А. В. Аргуна (2021, с. 21–22).
 
 ## Почему есть дискуссия о Леоне I и Леоне II
 
@@ -30,6 +30,8 @@
 
 ## Источники
 1. Аргун А. В. *Путешествие в глубь веков по Музею Абхазского царства*. Новый Афон, 2021, с. 14–18, 21–22.
-2. Baumer, Christoph. *History of the Caucasus*, vol. I. 2021, Appendix III, p. 311.
+2. Baumer, Christoph. *History of the Caucasus*, vol. I. 2021, Appendix III, pp. 310–311.
 3. Alasania, Giuli. “On the Personality of the Creator of the Abkhaz Kingdom.” 2007.
 4. Giunashvili, Jamshid. “ABḴĀZ.” *Encyclopaedia Iranica*.
+
+[Оригинал приложения Baumer](https://lib.ysu.am/open_books/413858_1.pdf#page=316), сверено 25.12.2026. См. также [общий очерк](HISTORY_ANTIQUITY_TO_KINGDOM.md), [список правителей](RULERS.md), [Анакопия: археология и датировки памятника](ANACOPIA.md).
