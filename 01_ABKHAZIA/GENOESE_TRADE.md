@@ -31,3 +31,5 @@
 3. [С.П. Карпов, генуэзские консулы Таны, 2024](https://goldhorde.ru/RU/stati2024-1-4/) — сравнительный пример архивных регистров, не источник о каждой фактории Абхазии.
 4. [Торгово-экономические связи Абхазии](https://www.tppra.org/news/publication/iz-istorii-torgovo-ekonomicheskikh-svyazey-drevney-i-srednevekovoy-abkhazii-2300.html) — региональная публикация.
 Связи: [Гагра](../03_LOCATIONS/GAGRA.md), [Пицунда](../03_LOCATIONS/PITSUNDA.md), [Гудаута](../03_LOCATIONS/GUDAUTA.md), [Новый Афон](../03_LOCATIONS/NEW_ATHOS.md), [Сухум](../03_LOCATIONS/SUKHUM.md).
+
+[Сатамашо в Кындыге](../03_LOCATIONS/KYNDYG_SATAMASHO_FORTRESS.md) — историческая фактория, Чирикба 2020, гипотезы названия Санто-Томассо и архитектурной атрибуции.

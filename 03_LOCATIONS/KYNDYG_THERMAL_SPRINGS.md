@@ -43,3 +43,5 @@
 3. [Sputnik, «Кипяток вместо нефти», 10.03.2020](https://sputnik-abkhazia.ru/20200310/Kipyatok-vmesto-nefti-interesnye-fakty-o-termalnykh-istochnikakh-v-sele-Kyndyg-1029611447.html) — местная историческая версия и сведения о комплексе на дату публикации, медицинские высказывания не используются как рекомендации.
 
 [Очамчыра](OCHAMCHIRA_GYENOS.md) · [Ткуарчал](TKUARCHAL.md) · [Водопады Акармары](AKARMARA_WATERFALLS.md) · [География Абхазии](../01_ABKHAZIA/GEOGRAPHY.md).
+
+[Кындыгская крепость Сатамашо](KYNDYG_SATAMASHO_FORTRESS.md) — отдельный исторический памятник побережья, не место термального купания.

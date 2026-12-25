@@ -55,3 +55,5 @@
 4. [Академия наук Абхазии, библиография работ Ю.Н. Воронова, л.61](https://akademra.org/wp-content/uploads/2023/04/deystvitelnye_chleny_i_chleny_korrespondenty_ana_bibliografiya_trudov_2017_ok.pdf#page=61).
 
 [Очамчыра/Гиенос](OCHAMCHIRA_GYENOS.md) · [Дранда](DRANDA_CATHEDRAL.md) · [Абхазский государственный музей](ABKHAZ_STATE_MUSEUM.md) · [Маркул](MARKULA_SETTLEMENT.md).
+
+[Амткел и Шакуран](AMTKEL_SHAKURAN.md) — отдельное природно-географическое досье о создании подпрудного озера в 1891 году и переменном карстовом стоке.
