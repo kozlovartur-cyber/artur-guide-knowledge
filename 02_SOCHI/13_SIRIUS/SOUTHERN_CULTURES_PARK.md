@@ -45,3 +45,7 @@
 8. [Справка 2020 года, площадь 19,9 га](https://www.kavkazzapoved.ru/events/nochnoy-zapovednik-mozhno-uvidet-v-parke-yuzhnye-kultury).
 9. [Дендролог парка о цветении камелий](https://www.kavkazzapoved.ru/news/pervocvety-v-parke-yuzhnye-kultury).
 10. [Юбилей 5 октября 2025](https://www.kavkazzapoved.ru/news/damy-i-kavalery-v-naryadakh-epokhi-moderna-koncert-pod-otkrytym-nebom-i-nachalo-raboty-nad); [День парка, 2026](https://www.kavkazzapoved.ru/en/node/222965).
+
+
+## Фотоматериалы
+[Парк «Южные культуры»: 9 исторических и современных фотографий](../../07_MEDIA/SOCHI_SOUTHERN_CULTURES_PHOTOS.md).
