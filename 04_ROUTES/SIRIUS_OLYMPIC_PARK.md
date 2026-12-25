@@ -49,3 +49,6 @@
 
 
 Название транспортного узла актуализировано: [станция Сириус](../02_SOCHI/15_ENGINEERING/SIRIUS_RAILWAY_STATION.md), ранее Имеретинский курорт; [вокзал Адлер](../02_SOCHI/15_ENGINEERING/ADLER_RAILWAY_STATION.md) другой. Дополнительные темы: [местный музей](../02_SOCHI/13_SIRIUS/SIRIUS_HISTORY_MUSEUM.md), [Главный медиацентр](../02_SOCHI/13_SIRIUS/SIRIUS_MAIN_MEDIA_CENTRE.md), [архитектура центра](../02_SOCHI/13_SIRIUS/SIRIUS_EDUCATION_ARCHITECTURE.md).
+
+
+**Смежные объекты в Адлере:** [музей района](../02_SOCHI/10_SOVIET_SOCHI/ADLER_HISTORY_MUSEUM.md), [Курортный городок и Церетели](../02_SOCHI/10_SOVIET_SOCHI/ADLER_RESORT_TSERETELI.md), [история аэропорта](../02_SOCHI/15_ENGINEERING/SOCHI_AIRPORT.md). Отдельно проверять доступ, не удлинять обзорный маршрут без согласования.
