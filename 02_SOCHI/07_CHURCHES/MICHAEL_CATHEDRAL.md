@@ -85,3 +85,6 @@
 
 
 **Исторический контекст:** [Александрия, Навагинское укрепление и завершение Кавказской войны](../08_CAUCASIAN_WAR/CAUCASIAN_WAR_AND_SOCHI_FORTS.md), [Даховский посад, переселение и гражданский Сочи](../08_CAUCASIAN_WAR/DISPLACEMENT_AND_RESETTLEMENT.md).
+
+
+Соседние исторические остановки: [дом Политиди](../09_RUSSIAN_EMPIRE/POLITIDI_HOUSE_AND_HELLENIC_DESCENT.md), [казначейство](../09_RUSSIAN_EMPIRE/SOCHI_TREASURY_BUILDING.md), [бывший кинотеатр «Стерео»](../10_SOVIET_SOCHI/STEREO_CINEMA_AND_SQUARE.md); сюжет о смене городской среды без смешения храмовой и административной истории.

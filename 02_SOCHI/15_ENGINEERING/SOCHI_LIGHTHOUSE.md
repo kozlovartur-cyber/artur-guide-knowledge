@@ -38,3 +38,6 @@
 1. [РГО, Сочинский маяк, «Морское наследие России»](https://rgo.ru/activity/project-list/sochinskiy-mayak/), исторический обзор, ссылки на архивные данные, имена инженеров, старые открытки. Ряд числовых параметров в самой статье расходится, в экскурсии не использовать.
 2. [РГО, экспедиция «Маяки России» обследовала четыре исторических объекта в 2022 году](https://rgo.ru/activity/redaction/articles/ekspeditsiya-rgo-mayaki-rossii-obsledovala-chetyre-istoricheskikh-obekta-v-2022-godu/), сообщение участников о работе и оптической системе.
 3. [МБУ ДО ЦВР, Исторический бульвар, методическая разработка 2019](https://cvr.sochi-schools.ru/wp-content/uploads/2020/05/0-Metodichka_Ekskursiya-Istoricheskij-bulvar.pdf#page=3), маяк среди исторических объектов.
+
+
+В пешем историческом маршруте рядом с маяком: [Эллинский спуск и дом Политиди](../09_RUSSIAN_EMPIRE/POLITIDI_HOUSE_AND_HELLENIC_DESCENT.md), [казначейство](../09_RUSSIAN_EMPIRE/SOCHI_TREASURY_BUILDING.md). Не путать современную лестницу с оригинальной трассой древнего укрепления.

@@ -49,3 +49,6 @@
 3. [Культура.РФ, карточка музея](https://www.culture.ru/institutes/2844/sochinskii-khudozhestvennyi-muzei-im-dmitriya-dmitrievicha-zhilinskogo), статус федерального памятника, история учреждения.
 4. [МБУ ДО ЦВР, Исторический бульвар, 2019](https://cvr.sochi-schools.ru/wp-content/uploads/2020/05/0-Metodichka_Ekskursiya-Istoricheskij-bulvar.pdf#page=3), разделы «Площадь искусств» и «Художественный музей», сведения на дату разработки.
 5. [Музейная коллекция: Мзымтинский клад](https://www.sochiartmuseum.art/direction/7/), [официальные фотоматериалы](https://www.sochiartmuseum.art/media/photo/), статус экспонирования и реставрация.
+
+
+На Приморском бульваре [гостиница «Приморская»](PRIMORSKAYA_HOTEL.md), 1936, с проектом 1934 от Наумычева и Ребайна — полезное сопоставление переходного стиля двух зданий одного периода реконструкции курорта.
