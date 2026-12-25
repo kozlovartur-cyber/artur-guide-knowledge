@@ -44,3 +44,7 @@
 3. [Историческая планировка, СНП, PDF](https://npsochi.ru/upload/iblock/6ee/h40d99ua5ozd49ty2zi0btp9xfxip0s7.pdf#page=4).
 4. [Канатная дорога, 45-летие](https://npsochi.ru/news/kanatnaya-doroga-parka-dendrariy-prazdnuet-45-letie), [авторы проекта](https://npsochi.ru/news/v-etot-den-47-let-nazad-byla-otkryta-kanatnaya-doroga-parka-dendrariy/), [сервисные сведения](https://npsochi.ru/excursions/).
 5. [СНП: экскурсия по нижнему парку 2026](https://npsochi.ru/news/novaya-ekskursiya-v-dendrarii/).
+
+
+## Фотоархив
+[Дендрарий: 20 подлинных исторических и документальных изображений](../../07_MEDIA/SOCHI_DENDRARIUM_PHOTOS.md). Ранние открытки помогают показать исходный замысел Худекова, а советские фотографии — позднейшее развитие и отдельные объекты нижнего парка. Современный вид виллы 2018 года связывает архив с сегодняшней экскурсией.
