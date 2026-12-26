@@ -1,6 +1,6 @@
 # Ткуарчал: фотографии индустриального города
 
-**7 фотографий открыто лицензированного собрания сохранены** (2 оригинала и 5 официальных уменьшенных копий Wikimedia Commons). Отдельно подготовлена подборка 21 исторической фотографии PastVu для личной подготовки гида (1946–1985); ниже даны ссылки на все её карточки. Ещё 13 проверенных открытых фотографий пока доступны по ссылкам, не включены в счёт сохранённых изображений.
+**19 фотографий открыто лицензированного собрания сохранены** (14 оригиналов и 5 официальных уменьшенных копий Wikimedia Commons). Отдельно подготовлена подборка 21 исторической фотографии PastVu для личной подготовки гида (1946–1985); ниже даны ссылки на все её карточки. При повторной проверке 13 ранее отобранных файлов получены в оригинале; 12 добавлены после визуального сравнения, один малоинформативный вид исключён.
 
 ## Ранние фотографии угольного района
 
@@ -47,7 +47,7 @@
 
 ## Открыто лицензированные фотографии современного облика
 
-Снимки относятся к 2007–2018 годам (даты и атрибуция по карточкам Wikimedia Commons; для панорамы сверху указана дата первоначальной публикации). Они не являются документом о текущем состоянии объектов. Использовать как сравнение с советскими видами. Осмотр аварийных сооружений только с разрешённых общественных участков.
+Снимки относятся к 2007–2021 годам (даты и атрибуция по карточкам Wikimedia Commons; для панорамы сверху указана дата первоначальной публикации). Они не являются документом о текущем состоянии объектов. Использовать как сравнение с советскими видами. Осмотр аварийных сооружений только с разрешённых общественных участков.
 
 ### Горная долина и железнодорожные сооружения угольного района
 
@@ -91,22 +91,82 @@
 
 2007-07. Автор: Alaexis. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Tkvarcheli_TEC.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Официальная уменьшенная копия Wikimedia (оригинал по ссылке), 1280×960.
 
-## Дополнительные проверенные открытые виды
+## Дополнительно: промышленность, общественные здания и транспорт
 
-Ещё 13 фотографий просмотрены и отобраны, но при загрузке исходных файлов Wikimedia временно ограничила доступ. Они пока **не скачаны**; ссылки позволяют посмотреть изображения и сведения о лицензиях. Автор, когда не установлен в источнике, не выдумывается.
+Эти 12 изображений получены в исходном JPEG без обработки. Даты и названия — по карточкам Wikimedia Commons; если в карточке не назван автор, указан исходный источник Wikimapia без предположений об авторстве. Все файлы проверены по размерам и SHA-1 опубликованных метаданных. Изображения сопоставлены друг с другом и с 12 уже сохранёнными видами Ткуарчала и Акармары.
 
-- [Перевозка угля грузовым автомобилем](https://commons.wikimedia.org/wiki/File:Ural_with_coal_Tquarchal.jpg) — 2007-07, Alaexis, CC BY-SA 2.5.
-- [Городской памятник](https://commons.wikimedia.org/wiki/File:Statue_in_Tkvarcheli.jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Мемориальная площадь](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_(1).jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Школа №1](https://commons.wikimedia.org/wiki/File:School_n%C2%BA1_of_Tkvarcheli.jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Новый Дом культуры](https://commons.wikimedia.org/wiki/File:Tkvarcheli_New_Culture_House_(1).jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Отдельно стоящий дом Акармары](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Tkvarcheli_-_Akarmara_WMID4407663.jpg) — 2014-05-07, saw76, CC BY-SA 3.0.
-- [Вокзал: арка и колонны](https://commons.wikimedia.org/wiki/File:Tkvarcheli_05.jpg) — 2021-03-20, Natalia Senatorova, CC BY-SA 4.0.
-- [Железнодорожная платформа](https://commons.wikimedia.org/wiki/File:Tkvarcheli_Train_Station_(5).jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Административное здание ГРЭС](https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A2%D0%BA%D1%83%D0%B0%D1%80%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%A0%D0%AD%D0%A1.jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Машинный зал ГРЭС с высоты](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(2).jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Машинный зал ГРЭС, интерьер](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(1).jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Кабины старой канатной дороги](https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(3).jpg) — 2010, не установлен, CC BY-SA 3.0.
-- [Станция канатной дороги](https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(2).jpg) — 2010, не установлен, CC BY-SA 3.0.
+### Перевозка угля грузовым автомобилем
+
+![Перевозка угля грузовым автомобилем](images/tkuarchal/coal_truck.jpg)
+
+2007-07. Автор: Alaexis. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Ural_with_coal_Tquarchal.jpg). [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). Оригинал, 2288×1712.
+
+### Городской памятник (наименование не установлено)
+
+![Городской памятник (наименование не установлено)](images/tkuarchal/city_monument.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Statue_in_Tkvarcheli.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×525. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/01/63/84/83_big.jpg).
+
+### Мемориальная площадь
+
+![Мемориальная площадь](images/tkuarchal/memorial_square.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_(1).jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×453. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/04/60/62/29_big.jpg).
+
+### Школа №1
+
+![Школа №1](images/tkuarchal/school_no1.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:School_n%C2%BA1_of_Tkvarcheli.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×466. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/05/36/52/73_big.jpg).
+
+### Новый Дом культуры
+
+![Новый Дом культуры](images/tkuarchal/new_culture_house.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Tkvarcheli_New_Culture_House_(1).jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×465. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/06/08/89/01_big.jpg).
+
+### Отдельно стоящий дом Акармары
+
+![Отдельно стоящий дом Акармары](images/tkuarchal/akarmara_detached_building.jpg)
+
+2014-05-07. Автор: saw76. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Tkvarcheli_-_Akarmara_WMID4407663.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 2272×1704. [Первоначальный источник Wikimapia](https://wikimapia.org/7632361/Akarmara#/photo/4407663).
+
+### Вокзал: арка, колонны и сохранившаяся надпись
+
+![Вокзал: арка, колонны и сохранившаяся надпись](images/tkuarchal/railway_station_arch.jpg)
+
+2021-03-20. Автор: Natalia Senatorova. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Tkvarcheli_05.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Оригинал, 1280×960.
+
+### Административное здание ГРЭС
+
+![Административное здание ГРЭС](images/tkuarchal/power_plant_administration.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A2%D0%BA%D1%83%D0%B0%D1%80%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%A0%D0%AD%D0%A1.jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×477. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/06/78/73/27_big.jpg).
+
+### Машинный зал ГРЭС: наружный вид с высоты
+
+![Машинный зал ГРЭС: наружный вид с высоты](images/tkuarchal/power_plant_machine_hall_aerial.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(2).jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×466. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/08/01/41/68_big.jpg).
+
+### Машинный зал ГРЭС: интерьер
+
+![Машинный зал ГРЭС: интерьер](images/tkuarchal/power_plant_machine_hall_interior.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(1).jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×466. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/07/63/62/94_big.jpg).
+
+### Кабины старой канатной дороги
+
+![Кабины старой канатной дороги](images/tkuarchal/cableway_cabins.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(3).jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×525. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/04/60/28/78_big.jpg).
+
+### Станция канатной дороги
+
+![Станция канатной дороги](images/tkuarchal/cableway_station.jpg)
+
+2010. Автор: автор не установлен. [Источник и атрибуция](https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(2).jpg). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Оригинал, 700×525. [Первоначальный источник Wikimapia](https://photos.wikimapia.org/p/00/04/60/28/77_big.jpg).
+
+Один из повторно проверенных оригиналов, [вид железнодорожной платформы](https://commons.wikimedia.org/wiki/File:Tkvarcheli_Train_Station_(5).jpg), оставлен по ссылке: на снимке в основном пустая заросшая полоса, а архитектура вокзала показана содержательнее на других кадрах.
 
 [Манифест сохранённых изображений](images/tkuarchal/manifest.json) · [История Ткуарчала](../03_LOCATIONS/TKUARCHAL.md) · [Уголь и энергетика](../03_LOCATIONS/TKUARCHAL_COAL_AND_ENERGY.md) · [Акармара](AKARMARA_PHOTOS.md) · [Экскурсионный рассказ](../05_GUIDE_SCRIPTS/TKUARCHAL_AKARMARA_WATERFALLS.md).

@@ -32,6 +32,36 @@
       "caption": "Горная долина и железнодорожные сооружения угольного района"
     },
     {
+      "path": "07_MEDIA/images/tkuarchal/coal_truck.jpg",
+      "sha": "1141c9c100ba4869dc62392721d61bebb6be36eb",
+      "num": 2,
+      "file": "coal_truck.jpg",
+      "title": "File:Ural with coal Tquarchal.jpg",
+      "caption": "Перевозка угля грузовым автомобилем",
+      "date": "2007-07",
+      "author": "Alaexis",
+      "source_credit": "Own work",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ural_with_coal_Tquarchal.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ural_with_coal_Tquarchal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ural_with_coal_Tquarchal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "e6bfd285206e85eee4edcf97b5189d5568139e03",
+      "source_dimensions": [
+        2288,
+        1712
+      ],
+      "source_bytes": 807098,
+      "source_license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "variant": "original; unchanged",
+      "bytes": 807098,
+      "width": 2288,
+      "height": 1712,
+      "sha256": "316a122900e6ac16e7c25d32088f09947bc0882097e3db1eb78a33fb413a76a9",
+      "sha1": "e6bfd285206e85eee4edcf97b5189d5568139e03",
+      "git_sha": "1141c9c100ba4869dc62392721d61bebb6be36eb",
+      "dhash": "2808185a10099b36"
+    },
+    {
       "path": "07_MEDIA/images/tkuarchal/city_aerial.jpg",
       "sha": "64a32f72bd7b1f91b9eb6f176b197265e3866de3",
       "num": 3,
@@ -122,6 +152,126 @@
       "caption": "Типичный жилой дом послевоенной эпохи"
     },
     {
+      "path": "07_MEDIA/images/tkuarchal/city_monument.jpg",
+      "sha": "2ab9089c90a6183da6f501b278d4ed1dd71ae716",
+      "num": 13,
+      "file": "city_monument.jpg",
+      "title": "File:Statue in Tkvarcheli.jpg",
+      "caption": "Городской памятник",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/01/63/84/83_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Statue_in_Tkvarcheli.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_in_Tkvarcheli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_in_Tkvarcheli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "d8690d279373a0362572a6bcca6710d6e7272447",
+      "source_dimensions": [
+        700,
+        525
+      ],
+      "source_bytes": 64856,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 64856,
+      "width": 700,
+      "height": 525,
+      "sha256": "5f6f8f08a4c3898ce1250079dbf95bd8638362b71b4e7222a4b41eac8144c22c",
+      "sha1": "d8690d279373a0362572a6bcca6710d6e7272447",
+      "git_sha": "2ab9089c90a6183da6f501b278d4ed1dd71ae716",
+      "dhash": "0f0d6d3737494d4e"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/memorial_square.jpg",
+      "sha": "a7c835248c6184c2198c22668bb2264dbb6e8f34",
+      "num": 15,
+      "file": "memorial_square.jpg",
+      "title": "File:Мемориал памяти (1).jpg",
+      "caption": "Мемориальная площадь",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/04/60/62/29_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_(1).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "c9ea3652f97ed1bf6a10adc01041f0f13dda3af8",
+      "source_dimensions": [
+        700,
+        453
+      ],
+      "source_bytes": 59026,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 59026,
+      "width": 700,
+      "height": 453,
+      "sha256": "5ba85b31c7de2aff5a157b6112ba13b0f01961ceb972ffd9bf9af8e02651b2d6",
+      "sha1": "c9ea3652f97ed1bf6a10adc01041f0f13dda3af8",
+      "git_sha": "a7c835248c6184c2198c22668bb2264dbb6e8f34",
+      "dhash": "830b43c3470d3fff"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/school_no1.jpg",
+      "sha": "cea2e2fc41ad478e3c35084daae33d6c132a836c",
+      "num": 16,
+      "file": "school_no1.jpg",
+      "title": "File:School nº1 of Tkvarcheli.jpg",
+      "caption": "Школа №1",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/05/36/52/73_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:School_n%C2%BA1_of_Tkvarcheli.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/School_n%C2%BA1_of_Tkvarcheli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/School_n%C2%BA1_of_Tkvarcheli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "d358970a13e3793982b349d85fb48a89f40d07f9",
+      "source_dimensions": [
+        700,
+        466
+      ],
+      "source_bytes": 61973,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 61973,
+      "width": 700,
+      "height": 466,
+      "sha256": "04a043f40ae52a9d07da721a16a0a4841942044854803bc62bf5fc79643ffed7",
+      "sha1": "d358970a13e3793982b349d85fb48a89f40d07f9",
+      "git_sha": "cea2e2fc41ad478e3c35084daae33d6c132a836c",
+      "dhash": "c72383a73736fe3e"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/new_culture_house.jpg",
+      "sha": "b33de1305ea6fccd41d0d3e13c22879a6bfd1776",
+      "num": 22,
+      "file": "new_culture_house.jpg",
+      "title": "File:Tkvarcheli New Culture House (1).jpg",
+      "caption": "Новый Дом культуры",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/06/08/89/01_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_New_Culture_House_(1).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Tkvarcheli_New_Culture_House_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Tkvarcheli_New_Culture_House_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "56190bc9e303e2bf2b12573708992bb4970add5b",
+      "source_dimensions": [
+        700,
+        465
+      ],
+      "source_bytes": 53161,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 53161,
+      "width": 700,
+      "height": 465,
+      "sha256": "97551edfcba6c300e61296ba14d1338974204278190599bb114ea2605676a530",
+      "sha1": "56190bc9e303e2bf2b12573708992bb4970add5b",
+      "git_sha": "b33de1305ea6fccd41d0d3e13c22879a6bfd1776",
+      "dhash": "0d39f97a7063230f"
+    },
+    {
       "path": "07_MEDIA/images/tkuarchal/coal_company_administration.jpg",
       "sha": "60e742d01d7328e5d09b89ae85fd6c974c22ab2c",
       "num": 24,
@@ -150,6 +300,36 @@
       "git_sha": "60e742d01d7328e5d09b89ae85fd6c974c22ab2c",
       "dhash": "a68485a31b1f1b0f",
       "caption": "Здание администрации «Ткуарчалуголь»"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/akarmara_detached_building.jpg",
+      "sha": "73e2e7b7f748277c46aa245e414528d2f69b8e67",
+      "num": 29,
+      "file": "akarmara_detached_building.jpg",
+      "title": "File:Georgia, Abkhasia, Tkvarcheli - Akarmara WMID4407663.jpg",
+      "caption": "Отдельно стоящий дом Акармары",
+      "date": "2014-05-07",
+      "author": "saw76",
+      "source_credit": "https://wikimapia.org/7632361/Akarmara#/photo/4407663",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Tkvarcheli_-_Akarmara_WMID4407663.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Georgia%2C_Abkhasia%2C_Tkvarcheli_-_Akarmara_WMID4407663.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Georgia%2C_Abkhasia%2C_Tkvarcheli_-_Akarmara_WMID4407663.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "ff3629310262f231a36f7d15c0f3298c429c3d92",
+      "source_dimensions": [
+        2272,
+        1704
+      ],
+      "source_bytes": 1465045,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 1465045,
+      "width": 2272,
+      "height": 1704,
+      "sha256": "bf3976f9adf28e03e49767c6e27f59f92351faa00974d11c524c1e76ada2d069",
+      "sha1": "ff3629310262f231a36f7d15c0f3298c429c3d92",
+      "git_sha": "73e2e7b7f748277c46aa245e414528d2f69b8e67",
+      "dhash": "31616f6f4d4f1307"
     },
     {
       "path": "07_MEDIA/images/tkuarchal/railway_station_front.jpg",
@@ -182,6 +362,36 @@
       "caption": "Железнодорожный вокзал: общий вид"
     },
     {
+      "path": "07_MEDIA/images/tkuarchal/railway_station_arch.jpg",
+      "sha": "caf8243a363b08fef00b71567e236bd888011bd7",
+      "num": 31,
+      "file": "railway_station_arch.jpg",
+      "title": "File:Tkvarcheli 05.jpg",
+      "caption": "Вокзал: арка и колонны",
+      "date": "2021-03-20",
+      "author": "Natalia Senatorova",
+      "source_credit": "Own work",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_05.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tkvarcheli_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tkvarcheli_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "afe662854d121506362240e9809cf2d1deb5fbc7",
+      "source_dimensions": [
+        1280,
+        960
+      ],
+      "source_bytes": 123460,
+      "source_license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "variant": "original; unchanged",
+      "bytes": 123460,
+      "width": 1280,
+      "height": 960,
+      "sha256": "87d2dbb9b8ded727e711c07b9c77be5af295c3bc74685c6fc3ca14e1ddecd6aa",
+      "sha1": "afe662854d121506362240e9809cf2d1deb5fbc7",
+      "git_sha": "caf8243a363b08fef00b71567e236bd888011bd7",
+      "dhash": "071f3ae6dff4e323"
+    },
+    {
       "path": "07_MEDIA/images/tkuarchal/power_plant_panorama.jpg",
       "sha": "0af7682d5d6bfa61fd05fcf124256b3ca73ee257",
       "num": 39,
@@ -210,6 +420,156 @@
       "git_sha": "0af7682d5d6bfa61fd05fcf124256b3ca73ee257",
       "dhash": "1f11008018191a9e",
       "caption": "Общий вид Ткуарчальской ГРЭС"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/power_plant_administration.jpg",
+      "sha": "502fa484d94b50fbec854bc3b0320702524f4339",
+      "num": 43,
+      "file": "power_plant_administration.jpg",
+      "title": "File:Административное здание Ткуарчальской ГРЭС.jpg",
+      "caption": "Административное здание ГРЭС",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/06/78/73/27_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A2%D0%BA%D1%83%D0%B0%D1%80%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%A0%D0%AD%D0%A1.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A2%D0%BA%D1%83%D0%B0%D1%80%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%A0%D0%AD%D0%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A2%D0%BA%D1%83%D0%B0%D1%80%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%A0%D0%AD%D0%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "2794ad5ff34613a6fb0bc31f51b8b56b2f3e0b8a",
+      "source_dimensions": [
+        700,
+        477
+      ],
+      "source_bytes": 44679,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 44679,
+      "width": 700,
+      "height": 477,
+      "sha256": "4b063d0e57e0d4effa32a0f8ac33ffcf1e9ae8b45b0972ea8d2b708605db76b0",
+      "sha1": "2794ad5ff34613a6fb0bc31f51b8b56b2f3e0b8a",
+      "git_sha": "502fa484d94b50fbec854bc3b0320702524f4339",
+      "dhash": "27e5e9cb4b0331e8"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/power_plant_machine_hall_aerial.jpg",
+      "sha": "a3ce158689e7d2553d42ec84398a10fab2e4a507",
+      "num": 45,
+      "file": "power_plant_machine_hall_aerial.jpg",
+      "title": "File:Машинный зал ГРЭС (2).jpg",
+      "caption": "Машинный зал ГРЭС с высоты",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/08/01/41/68_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(2).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "2b69dea715db1daa04d6c4a33b1037dc8fd63bfe",
+      "source_dimensions": [
+        700,
+        466
+      ],
+      "source_bytes": 59950,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 59950,
+      "width": 700,
+      "height": 466,
+      "sha256": "2b008d0797755610f431c0f85dd078b9c4b1e5f8ea13d4b04850d31807b7143d",
+      "sha1": "2b69dea715db1daa04d6c4a33b1037dc8fd63bfe",
+      "git_sha": "a3ce158689e7d2553d42ec84398a10fab2e4a507",
+      "dhash": "161f1c2faee7c7ce"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/power_plant_machine_hall_interior.jpg",
+      "sha": "923303daef4751876edafc32077347719a731b1d",
+      "num": 46,
+      "file": "power_plant_machine_hall_interior.jpg",
+      "title": "File:Машинный зал ГРЭС (1).jpg",
+      "caption": "Машинный зал ГРЭС, интерьер",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/07/63/62/94_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(1).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "08223f0f3475771ae39af3ab0e0c80319e5ddf4c",
+      "source_dimensions": [
+        700,
+        466
+      ],
+      "source_bytes": 66317,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 66317,
+      "width": 700,
+      "height": 466,
+      "sha256": "5bea471164b2cc6bbedb61141e3fa59ae5a29179371a8884d8a5486ed74849cc",
+      "sha1": "08223f0f3475771ae39af3ab0e0c80319e5ddf4c",
+      "git_sha": "923303daef4751876edafc32077347719a731b1d",
+      "dhash": "5c4dedcdcde9cd6f"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/cableway_cabins.jpg",
+      "sha": "6a779dbbcf5e6235a7ec428e9b37e564beced355",
+      "num": 49,
+      "file": "cableway_cabins.jpg",
+      "title": "File:Tkvarcheli Cable Way (3).jpg",
+      "caption": "Кабины старой канатной дороги",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/04/60/28/78_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(3).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tkvarcheli_Cable_Way_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tkvarcheli_Cable_Way_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "e90ecf60db7523919538d04b5d5c3a9372a7b357",
+      "source_dimensions": [
+        700,
+        525
+      ],
+      "source_bytes": 54575,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 54575,
+      "width": 700,
+      "height": 525,
+      "sha256": "60c5a424a7634d7421d2d3c03fad9410850bb4f9bcb498d32129e231827e3d0e",
+      "sha1": "e90ecf60db7523919538d04b5d5c3a9372a7b357",
+      "git_sha": "6a779dbbcf5e6235a7ec428e9b37e564beced355",
+      "dhash": "8f4c6d6d618c8e99"
+    },
+    {
+      "path": "07_MEDIA/images/tkuarchal/cableway_station.jpg",
+      "sha": "bf5a1bc91abad135254b7ffaf717e898aa2147ee",
+      "num": 50,
+      "file": "cableway_station.jpg",
+      "title": "File:Tkvarcheli Cable Way (2).jpg",
+      "caption": "Станция канатной дороги",
+      "date": "2010",
+      "author": "Unknown author",
+      "source_credit": "https://photos.wikimapia.org/p/00/04/60/28/77_big.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(2).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tkvarcheli_Cable_Way_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tkvarcheli_Cable_Way_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "60e1e283a955356f5554f87857d866d2869cc9c9",
+      "source_dimensions": [
+        700,
+        525
+      ],
+      "source_bytes": 72524,
+      "source_license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "variant": "original; unchanged",
+      "bytes": 72524,
+      "width": 700,
+      "height": 525,
+      "sha256": "b519ff33993b49b48f83630c9f1132bffefdd691462e2ec2f4d5faa21fa57c8e",
+      "sha1": "60e1e283a955356f5554f87857d866d2869cc9c9",
+      "git_sha": "bf5a1bc91abad135254b7ffaf717e898aa2147ee",
+      "dhash": "1033223237370711"
     }
   ],
   "private_pastvu": {
@@ -242,97 +602,21 @@
       1255424
     ]
   },
-  "pending": [
-    {
-      "number": 2,
-      "title": "Перевозка угля грузовым автомобилем",
-      "source": "https://commons.wikimedia.org/wiki/File:Ural_with_coal_Tquarchal.jpg",
-      "license": "CC BY-SA 2.5",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 13,
-      "title": "Городской памятник",
-      "source": "https://commons.wikimedia.org/wiki/File:Statue_in_Tkvarcheli.jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 15,
-      "title": "Мемориальная площадь",
-      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_(1).jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 16,
-      "title": "Школа №1",
-      "source": "https://commons.wikimedia.org/wiki/File:School_n%C2%BA1_of_Tkvarcheli.jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 22,
-      "title": "Новый Дом культуры",
-      "source": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_New_Culture_House_(1).jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 29,
-      "title": "Отдельно стоящий дом Акармары",
-      "source": "https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Tkvarcheli_-_Akarmara_WMID4407663.jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 31,
-      "title": "Вокзал: арка и колонны",
-      "source": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_05.jpg",
-      "license": "CC BY-SA 4.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
+  "pending": [],
+  "excluded_after_recheck": [
     {
       "number": 38,
       "title": "Железнодорожная платформа",
       "source": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_Train_Station_(5).jpg",
       "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 43,
-      "title": "Административное здание ГРЭС",
-      "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%A2%D0%BA%D1%83%D0%B0%D1%80%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%93%D0%A0%D0%AD%D0%A1.jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 45,
-      "title": "Машинный зал ГРЭС с высоты",
-      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(2).jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 46,
-      "title": "Машинный зал ГРЭС, интерьер",
-      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB_%D0%93%D0%A0%D0%AD%D0%A1_(1).jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 49,
-      "title": "Кабины старой канатной дороги",
-      "source": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(3).jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
-    },
-    {
-      "number": 50,
-      "title": "Станция канатной дороги",
-      "source": "https://commons.wikimedia.org/wiki/File:Tkvarcheli_Cable_Way_(2).jpg",
-      "license": "CC BY-SA 3.0",
-      "reason": "Temporary Wikimedia throttling, Retry-After 600; not downloaded."
+      "reason": "Original downloaded and visually reviewed; weak information value (predominantly an overgrown empty strip, station is already documented); not published."
     }
-  ]
+  ],
+  "followup_review": {
+    "downloaded_originals": 13,
+    "verified_source_sha1": 13,
+    "retained": 12,
+    "excluded": 1,
+    "comparison": "All 13 images compared visually with each other and all 12 prior public Tkuarchal/Akarmara images; raw SHA-1 matches published Wikimedia metadata; no personal/posed shots or close duplicates. Unknown authors are explicitly identified as unknown with Wikimapia credit."
+  }
 }
