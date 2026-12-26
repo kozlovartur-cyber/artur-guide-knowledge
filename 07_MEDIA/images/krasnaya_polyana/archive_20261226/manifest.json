@@ -1,0 +1,474 @@
+{
+  "source": "Предоставленный Артуром архив Красной Поляны и PDF Б. Д. Цхомария «Красная Поляна» (1973).",
+  "date": "2026-12-26",
+  "inventory": {
+    "previous_kp_photos": 39,
+    "previous_ahcu_photos": 11,
+    "new_kp_photos": 16,
+    "new_ahcu_photos": 6,
+    "new_historical_maps": 1
+  },
+  "rights_note": "Рабочие иллюстрации гида; правообладатель, год и права на дальнейшую открытую или коммерческую публикацию отдельных изображений не установлены. Подписанные фотографии из книги — Г. Анастасиади; карта из того же издания.",
+  "records": [
+    {
+      "index": 0,
+      "slug": "ahcu_postcard_panorama",
+      "original_name": "001.jpg",
+      "original_size": [
+        1626,
+        1062
+      ],
+      "size": [
+        1500,
+        980
+      ],
+      "bytes": 257340,
+      "sha256": "524b037cdc630303dc8efe88945f976a767733f13009de00cc5f02fd7bb23cc5",
+      "original_sha256": "2e464eaf03e9cd567026b0b1d3fbb12994a0d7ae6d094b401ba29f52692b2799",
+      "title": "Ахцу. Шоссе на склоне ущелья",
+      "description": "Дореволюционная открытка; надпись «Шоссейная дор. на Красную Поляну ущелье Ах-цу». На карточке видна подпись фотографа А. Ленесса. Точный год не указан.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/ahcu_postcard_panorama.jpg",
+      "git_blob_sha": "4facc90d2c77ce32e141952877a950b0ed9f5b6d"
+    },
+    {
+      "index": 1,
+      "slug": "ahcu_winter_bus",
+      "original_name": "0010.jpg",
+      "original_size": [
+        929,
+        700
+      ],
+      "size": [
+        929,
+        700
+      ],
+      "bytes": 127215,
+      "sha256": "b4aa2c560e7130c6c20d69547cbec0bd9b7532ae302608c7b4327b5cdfa555c1",
+      "original_sha256": "372a2b7e6aa232a946bdf20452df40eefcd3711755db7be78700309e1542cdf8",
+      "title": "Автобус среди снежных стен",
+      "description": "Старый снимок зимней дороги из присланной подборки. Точный участок, автор и год съёмки не установлены; не приписывать конкретному обвалу или лавине.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/ahcu_winter_bus.jpg",
+      "git_blob_sha": "7e97b108aedceffb48666af3f7dfee8cff0362c4"
+    },
+    {
+      "index": 10,
+      "slug": "ahcu_postcard_rock",
+      "original_name": "002.jpg",
+      "original_size": [
+        511,
+        800
+      ],
+      "size": [
+        511,
+        800
+      ],
+      "bytes": 127311,
+      "sha256": "9ccbce3db711d25e56aa58dea338ee0b6a8f6929619e25085cb4014c2d490b5f",
+      "original_sha256": "e9e4059a3a21718581339aad2fcf2a99aef8a703dd8c24f733ea0a3167419b81",
+      "title": "Ущелье Ахцу: скальный выступ над Мзымтой",
+      "description": "Дореволюционная открытка с подписью «Шоссе въ Красную Поляну. Ущелье Ахцу». Другой ракурс, без точной даты.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/ahcu_postcard_rock.jpg",
+      "git_blob_sha": "cf1953cc928d0697d528909dfd6ff1fe56b8e470"
+    },
+    {
+      "index": 17,
+      "slug": "ahcu_postcard_road",
+      "original_name": "004.jpg",
+      "original_size": [
+        1043,
+        1589
+      ],
+      "size": [
+        985,
+        1500
+      ],
+      "bytes": 286571,
+      "sha256": "15f39d4d80c81a9d36eb898cbe960b744870025a24b8fc1c8d9d0e1f695dd099",
+      "original_sha256": "5bd8c13e9de643e9592fe8eef9da2473a41ec568faefb5837a99190cd7118e94",
+      "title": "Шоссе на Красную Поляну: узкий карниз",
+      "description": "Открытка со старой орфографией и видом карниза у реки. Точный год и автор не указаны.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/ahcu_postcard_road.jpg",
+      "git_blob_sha": "8ec00e0047fd4f16b54498d7476cbc9757f37e01"
+    },
+    {
+      "index": 43,
+      "slug": "ahcu_belousov_tunnel",
+      "original_name": "photo_1@22-09-2024_20-33-17.jpg",
+      "original_size": [
+        720,
+        448
+      ],
+      "size": [
+        720,
+        448
+      ],
+      "bytes": 78867,
+      "sha256": "9c37a374613bc0c0d1d8470dff1febc64842686a4af245db205391f4e7f86add",
+      "original_sha256": "b064f58f83f366c9d4938f0eabbff9ad792995a08ff2a6ea1ac2ffbffd1c4929",
+      "title": "Красная Поляна. Тоннель в горе",
+      "description": "Советская открытка с автомобилем, тоннелем и скульптурой. Подпись «Фото В. Белоусова». Точная дата не указана.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/ahcu_belousov_tunnel.jpg",
+      "git_blob_sha": "f7c63f4a79de4d9fd60bb3b67f86005c96f8c6b5"
+    },
+    {
+      "index": 3,
+      "slug": "mzymta_early_bridge",
+      "original_name": "0012.jpg",
+      "original_size": [
+        1072,
+        1625
+      ],
+      "size": [
+        990,
+        1500
+      ],
+      "bytes": 177410,
+      "sha256": "72932364891173c446af7af1ab24848f668e9c9053592059b913d434328115ac",
+      "original_sha256": "34e564ebe0b26974ea7b269e3eee27af3f204e250e693eb889c2b266c0d1864e",
+      "title": "Старинная переправа через Мзымту",
+      "description": "Исторический кадр деревянного мостика с подписью «Р. Мзымта». Точный год и название моста не установлены.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/mzymta_early_bridge.jpg",
+      "git_blob_sha": "fd2f1c6c60c53b4b08aabbe8b41b3e7c40c6d426"
+    },
+    {
+      "index": 11,
+      "slug": "kp_early_ski_slope",
+      "original_name": "0020.jpg",
+      "original_size": [
+        808,
+        1024
+      ],
+      "size": [
+        808,
+        1024
+      ],
+      "bytes": 134419,
+      "sha256": "a9dc390e26f02ff1a400aced20685a84fe002b4ad104760ec0057f9b0703c3a0",
+      "original_sha256": "e6e10d3053f66bd96bf3cabf75885d6220c309a2b25224258daccc4daba4910f",
+      "title": "Лыжный склон до современной курортной застройки",
+      "description": "Архивный снимок из подборки Поляны. Главный сюжет — склон и лыжный спорт, а не портреты. Дата и конкретная трасса неизвестны.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/kp_early_ski_slope.jpg",
+      "git_blob_sha": "7513fee3501a4801a118f0bdc1c5d309c0f0b698"
+    },
+    {
+      "index": 13,
+      "slug": "kp_old_chairlift",
+      "original_name": "0022.jpg",
+      "original_size": [
+        598,
+        878
+      ],
+      "size": [
+        598,
+        878
+      ],
+      "bytes": 102998,
+      "sha256": "9a79aef45ff4087d37079de1ff4ea0c42f914548aa57540a3821b4dabf20bbc3",
+      "original_sha256": "3a4c55d79249ed8bf9f20a1f19594a4050e1dd5179e63530dac24f0ea3202baf",
+      "title": "Старая открытая кресельная канатная дорога",
+      "description": "Архивный цветной снимок. Точный подъёмник, курорт и год требуют атрибуции; не объявлять его конкретной «Ленинградкой».",
+      "image_file": "images/krasnaya_polyana/archive_20261226/kp_old_chairlift.jpg",
+      "git_blob_sha": "c1e1070a8423d35ed2000ae2b2b95cac1747ed2a"
+    },
+    {
+      "index": 27,
+      "slug": "mzymta_pedestrian_bridge",
+      "original_name": "1417918_Пешеходный_мост_через_р_Мзымта.png",
+      "original_size": [
+        1422,
+        815
+      ],
+      "size": [
+        1422,
+        815
+      ],
+      "bytes": 157689,
+      "sha256": "f8c7e272184d14c786ca8f788dc6a485e6e20e0b4db0ce0ccd8e884c3c8e6196",
+      "original_sha256": "4c0ba6c2dd1e94a417c3350f2fd1ee9bf8f1a7088072e2955a66c3b3d47d652c",
+      "title": "Пешеходный мост через Мзымту",
+      "description": "[PastVu №1417918](https://pastvu.com/p/1417918). Мост со старым пешеходным настилом, ракурс с берега; автор и год не подтверждены.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/mzymta_pedestrian_bridge.jpg",
+      "git_blob_sha": "17cbab2ce6fcc87aaeb2ab7992e33f94b41aa338"
+    },
+    {
+      "index": 30,
+      "slug": "mzymta_adler_ferry",
+      "original_name": "719378 Паром на реке Мзымта.jpg",
+      "original_size": [
+        952,
+        600
+      ],
+      "size": [
+        952,
+        600
+      ],
+      "bytes": 107908,
+      "sha256": "c62a530c6f4581e7bd58d65556722816ba8d5afd65ca3b6d2a8bb8987335ff2c",
+      "original_sha256": "2cdaada8a166fc9c6c6b780fa5fc3d413b2820a46daa860ceb1247c2c7d3deff",
+      "title": "Паром через Мзымту в Адлере",
+      "description": "[PastVu №719378](https://pastvu.com/p/719378). Историческая открытка с подписью Адлер и водяным знаком ГМИ СПб. Это нижнее течение реки, начало пути в горы, а не посёлок Красная Поляна.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/mzymta_adler_ferry.jpg",
+      "git_blob_sha": "5152c83e452e476984b76a17e2d8fc4109867d04"
+    },
+    {
+      "index": 31,
+      "slug": "mzymta_valley_from_old_bridge",
+      "original_name": "901570_Вид_долины_реки_Мзымта_со_старого_моста.jpg",
+      "original_size": [
+        1024,
+        675
+      ],
+      "size": [
+        1024,
+        675
+      ],
+      "bytes": 134114,
+      "sha256": "691205584cf6299fa510cff71842ecc5a0529ea16571aea784da00cce4f5be07",
+      "original_sha256": "ef1b1a533299764611fc976651e26527f9670870d79b10ed528130a4aabf832f",
+      "title": "Долина Мзымты со старого моста",
+      "description": "[PastVu №901570](https://pastvu.com/p/901570). Панорама долины; на снимке водяной знак YaVIGr.blogspot.com. Точный год и точка съёмки не установлены.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/mzymta_valley_from_old_bridge.jpg",
+      "git_blob_sha": "2e2297861608374b8b0c7e4140cb1794f7651e6c"
+    },
+    {
+      "index": 34,
+      "slug": "cable_bridge_deck_2013",
+      "original_name": "photo_11@04-08-2025_20-37-34.jpg",
+      "original_size": [
+        585,
+        390
+      ],
+      "size": [
+        585,
+        390
+      ],
+      "bytes": 49048,
+      "sha256": "7da499bb68930450172fa143aca6010a3593b7b414c27b8f256cee6b0ddc7d06",
+      "original_sha256": "3fea0160ae89fd470674bc2d040d4212b255b390086143e4edaa360542f2491d",
+      "title": "Вантовый мост: вид с проезжей части",
+      "description": "На снимке водяной знак ГК «Олимпстрой», 2013. Ванты и пилон видно снизу. Автор фотографии не установлен.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/cable_bridge_deck_2013.jpg",
+      "git_blob_sha": "5bfed40d0ea98c382e91f2ab70597a0ceea57fc2"
+    },
+    {
+      "index": 35,
+      "slug": "cable_bridge_aerial",
+      "original_name": "photo_12@04-08-2025_20-37-34.jpg",
+      "original_size": [
+        400,
+        500
+      ],
+      "size": [
+        400,
+        500
+      ],
+      "bytes": 39644,
+      "sha256": "f7b6ff97507637ff177a800ad2deac3afe2e50bd3d6c30c1e09306b8de3eeda9",
+      "original_sha256": "15478845ec9721091b8277f8b96db33c7b1c0f14a8930376b3081fae8ec66ec9",
+      "title": "Вантовый мост над Мзымтой: вид сверху",
+      "description": "Отдельный воздушный ракурс из поста о мостах Сочи. Дата фотографии и автор не подтверждены.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/cable_bridge_aerial.jpg",
+      "git_blob_sha": "d462f1abbee29ef82a9a0e7d87c88ea3b023d0c3"
+    },
+    {
+      "index": 38,
+      "slug": "kp_old_village_from_mountain",
+      "original_name": "photo_15@04-08-2025_20-40-37.jpg",
+      "original_size": [
+        864,
+        864
+      ],
+      "size": [
+        864,
+        864
+      ],
+      "bytes": 135242,
+      "sha256": "2c56282171b8c55f1f48c5d83949256a72424c4af3e956603cb0ec4266d5ad90",
+      "original_sha256": "0724c93bae77b5f97537f1c511b4116af60b23bc7e7c7f1c7cb85c7b7f1002cb",
+      "title": "Красная Поляна, общий вид с горы",
+      "description": "Открытка со старой застройкой, подпись напечатана внизу; точный год не указан. Снимок не датирован по дате публикации в Telegram.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/kp_old_village_from_mountain.jpg",
+      "git_blob_sha": "9f140534bca40bbfc6d46630535f39bc3c60cdce"
+    },
+    {
+      "index": 94,
+      "slug": "kepsha_lake",
+      "original_name": "photo_9@04-03-2025_21-59-07.jpg",
+      "original_size": [
+        2560,
+        1846
+      ],
+      "size": [
+        1500,
+        1082
+      ],
+      "bytes": 326508,
+      "sha256": "9e0e2c4232ba65447b364c32dcc26d2d84aa8ca2ec0e589534372b3dacaedec8",
+      "original_sha256": "56756139f8858c28dff202c61268ea7e48d61ce1f10b2d99ead678d5021bbd9d",
+      "title": "Исчезнувшее озеро у Кепши",
+      "description": "По подписи в архиве, озеро на Мзымте после обвала 13 января 1968 г. Точная дата съёмки неизвестна. [Геологическое исследование](https://www.researchgate.net/publication/271118361_Kompleksnye_geologo-geofiziceskie_issledovania_aktivnyh_razlomov_v_Soci-Krasnopolanskom_rajone) подтверждает обвал, глубину до 18 м и существование озера 5–7 лет; это известная краеведческая «Малая Рица» у Кепши.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/kepsha_lake.jpg",
+      "git_blob_sha": "5dc5ac04867509a14ea993828274373c67326000"
+    },
+    {
+      "slug": "book1973_kp_panorama",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 10,
+      "original_size": [
+        926,
+        1017
+      ],
+      "size": [
+        926,
+        1017
+      ],
+      "bytes": 176848,
+      "sha256": "3bb3ecca53119048a19461c7dbcfe6d3d9c697f1a4aba5bf3be4c94209c2f86b",
+      "original_sha256": "3bb3ecca53119048a19461c7dbcfe6d3d9c697f1a4aba5bf3be4c94209c2f86b",
+      "title": "Красная Поляна: цветная панорама",
+      "description": "Снимок «Вид на Красную Поляну», фото Г. Анастасиади, опубликовано в 1973 г., PDF-страница 10.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_kp_panorama.jpg",
+      "git_blob_sha": "b8f5e68b077a359b190c8eb106278b06d13e1b39"
+    },
+    {
+      "slug": "book1973_ahcu_road",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 11,
+      "original_size": [
+        923,
+        1265
+      ],
+      "size": [
+        923,
+        1265
+      ],
+      "bytes": 208516,
+      "sha256": "832b045f58d2083b352b73939e078754ee80d9079ee76fedc2a66ae3bb6ce49c",
+      "original_sha256": "832b045f58d2083b352b73939e078754ee80d9079ee76fedc2a66ae3bb6ce49c",
+      "title": "Скальный участок Краснополянского шоссе",
+      "description": "Фото Г. Анастасиади, опубликовано в путеводителе 1973 г., подпись на PDF-странице 10, снимок на странице 11. Вид шоссе и реки сверху.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_ahcu_road.jpg",
+      "git_blob_sha": "22fe3bb9f81d61b464fc07d67901af0d085429c8"
+    },
+    {
+      "slug": "book1973_acetuka",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 19,
+      "original_size": [
+        913,
+        1265
+      ],
+      "size": [
+        913,
+        1265
+      ],
+      "bytes": 192022,
+      "sha256": "cd5d82842a1446c8a937e049f9418386a476726c30356eca8cf242a1d46ea289",
+      "original_sha256": "cd5d82842a1446c8a937e049f9418386a476726c30356eca8cf242a1d46ea289",
+      "title": "Вид на гору Ацетука",
+      "description": "Фото Г. Анастасиади, опубликовано в 1973 г., PDF-страница 19; подпись на странице 20.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_acetuka.jpg",
+      "git_blob_sha": "18a3a6793d10b73c4debf28d4718816692fa9445"
+    },
+    {
+      "slug": "book1973_turbaza",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 20,
+      "original_size": [
+        925,
+        1003
+      ],
+      "size": [
+        925,
+        1003
+      ],
+      "bytes": 195576,
+      "sha256": "25a2ff144c2ee2f89864ef3db6e4e32cdaf8462a089d25714f13cfb2e8ad00b8",
+      "original_sha256": "25a2ff144c2ee2f89864ef3db6e4e32cdaf8462a089d25714f13cfb2e8ad00b8",
+      "title": "Турбаза Министерства обороны «Красная Поляна»",
+      "description": "Фото Г. Анастасиади, опубликовано в 1973 г., PDF-страница 20. Цветной вид здания и фонтана.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_turbaza.jpg",
+      "git_blob_sha": "99394f049253ff48aa15b2f218819ba4950a576b"
+    },
+    {
+      "slug": "book1973_restaurant",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 20,
+      "original_size": [
+        905,
+        1005
+      ],
+      "size": [
+        905,
+        1005
+      ],
+      "bytes": 165232,
+      "sha256": "954b146bc5a3443e23986de084814fcda31a4260f10dd0fecbc4dc4bfd9748d0",
+      "original_sha256": "954b146bc5a3443e23986de084814fcda31a4260f10dd0fecbc4dc4bfd9748d0",
+      "title": "Ресторан «Красная Поляна»",
+      "description": "Фото Г. Анастасиади, опубликовано в 1973 г., PDF-страница 20. Отдельный архитектурный сюжет.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_restaurant.jpg",
+      "git_blob_sha": "eabef65e10535a5215713e72a13a17c0eb9ad948"
+    },
+    {
+      "slug": "book1973_kardyvach",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 29,
+      "original_size": [
+        927,
+        929
+      ],
+      "size": [
+        927,
+        929
+      ],
+      "bytes": 96447,
+      "sha256": "c4d3a2333e89d01add9cf08af5c01d25566471699cdf7c75d100f18a0daeff40",
+      "original_sha256": "c4d3a2333e89d01add9cf08af5c01d25566471699cdf7c75d100f18a0daeff40",
+      "title": "Озеро Кардывач",
+      "description": "Фото Г. Анастасиади, опубликовано в 1973 г., PDF-страница 29. Исторический вид гор и озера.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_kardyvach.jpg",
+      "git_blob_sha": "c206d1c92e2b2d1dd22e2e370148591ac375934b"
+    },
+    {
+      "slug": "book1973_mzymta_river",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 35,
+      "original_size": [
+        894,
+        1009
+      ],
+      "size": [
+        894,
+        1009
+      ],
+      "bytes": 170591,
+      "sha256": "2757a4d5fedea1eca8015c4ee86fbd362c30fd2f5edf837b31e04ed4b5bf4210",
+      "original_sha256": "2757a4d5fedea1eca8015c4ee86fbd362c30fd2f5edf837b31e04ed4b5bf4210",
+      "title": "Река Мзымта",
+      "description": "Фото Г. Анастасиади, опубликовано в 1973 г., PDF-страница 35, цветная иллюстрация.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_mzymta_river.jpg",
+      "git_blob_sha": "ff0f83892dea347d816112a09c92fd3799633aed"
+    },
+    {
+      "slug": "book1973_route_map",
+      "original_name": "Цхомария Красная Поляна.pdf",
+      "pdf_page": 43,
+      "original_size": [
+        1865,
+        1265
+      ],
+      "size": [
+        1865,
+        1265
+      ],
+      "bytes": 236123,
+      "sha256": "882ac9a1e6530662b2c630b7191baaaf767034a1b870bc221ca99e982cf1d979",
+      "original_sha256": "882ac9a1e6530662b2c630b7191baaaf767034a1b870bc221ca99e982cf1d979",
+      "title": "Схема туристских маршрутов Красной Поляны, 1973",
+      "description": "Карта из путеводителя 1973 года, PDF-страница 43. Историческая схема путей от Адлера, района Ачишхо, лагеря Холодный и Кардывача; не пользоваться как современной навигацией. Макет издания А. и В. Глуковцевых; отдельный составитель карты не указан.",
+      "image_file": "images/krasnaya_polyana/archive_20261226/book1973_route_map.jpg",
+      "git_blob_sha": "7bc9ce1fdb5fd1139175957828f97dcaa6f93bb5"
+    }
+  ]
+}
