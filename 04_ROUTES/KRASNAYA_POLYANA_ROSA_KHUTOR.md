@@ -1,7 +1,7 @@
 # Красная Поляна, Эсто-Садок и Роза Хутор: большая экскурсия
 Актуализация: 23.12.2026.
 
-## Порядок и время
+## План поездки
 Ориентир — 8–10 часов с выездом из Сочи, возвращением и отдыхом. При выезде из Адлера дорога обычно занимает меньше времени. В основной программе предусмотрен подъём на одном из курортов.
 
 | Этап | Резерв времени | Сюжет |
@@ -16,8 +16,8 @@
 
 Если день выходит за пределы 10 часов, убрать внутреннее посещение музея либо ограничить подъём первой ступенью, согласовать с гостями. Прогулка по вершине Каменный Столб не входит в основной автомобильный маршрут. Сумма приведённых интервалов составляет 360–600 минут (6–10 часов) без незапланированных задержек. Шесть часов — сокращённая программа; для полноценной экскурсии закладывать 8–10 часов.
 
-## Материалы
-- [Разговорный сценарий 53–74 минуты, с панорамой 58–81 минута, плюс завершение (включая Олимпиаду и Ратушу)](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
+## Рассказ по маршруту и места
+- [Цельный рассказ по долине Мзымты, Поляне, Эсто-Садку и Роза Хутору](../05_GUIDE_SCRIPTS/KRASNAYA_POLYANA_ROSA_KHUTOR.md).
 - [Ахштырская пещера](../02_SOCHI/01_PREHISTORY/AKHSHTYRSKAYA_CAVE.md), [дольмены](../02_SOCHI/02_DOLMENS/WESTERN_CAUCASUS_DOLMENS.md), [Ачипсе](../02_SOCHI/05_MEDIEVAL/ACHIPSE_AND_PSEASHKHO_ROUTE.md), [дорога](../02_SOCHI/15_ENGINEERING/ADLER_KRASNAYA_POLYANA_ROAD.md).
 - [Красная Поляна](../02_SOCHI/11_KRASNAYA_POLYANA/SETTLEMENT_HISTORY.md), [Эстосадок](../02_SOCHI/11_KRASNAYA_POLYANA/ESTOSADOK_TAMMSAARE.md), [Рооса](../02_SOCHI/11_KRASNAYA_POLYANA/ROOSA_TOPONYM.md), [Роза Долина](../02_SOCHI/11_KRASNAYA_POLYANA/ROSA_DOLINA_TOWN_HALL.md), [курорты и высоты](../02_SOCHI/11_KRASNAYA_POLYANA/RESORTS_AND_ALTITUDES.md), [горный олимпийский кластер](../02_SOCHI/12_OLYMPICS/MOUNTAIN_CLUSTER.md).
 
@@ -34,10 +34,10 @@
 Смежная тема для отдельного маршрута — [каньоны Псахо](../02_SOCHI/14_NATURE/PSAKHO_CANYONS.md) и [Кудепста](../02_SOCHI/09_RUSSIAN_EMPIRE/KUDEPSTA_HISTORY.md); не добавлять незапланированные заезды и не считать весь природный каньон проходимым.
 
 
-**Дополнительные рассказы в долине:** [императорский охотничий дом](../02_SOCHI/11_KRASNAYA_POLYANA/IMPERIAL_HUNTING_LODGE.md), [музей школы №65](../02_SOCHI/11_KRASNAYA_POLYANA/KRASNAYA_POLYANA_HISTORY_MUSEUM.md), [Ачишхо и озёра Хмелевского](../02_SOCHI/11_KRASNAYA_POLYANA/ACHISHKHO_KHMELEVSKY_LAKES.md). В основном зимнем маршруте достаточно рассказов по пути, музей — отдельная согласованная опция, частный участок охотничьего дома не включать, горные маршруты только в допустимый сезон и после проверки ООПТ.
+**Исторические места долины:** [императорский охотничий дом](../02_SOCHI/11_KRASNAYA_POLYANA/IMPERIAL_HUNTING_LODGE.md), [музей школы №65](../02_SOCHI/11_KRASNAYA_POLYANA/KRASNAYA_POLYANA_HISTORY_MUSEUM.md), [Ачишхо и озёра Хмелевского](../02_SOCHI/11_KRASNAYA_POLYANA/ACHISHKHO_KHMELEVSKY_LAKES.md). В основном зимнем маршруте достаточно рассказов по пути, музей — отдельная согласованная опция, частный участок охотничьего дома не включать, горные маршруты только в допустимый сезон и после проверки ООПТ.
 
 
-**Опциональные природно-краеведческие сюжеты:** [Чвижепсе](../02_SOCHI/11_KRASNAYA_POLYANA/CHVIZHEPSE_MINERAL_WATERS.md) — по дороге к посёлку; [пчеловодство](../02_SOCHI/11_KRASNAYA_POLYANA/RED_POLYANA_BEEKEEPING.md) — рассказ либо заранее согласованная гостевая пасека. [Пслух и верхняя Мзымта](../02_SOCHI/11_KRASNAYA_POLYANA/UPPER_MZYMTA_MINERAL_SPRINGS.md), [водопад Кейва](../02_SOCHI/11_KRASNAYA_POLYANA/KEYVA_WATERFALL.md) — темы для рассказа, а не обязательные зимние остановки. Текущий доступ, режим охраны и санитарные условия проверять; не обещать питьё у произвольных источников.
+**Минеральные воды, пчёлы и природа:** [Чвижепсе](../02_SOCHI/11_KRASNAYA_POLYANA/CHVIZHEPSE_MINERAL_WATERS.md) — по дороге к посёлку; [пчеловодство](../02_SOCHI/11_KRASNAYA_POLYANA/RED_POLYANA_BEEKEEPING.md) — рассказ либо заранее согласованная гостевая пасека. [Пслух и верхняя Мзымта](../02_SOCHI/11_KRASNAYA_POLYANA/UPPER_MZYMTA_MINERAL_SPRINGS.md), [водопад Кейва](../02_SOCHI/11_KRASNAYA_POLYANA/KEYVA_WATERFALL.md) — темы для рассказа, а не обязательные зимние остановки. Текущий доступ, режим охраны и санитарные условия проверять; не обещать питьё у произвольных источников.
 
 
 **Семейная опция, по согласованию:** [экоцентр Лаура](../02_SOCHI/11_KRASNAYA_POLYANA/LAURA_WILDLIFE_COMPLEX.md), примерно 45–75 минут плюс проезд. Перед выездом проверить условия посещения, время и стоимость. Сюжеты по пути: [Кавказский заповедник](../02_SOCHI/14_NATURE/CAUCASUS_RESERVE.md), [зубры](../02_SOCHI/14_NATURE/CAUCASUS_BISON.md), [возвращение леопарда](../02_SOCHI/14_NATURE/PERSIAN_LEOPARD_REINTRODUCTION.md). Не обещать встречу конкретных животных.
@@ -46,7 +46,7 @@
 **Сезонное дополнение, не часть зимнего маршрута:** [Поликаря](../02_SOCHI/11_KRASNAYA_POLYANA/POLIKARYA_WATERFALL.md) и [Менделиха](../02_SOCHI/11_KRASNAYA_POLYANA/MENDELIKHA_WATERFALLS.md) — разные курорты и разные маршруты. [Бзерпинский карниз](../02_SOCHI/11_KRASNAYA_POLYANA/BZERPINSKY_CORNICE.md) — самостоятельное горное направление, не автомобильная остановка. [Аибга](../02_SOCHI/11_KRASNAYA_POLYANA/AIBGA_RIDGE.md) и [ацангуары](../02_SOCHI/05_MEDIEVAL/AIBGA_ATSANGUARS.md) — рассказы с обзорных точек; не вести к необорудованным археологическим памятникам.
 
 
-**Темы при движении по долине, без дополнительных остановок:** [Мзымта](../02_SOCHI/14_NATURE/MZYMTA_RIVER.md), [история ГЭС](../02_SOCHI/15_ENGINEERING/KRASNAYA_POLYANA_HPP.md), [Юрий Ефремов](../02_SOCHI/11_KRASNAYA_POLYANA/YURI_EFREMOV.md), [Ачипсинские водопады](../02_SOCHI/11_KRASNAYA_POLYANA/ACHIPSE_WATERFALLS.md). Заводская территория закрыта для свободного осмотра, водопады — не автодостопримечательность.
+**История природы и инженерии долины:** [Мзымта](../02_SOCHI/14_NATURE/MZYMTA_RIVER.md), [история ГЭС](../02_SOCHI/15_ENGINEERING/KRASNAYA_POLYANA_HPP.md), [Юрий Ефремов](../02_SOCHI/11_KRASNAYA_POLYANA/YURI_EFREMOV.md), [Ачипсинские водопады](../02_SOCHI/11_KRASNAYA_POLYANA/ACHIPSE_WATERFALLS.md). Заводская территория закрыта для свободного осмотра, водопады — не автодостопримечательность.
 
 
 **Отдельные опции в Казачьем Броде:** [форелеводческий завод](../02_SOCHI/10_SOVIET_SOCHI/ADLER_TROUT_FARM.md) и [Амшенский двор](../02_SOCHI/09_RUSSIAN_EMPIRE/AMSHEN_CULTURE_ADLER.md). Экскурсию на предприятие, музей и обед согласовать заранее; не включать автоматически как обязательные остановки.
