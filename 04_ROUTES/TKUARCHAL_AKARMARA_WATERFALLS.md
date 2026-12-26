@@ -42,4 +42,4 @@
 
 [Ткуарчал](../03_LOCATIONS/TKUARCHAL.md) · [Акармара](../03_LOCATIONS/AKARMARA.md) · [Уголь и энергетика](../03_LOCATIONS/TKUARCHAL_COAL_AND_ENERGY.md) · [Водопады](../03_LOCATIONS/AKARMARA_WATERFALLS.md) · [Лашкендар, дополнительный исторический рассказ](../03_LOCATIONS/LASHKENDAR_TEMPLE.md) · [Кындыг](../03_LOCATIONS/KYNDYG_THERMAL_SPRINGS.md) · [Сценарий](../05_GUIDE_SCRIPTS/TKUARCHAL_AKARMARA_WATERFALLS.md).
 
-В качестве внешней сверки порядка точек: [пример коммерческого маршрута на 15 часов](https://www.sputnik8.com/ru/sochi/activities/41084-suhum-goroda-prizraki-i-5-vodopadov) (не источник правил доступа, цен и обещаний); факты — в связанных научных досье.
+В качестве внешней сверки порядка точек: [пример коммерческого маршрута на 15 часов](https://www.sputnik8.com/ru/sochi/activities/41084-suhum-goroda-prizraki-i-5-vodopadov) (не источник правил доступа, цен и обещаний); исторический рассказ по этому маршруту объединён в [одной главе](../05_GUIDE_SCRIPTS/TKUARCHAL_AKARMARA_WATERFALLS.md).
