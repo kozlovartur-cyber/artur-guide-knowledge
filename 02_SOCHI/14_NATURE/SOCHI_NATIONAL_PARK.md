@@ -39,7 +39,7 @@
 
 ## Источники
 
-1. [История СНП](https://npsochi.ru/about/); [43 факта от 05.05.2026](https://npsochi.ru/news/sochinskomu-natsionalnomu-parku-ispolnilos-43-goda/); [справка учреждения](https://npsochi.ru/working/).
+1. [История СНП](https://npsochi.ru/about/); [43-летие СНП, 05.05.2026](https://npsochi.ru/news/sochinskomu-natsionalnomu-parku-ispolnilos-43-goda/); [справка учреждения](https://npsochi.ru/working/).
 2. [Кадастр 2026, PDF стр.4](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=4); [постановление 1655](https://base.garant.ru/411066058/); [изменения 2090](https://www.lawnotes.ru/pravitelstvo/postanovlenie-pravitelstva-rf-ot-22.12.2025-n-2090); [определение ВС 04.12.2025](https://base.garant.ru/413291569/).
 3. [Приказ №510 официальный документ](https://publication.pravo.gov.ru/document/0001202611160012) (страница не открылась инструментом); [скан регистрации Минюста](https://minjust.consultant.ru/files/60782#page=1); [текст, пп.13 и 40](https://zakonbaza.com/prikaz-minprirody-2026-10-08-510/); [Гарант, дата вступления](https://base.garant.ru/415286825/); [статус прежнего №411](https://docs.cntd.ru/document/499048898).
 4. [Правила посещения СНП](https://npsochi.ru/rules/recreational-site-rules/), [объявления](https://npsochi.ru/press-center/announce/); [сведения о выпуске леопардов](https://www.kavkazzapoved.ru/events/den-peredneaziatskogo-leoparda-v-kavkazskom-zapovednike).
