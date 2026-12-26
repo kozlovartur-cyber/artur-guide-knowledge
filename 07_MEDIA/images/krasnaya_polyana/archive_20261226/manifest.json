@@ -6,7 +6,8 @@
     "previous_ahcu_photos": 11,
     "new_kp_photos": 16,
     "new_ahcu_photos": 6,
-    "new_historical_maps": 1
+    "new_historical_maps": 1,
+    "new_panorama_diagrams": 4
   },
   "rights_note": "Рабочие иллюстрации гида; правообладатель, год и права на дальнейшую открытую или коммерческую публикацию отдельных изображений не установлены. Подписанные фотографии из книги — Г. Анастасиади; карта из того же издания.",
   "records": [
@@ -469,6 +470,56 @@
       "description": "Карта из путеводителя 1973 года, PDF-страница 43. Историческая схема путей от Адлера, района Ачишхо, лагеря Холодный и Кардывача; не пользоваться как современной навигацией. Макет издания А. и В. Глуковцевых; отдельный составитель карты не указан.",
       "image_file": "images/krasnaya_polyana/archive_20261226/book1973_route_map.jpg",
       "git_blob_sha": "7bc9ce1fdb5fd1139175957828f97dcaa6f93bb5"
+    }
+  ],
+  "panorama_diagrams": [
+    {
+      "slug": "tarchevsky_alpika_panorama",
+      "size": [
+        1236,
+        795
+      ],
+      "bytes": 154450,
+      "sha256": "c1f0aaff6bdde8eac70c0e9dc510e2640b6c759f280b58937651a1b689ba2151",
+      "image_file": "images/krasnaya_polyana/archive_20261226/tarchevsky_alpika_panorama.jpg",
+      "git_blob_sha": "429d67c29188c6297e6c92b317535e4ffe70c77b",
+      "source": "Б.А. Тарчевский, «Экскурсионными тропами Сочи: Природа Сочи», кн. 1, Майкоп, 2007, рис. 2.1.1, 2.1.2, 2.2, 2.3; предоставленный PDF. Кадрирование, поворот, контраст."
+    },
+    {
+      "slug": "tarchevsky_ahcu_panorama",
+      "size": [
+        1235,
+        749
+      ],
+      "bytes": 146306,
+      "sha256": "9157682d7cd81bff08dcef43dd4c12361395c14a1c4dcc43ece45fd474208497",
+      "image_file": "images/krasnaya_polyana/archive_20261226/tarchevsky_ahcu_panorama.jpg",
+      "git_blob_sha": "eafdb7d564baf92563a0981ed6cb6eb7844ebaef",
+      "source": "Б.А. Тарчевский, «Экскурсионными тропами Сочи: Природа Сочи», кн. 1, Майкоп, 2007, рис. 2.1.1, 2.1.2, 2.2, 2.3; предоставленный PDF. Кадрирование, поворот, контраст."
+    },
+    {
+      "slug": "tarchevsky_kp_surrounding",
+      "size": [
+        1235,
+        795
+      ],
+      "bytes": 160649,
+      "sha256": "3962417e85346686a017e1d1229bdaf8499a551035272b578b117d0f22ca887b",
+      "image_file": "images/krasnaya_polyana/archive_20261226/tarchevsky_kp_surrounding.jpg",
+      "git_blob_sha": "be4441c641c535862e989be058905d389340fffe",
+      "source": "Б.А. Тарчевский, «Экскурсионными тропами Сочи: Природа Сочи», кн. 1, Майкоп, 2007, рис. 2.1.1, 2.1.2, 2.2, 2.3; предоставленный PDF. Кадрирование, поворот, контраст."
+    },
+    {
+      "slug": "tarchevsky_kp_panorama",
+      "size": [
+        1235,
+        794
+      ],
+      "bytes": 190590,
+      "sha256": "cb5603764dc54ae8f38207d259b04bb27fa12550351f9a0da5a820af4551acdb",
+      "image_file": "images/krasnaya_polyana/archive_20261226/tarchevsky_kp_panorama.jpg",
+      "git_blob_sha": "b1f4400ccb77b80c1afbc24767056ecf725f9c91",
+      "source": "Б.А. Тарчевский, «Экскурсионными тропами Сочи: Природа Сочи», кн. 1, Майкоп, 2007, рис. 2.1.1, 2.1.2, 2.2, 2.3; предоставленный PDF. Кадрирование, поворот, контраст."
     }
   ]
 }
