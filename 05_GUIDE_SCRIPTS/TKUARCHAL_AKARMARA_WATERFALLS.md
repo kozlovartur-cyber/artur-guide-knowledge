@@ -43,3 +43,5 @@
 - [Водопады и происхождение названий](../03_LOCATIONS/AKARMARA_WATERFALLS.md)
 - [Кындыг](../03_LOCATIONS/KYNDYG_THERMAL_SPRINGS.md)
 - [Акармара: 5 сохранённых видов и ссылки на историческую фотогалерею](../07_MEDIA/AKARMARA_PHOTOS.md).
+
+- [Ткуарчал: фотографии индустриального города и исторические карточки](../07_MEDIA/TKUARCHAL_PHOTOS.md).

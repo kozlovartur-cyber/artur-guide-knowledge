@@ -58,3 +58,5 @@
 2018-12-19. Автор: Meganesia. [Оригинал и атрибуция](https://commons.wikimedia.org/wiki/File:Akarmaraghosttown.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 996×744.
 
 [Манифест файлов](images/akarmara/manifest.json) · [История Акармары](../03_LOCATIONS/AKARMARA.md) · [Рассказ по маршруту](../05_GUIDE_SCRIPTS/TKUARCHAL_AKARMARA_WATERFALLS.md).
+
+Дополнительные датированные виды Акармары и горной инфраструктуры, в том числе больница 1952 года, — в [фотоархиве Ткуарчала](TKUARCHAL_PHOTOS.md#акармара-и-окрестности).
