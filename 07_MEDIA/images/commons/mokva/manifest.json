@@ -62,5 +62,21 @@
     "sha256": "926c44a59fefa01fff15832d3ce040f45f74f7cc9a7a7e8efc03dddc6b444655",
     "photo": false,
     "resize": "Уменьшенная JPEG-копия для справочника (до 1024 px), без ретуши."
+  },
+  {
+    "file": "commons_134565795.jpg",
+    "commons_pageid": 134565795,
+    "region": "mokva",
+    "title": "Интерьер Моквского собора: вид с верхнего яруса",
+    "date": "сентябрь 2021",
+    "author": "Leonrid",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BA%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%803.jpeg",
+    "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%D0%9C%D0%BE%D0%BA%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%803.jpeg",
+    "source_credit": "Own work",
+    "sha256": "bce7efce01776386156bbafed0f642af24d438305c34f54d5066cc7442af98d7",
+    "photo": true,
+    "resize": "Уменьшенная JPEG-копия для справочника (до 1024 px), без ретуши."
   }
 ]
