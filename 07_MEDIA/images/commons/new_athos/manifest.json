@@ -607,5 +607,18 @@
     "resize": "JPEG с печатного листа без ретуши",
     "sha256": "6512b194c327bb91361a5317b91add725068c0f6aa5e1a4d0393a915c6ab6e1c",
     "photo": false
+  },
+  {
+    "file": "commons_53175994.jpg",
+    "commons_pageid": 53175994,
+    "title": "Скульптура около храма Симона Кананита",
+    "date": "2010-07-30",
+    "author": "Наталья Филатова",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/?curid=53175994",
+    "resize": "Уменьшенная JPEG-копия до 1100 px, без ретуши",
+    "sha256": "29cecf83febea5f3e56e5ab325cdfc36738b2ee2da18711dba536b81bb901b4b",
+    "photo": true
   }
 ]
