@@ -1,6 +1,6 @@
 {
   "source": "Wikimedia Commons",
-  "selection_date": "2026-12-26",
+  "selection_date": "2026-12-27",
   "records": [
     {
       "pageid": 96426261,
@@ -379,6 +379,81 @@
       "sha256": "52ec63636bc5d87c266111b1d0fef01ef36bf08dfc10082e033ba9dd0cee2e81",
       "dhash": "0000101100100111111001100010011100000011110000011000010000111000",
       "change": "Копия исходной фотографии в разрешении Commons; пропорции сохранены, без ретуши, без кадрирования."
+    },
+    {
+      "pageid": 38197892,
+      "filename": "38197892.jpg",
+      "source_title": "File:2014 Droga w kierunku jeziora Rica, Błękitne Jezioro (04).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014_Droga_w_kierunku_jeziora_Rica,_B%C5%82%C4%99kitne_Jezioro_(04).jpg",
+      "author": "Hons084",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-06-01 11:36",
+      "width": 1067,
+      "height": 1600,
+      "bytes": 587834,
+      "sha256": "765c18fa87fff8fcad799a9094c911aad14696269e38939c2da1a06782c33cec",
+      "change": "Пропорциональное уменьшение до 1600 пикселей по длинной стороне; без кадрирования, изменения цвета или ретуши.",
+      "original_sha256": "c32bbdb020fa7bb9a212db847bf8e1e8af931ab7da30b891ded64f1c626eeec9",
+      "title": "Голубое озеро: бирюзовая вода под отвесной скалой",
+      "area": "blue_lake"
+    },
+    {
+      "pageid": 3374768,
+      "filename": "3374768.jpg",
+      "source_title": "File:Waterfall near lake Ritsa (3).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waterfall_near_lake_Ritsa_(3).jpg",
+      "author": "Vyacheslav Argenberg from Rostov-on-Don, Russian Federation",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2004-07-04 11:42",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 701081,
+      "sha256": "d8ef27ab59b7da5cff32b5a45bf05b8a557977fc1a9467c6d4c6e84dca2c3796",
+      "change": "Пропорциональное уменьшение до 1600 пикселей по длинной стороне; без кадрирования, изменения цвета или ретуши.",
+      "original_sha256": "90d21a2dfbea6eb4117569a7419859cc6c24e2053c87ffce128988e471cfb0ea",
+      "title": "Гегский водопад целиком",
+      "area": "gega"
+    },
+    {
+      "pageid": 53294899,
+      "filename": "53294899.jpg",
+      "source_title": "File:Юпшарское ущелье. Каменный мешок - panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BF%D1%88%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5_%D1%83%D1%89%D0%B5%D0%BB%D1%8C%D0%B5._%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%B5%D1%88%D0%BE%D0%BA_-_panoramio.jpg",
+      "author": "Наталья Филатова",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "Taken on 3 August 2010",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 716651,
+      "sha256": "dd125f94d97df17867f5e221842706a5bf9fa3bf23f91bf80152410c367289bc",
+      "change": "Пропорциональное уменьшение до 1600 пикселей по длинной стороне; без кадрирования, изменения цвета или ретуши.",
+      "original_sha256": "e7d4740028fcfde21f0ffc906ebf6adbe4eb78c0fee1e5b02fadbf58ac2eb80c",
+      "title": "Юпшарские ворота: дорога между отвесными стенами",
+      "area": "canyon"
     }
-  ]
+  ],
+  "display_selection": {
+    "local_pageids": [
+      96426261,
+      20456719,
+      38197892,
+      3374768,
+      53294899
+    ],
+    "pastvu_ids": [
+      255476,
+      1044320,
+      950132,
+      223088,
+      287353,
+      643433,
+      1057255,
+      1001394,
+      1253656
+    ],
+    "note": "Рабочий отбор по обратной связи: только выразительные, чётко узнаваемые сюжеты; архивные исходные файлы оставлены резервом."
+  }
 }
