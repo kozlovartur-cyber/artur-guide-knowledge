@@ -1,5 +1,7 @@
 # Пицунда: историческая и современная фотогалерея
 
+**Рабочая подборка:** 27 сохранённых открытых изображений и 17 архивных снимков PastVu, показанных непосредственно на странице. Оставлены разные исторические сюжеты; похожие виды и малоинформативные кадры не повторяются. Ранее сохранённые отдельные архивы служат резервом; старые количественные сведения ниже относятся к полной исходной коллекции, а не к этой сокращённой рабочей галерее.
+
 **27 фотографий и 8 исторических иллюстраций и планов, сохранённых из открытых источников.** Отобраны разные виды архитектуры, собора, Питиунта, рощи, набережной, курортных зданий и скульптуры. Личные и постановочные фотографии после 1950-х не включены.
 
 Авторство, атрибуция, лицензии и контрольные суммы: [манифест](images/commons/pitsunda/manifest.json). Где исходник был большим, использована копия Commons удобного размера, без ретуши и кадрирования. Лицензия на снимок не заменяет проверку прав на изображённое произведение искусства для рекламного использования.
@@ -13,12 +15,6 @@
 ![Собор Андрея Первозванного: общий вид](images/commons/pitsunda/37518100.jpg)
 
 2014-05-29 12:26. Автор: Hons084. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2014_Picunda%2C_Sob%C3%B3r_%C5%9Bw._Andrzeja_%2801%29.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-
-### Боковой фасад собора
-
-![Боковой фасад собора](images/commons/pitsunda/37518179.jpg)
-
-2014-05-29 12:40. Автор: Hons084. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2014_Picunda%2C_Sob%C3%B3r_%C5%9Bw._Andrzeja_%2806%29.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
 ### Собор и руины в монастырском комплексе
 
@@ -50,12 +46,6 @@
 
 2007-01. Автор: Olga Kozina. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Organ_in_Pitsunda.jpg); [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5).
 
-### Окно Патриаршего собора
-
-![Окно Патриаршего собора](images/commons/pitsunda/15780479.jpg)
-
-2011-06. Автор: user:DILIN. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pitsunda_Cathedral_window.jpg); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
-
 ## Древний Питиунт и археология
 
 ### Руины древнего Питиунта, общий вид
@@ -64,12 +54,6 @@
 
 2012-07-18. Автор: vericov. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhasia_-_Remains_of_ancient_Pitiunt_%28Pitsunda%29_%28Pitsunda%29_WMID2733655.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
-### Руины Питиунта, сохранившиеся основания стен
-
-![Руины Питиунта, сохранившиеся основания стен](images/commons/pitsunda/204229998.jpg)
-
-2016-08-26. Автор: Pitka. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhasia_-_Remains_of_ancient_Pitiunt_%28Pitsunda%29_%28Pitsunda%29_WMID5790639.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
-
 ### Дольмен на территории храмового комплекса
 
 ![Дольмен на территории храмового комплекса](images/commons/pitsunda/52944833.jpg)
@@ -77,18 +61,6 @@
 Taken on 28 July 2010. Автор: Наталья Филатова. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD_%D0%BD%D0%B0_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%9F%D0%B8%D1%86%D1%83%D0%BD%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%85%D1%80%D0%B0%D0%BC%D0%B0_-_panoramio.jpg); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
 
 ## Озеро Инкит, роща и берег
-
-### Кипарисовая аллея Пицунды
-
-![Кипарисовая аллея Пицунды](images/commons/pitsunda/204234403.jpg)
-
-2016-12-31. Автор: harli78. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cypress_Alley_WMID100754.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
-
-### Городской галечный пляж
-
-![Городской галечный пляж](images/commons/pitsunda/204229068.jpg)
-
-2018-07-30. Автор: andymackey57. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhasia_-_City_beach_%28Pitsunda%29_WMID6970711.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
 ### Озеро Инкит
 
@@ -110,18 +82,6 @@ Taken on 3 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 около 2012. Автор: vericov. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhasia%2C_Pitsunda%2C_%D0%9F%D0%B8%D1%86%D1%83%D0%BD%D0%B4%D0%B0%2C_%D1%83%D0%BB._%D0%93%D0%B8%D1%86%D0%B1%D0%B0%2C_5_-_%D0%9A%D0%BE%D1%80%D0%BF%D1%83%D1%81_%C2%AB%D0%9A%D0%BE%D0%BB%D1%85%D0%B8%D0%B4%D0%B0%C2%BB_%28%D0%9F%D0%B8%D1%86%D1%83%D0%BD%D0%B4%D0%B0%29_WMID2731929.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
-### Корпус «Амзара»
-
-![Корпус «Амзара»](images/commons/pitsunda/204235961.jpg)
-
-2012-08-12. Автор: vericov. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhasia%2C_Pitsunda%2C_%E1%83%91%E1%83%98%E1%83%AD%E1%83%95%E1%83%98%E1%83%9C%E1%83%97%E1%83%90%2C_Gitsba_street_-_%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%A3%E1%83%A1%E1%83%98_%E1%83%90%E1%83%9B%E1%83%96%E1%83%90%E1%83%A0%E1%83%90_%28%E1%83%91%E1%83%98%E1%83%AD%E1%83%95%E1%83%98%E1%83%9C%E1%83%97%E1%83%90%29_WMID2671037.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
-
-### Корпус «Апсны»
-
-![Корпус «Апсны»](images/commons/pitsunda/204258075.jpg)
-
-2009-09-15. Автор: vericov. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhasia%2C_Pitsunda%2C_%E1%83%91%E1%83%98%E1%83%AD%E1%83%95%E1%83%98%E1%83%9C%E1%83%97%E1%83%90%2C_Gitsba_street_-_%E1%83%99%E1%83%9D%E1%83%A0%E1%83%9E%E1%83%A3%E1%83%A1%E1%83%98_%E1%83%90%E1%83%A4%E1%83%A1%E1%83%9C%E1%83%98_%28%E1%83%91%E1%83%98%E1%83%AD%E1%83%95%E1%83%98%E1%83%9C%E1%83%97%E1%83%90%29_hotel%2C_1967_construction_WMID2754509.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
-
 ### Корпуса курортного комплекса у «Маяка»
 
 ![Корпуса курортного комплекса у «Маяка»](images/commons/pitsunda/204234835.jpg)
@@ -133,12 +93,6 @@ Taken on 3 October 2011. Автор: karel291. [Источник: Wikimedia Com
 ![Площадь курортного комплекса](images/commons/pitsunda/204428119.jpg)
 
 2010-09-06. Автор: vericov. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georgia%2C_Abkhazia%2C_Pitsunda%2C_Picunda_-_The_main_square_of_the_Pitsunda_industrial_complex_%28Pitsunda%29_square_WMID2890868.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
-
-### Прибрежная архитектура Пицунды в 2004 году
-
-![Прибрежная архитектура Пицунды в 2004 году](images/commons/pitsunda/3376168.jpg)
-
-2004-07-11 12:35. Автор: Vyacheslav Argenberg from Rostov-on-Don, Russian Federation. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pitsunda.jpg); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
 
 ## Скульптура и мозаика
 
@@ -230,9 +184,11 @@ published 1847. Автор: Grigory Gagarin. [Источник: Wikimedia Common
 
 1899. Автор: автор не установлен. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abkhazia_Christian_monuments_1899_03.jpg); Общественное достояние (по карточке Commons).
 
-## Исторические фотографии PastVu — 25 разных кадров
 
-Выбраны самостоятельные сюжеты; фотографии загружаются прямо из публичного источника и показаны здесь, а по нажатию открывается карточка снимка. Копии сохранены для личного просмотра. [Расширенный архив и сведения об отборе](PITSUNDA_PASTVU.md).
+
+## Исторические фотографии PastVu (17 выбранных кадров)
+
+Нажмите на фотографию, чтобы открыть карточку и проверить источник. Фото PastVu показываются прямо с сайта; сохранённые копии предназначены для личного просмотра. [Расширенный каталог](PITSUNDA_PASTVU.md).
 
 ### Исторические виды
 
@@ -241,12 +197,6 @@ published 1847. Автор: Grigory Gagarin. [Источник: Wikimedia Common
 [![Пицунда. Вид храма с юго-западной стороны](https://img.pastvu.com/d/i/f/4/if4fxosh8xbw2vm33k.jpg)](https://pastvu.com/p/976660)
 
 [Источник PastVu №976660](https://pastvu.com/p/976660)
-
-**1880–1890. Абхазия. Пицундский храм и крепостная ограда**
-
-[![Абхазия. Пицундский храм и крепостная ограда](https://img.pastvu.com/d/7/4/n/74nbgjgjat06o2snt3.jpg)](https://pastvu.com/p/954609)
-
-[Источник PastVu №954609](https://pastvu.com/p/954609)
 
 **1880–1890. Абхазия. Пицундский храм с восточной стороны**
 
@@ -260,35 +210,17 @@ published 1847. Автор: Grigory Gagarin. [Источник: Wikimedia Common
 
 [Источник PastVu №954588](https://pastvu.com/p/954588)
 
-**1916. Озеро Инкит**
-
-[![Озеро Инкит](https://img.pastvu.com/d/p/i/i/pii7bj9rutn89gvee5.png)](https://pastvu.com/p/2416035)
-
-[Источник PastVu №2416035](https://pastvu.com/p/2416035)
-
 **1944–1953. Пицунда. Бичвиндский монастырь. Патриарший собор и колокольня**
 
 [![Пицунда. Бичвиндский монастырь. Патриарший собор и колокольня](https://img.pastvu.com/d/t/d/z/tdz233zpieh9lwy3am.png)](https://pastvu.com/p/1032260)
 
 [Источник PastVu №1032260](https://pastvu.com/p/1032260)
 
-**1950–1955. Звонница собора**
-
-[![Звонница собора](https://img.pastvu.com/d/n/o/n/nonpoq94m0drt9z61d.jpg)](https://pastvu.com/p/2359533)
-
-[Источник PastVu №2359533](https://pastvu.com/p/2359533)
-
 **1950–1965. Патриарший собор в Пицунде**
 
 [![Патриарший собор в Пицунде](https://img.pastvu.com/d/f/l/c/flcnfg45oq8zy58ts4.jpg)](https://pastvu.com/p/1375524)
 
 [Источник PastVu №1375524](https://pastvu.com/p/1375524)
-
-**1960–1961. Лидзава. Пицундская сосновая роща**
-
-[![Лидзава. Пицундская сосновая роща](https://img.pastvu.com/d/o/8/t/o8tgf1dt6cxlg6gz2n.jpg)](https://pastvu.com/p/1201494)
-
-[Источник PastVu №1201494](https://pastvu.com/p/1201494)
 
 **1960–1965. Строительство пансионата "Маяк"**
 
@@ -308,29 +240,11 @@ published 1847. Автор: Grigory Gagarin. [Источник: Wikimedia Common
 
 [Источник PastVu №1777875](https://pastvu.com/p/1777875)
 
-**1967. Реликтовая сосновая роща. Корпуса пансионата «Пицунда»**
-
-[![Реликтовая сосновая роща. Корпуса пансионата «Пицунда»](https://img.pastvu.com/d/5/3/7/537gdcp72kc3854osc.jpg)](https://pastvu.com/p/1201030)
-
-[Источник PastVu №1201030](https://pastvu.com/p/1201030)
-
-**1968. Здание касс**
-
-[![Здание касс](https://img.pastvu.com/d/9/b/0/9b0jhmia96x7pne6wh.jpg)](https://pastvu.com/p/225818)
-
-[Источник PastVu №225818](https://pastvu.com/p/225818)
-
 **1968. Здание касс. Стена с якорями**
 
 [![Здание касс. Стена с якорями](https://img.pastvu.com/d/y/m/1/ym1y37t4z3mymrvewe.jpg)](https://pastvu.com/p/225881)
 
 [Источник PastVu №225881](https://pastvu.com/p/225881)
-
-**1968. Здание столовой у касс**
-
-[![Здание столовой у касс](https://img.pastvu.com/d/8/7/i/87i4n1mgeo6zhb8r55.jpg)](https://pastvu.com/p/225899)
-
-[Источник PastVu №225899](https://pastvu.com/p/225899)
 
 **1968. Пляж с крыши морвокзала**
 
@@ -379,10 +293,4 @@ published 1847. Автор: Grigory Gagarin. [Источник: Wikimedia Common
 [![Вид на мыс Пицунда](https://img.pastvu.com/d/s/7/4/s744fzua8et2cjoiw7.jpg)](https://pastvu.com/p/1105103)
 
 [Источник PastVu №1105103](https://pastvu.com/p/1105103)
-
-**1986–1987. Реликтовая сосновая роща**
-
-[![Реликтовая сосновая роща](https://img.pastvu.com/d/d/i/u/diulq40sk0c8q0kth9.jpg)](https://pastvu.com/p/1922253)
-
-[Источник PastVu №1922253](https://pastvu.com/p/1922253)
 

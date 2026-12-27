@@ -1,5 +1,7 @@
 # Новый Афон — фотографии и исторический план
 
+**Рабочая подборка:** 33 сохранённых открытых изображений и 37 архивных снимков PastVu, показанных непосредственно на странице. Оставлены разные исторические сюжеты; похожие виды и малоинформативные кадры не повторяются. Ранее сохранённые отдельные архивы служат резервом; старые количественные сведения ниже относятся к полной исходной коллекции, а не к этой сокращённой рабочей галерее.
+
 **38 фотографий и одна схема.** Дореволюционные изображения и современные виды экскурсионных объектов с подтверждённой открытой лицензией; снимки сгруппированы по темам. Личные и постановочные кадры не отбирались.
 
 [Исторические кадры 1880–1990 из PastVu: 204 карточки](NEW_ATHOS_PASTVU.md) — архив личного пользования, без публичной перепубликации самих файлов.
@@ -57,12 +59,6 @@
 ![Комплекс со стороны нижней дороги](images/commons/new_athos/commons_2619386.jpg)
 
 2007-08. Автор: Alaexis. [Карточка источника](https://commons.wikimedia.org/wiki/File:New_Athos_Monastery.JPG); [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). Уменьшенная копия.
-
-### С монастырской стороны кипарисовой аллеи
-
-![С монастырской стороны кипарисовой аллеи](images/commons/new_athos/commons_45618010.jpg)
-
-2015-08-09. Автор: Ovchinnikov dmitriy. [Карточка источника](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%90%D1%84%D0%BE%D0%BD._%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C._%D0%92%D0%B8%D0%B4_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D0%BA%D0%B8%D0%BF%D0%B0%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B0%D0%BB%D0%BB%D0%B5%D0%B8.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Уменьшенная копия.
 
 ### Двор монастырского ансамбля
 
@@ -158,12 +154,6 @@
 
 публикация 2008 (дата съёмки не указана). Автор: Yufereff. [Карточка источника](https://commons.wikimedia.org/wiki/File:Psyrtskha_platform.JPG); [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Уменьшенная копия.
 
-### Павильон Псырцха со стороны водоёма в 2021 году
-
-![Павильон Псырцха со стороны водоёма в 2021 году](images/commons/new_athos/commons_122306812.jpg)
-
-2021-06-04. Автор: ᴀɴᴅʏ ᴏɴᴇ. [Карточка источника](https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%83_%D0%9F%D1%81%D1%8B%D1%80%D1%86%D1%85%D0%B0_%D1%81_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_01_04.06.2021.jpg); [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). Уменьшенная копия.
-
 ### Павильон и водоём в 2024 году
 
 ![Павильон и водоём в 2024 году](images/commons/new_athos/commons_160996165.jpg)
@@ -177,12 +167,6 @@
 ![Главный железнодорожный вокзал Новый Афон (не Псырцха)](images/commons/new_athos/commons_204315812.jpg)
 
 2013-09-27. Автор: BOB7777. [Карточка источника](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Akhali_Atoni_-_%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8_%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%90%D1%84%D0%BE%D0%BD_(%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%90%D1%84%D0%BE%D0%BD)_WMID3592219.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Уменьшенная копия.
-
-### Главный вокзал со стороны фасада (не павильон Псырцха)
-
-![Главный вокзал со стороны фасада (не павильон Псырцха)](images/commons/new_athos/commons_204237904.jpg)
-
-2012-08-26. Автор: Alewa. [Карточка источника](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Akhali_Atoni_-_Railway_station_New_Athos_(Psirtskha)_WMID2747705.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Уменьшенная копия.
 
 ### Лебединое озеро
 
@@ -204,18 +188,6 @@
 
 2014-05-28. Автор: Hons084. [Карточка источника](https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Jaskinia_Nowoato%C5%84ska_(02).jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Уменьшенная копия.
 
-### Сталактитовые и сталагмитовые образования: «Белая гора»
-
-![Сталактитовые и сталагмитовые образования: «Белая гора»](images/commons/new_athos/commons_37166380.jpg)
-
-2014-05-28. Автор: Hons084. [Карточка источника](https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Jaskinia_Nowoato%C5%84ska_(05).jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Уменьшенная копия.
-
-### Кальцитовые образования пещеры
-
-![Кальцитовые образования пещеры](images/commons/new_athos/commons_37168118.jpg)
-
-2014-05-28. Автор: Hons084. [Карточка источника](https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Jaskinia_Nowoato%C5%84ska_(33).jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Уменьшенная копия.
-
 ### «Окаменевший водопад»
 
 ![«Окаменевший водопад»](images/commons/new_athos/commons_37168552.jpg)
@@ -227,12 +199,6 @@
 ![Натёчное образование «Белый дракон»](images/commons/new_athos/commons_53175671.jpg)
 
 30.07.2010. Автор: Наталья Филатова. [Карточка источника](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D1%84%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._%D0%91%D0%B5%D0%BB%D1%8B%D0%B9_%D0%B4%D1%80%D0%B0%D0%BA%D0%BE%D0%BD_-_panoramio.jpg); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). Уменьшенная копия.
-
-### Натёчное образование «Медузы»
-
-![Натёчное образование «Медузы»](images/commons/new_athos/commons_53175712.jpg)
-
-30.07.2010. Автор: Наталья Филатова. [Карточка источника](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D1%84%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._%D0%9C%D0%B5%D0%B4%D1%83%D0%B7%D1%8B_-_panoramio.jpg); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). Уменьшенная копия.
 
 ### Электропоезд Эп-563 на станции «Зал Апсны»
 
@@ -255,3 +221,247 @@
 1899. Автор: Автор не указан. [Карточка источника](https://commons.wikimedia.org/wiki/File:Abkhazia_Christian_monuments_1899_24.jpg); [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Уменьшенная копия.
 
 [Сведения об источниках и контрольные суммы](images/commons/new_athos/manifest.json).
+
+
+## Исторические фотографии PastVu (37 выбранных кадров)
+
+Нажмите на фотографию, чтобы открыть карточку и проверить источник. Фото PastVu показываются прямо с сайта; сохранённые копии предназначены для личного просмотра. [Расширенный каталог](NEW_ATHOS_PASTVU.md).
+
+### Железная дорога и пристань
+
+**1937 — Линия фуникулёра с разъездом**
+
+[![Линия фуникулёра с разъездом](https://img.pastvu.com/d/w/p/i/wpi06yst333lssgio8.jpg)](https://pastvu.com/p/544840)
+
+[Источник PastVu №544840](https://pastvu.com/p/544840)
+
+**1937 — Паровоз и машинист**
+
+[![Паровоз и машинист](https://img.pastvu.com/d/z/x/d/zxdajic9whqq6y5qke.jpg)](https://pastvu.com/p/544842)
+
+[Источник PastVu №544842](https://pastvu.com/p/544842)
+
+**1956 — Железнодорожная станция Псырцха**
+
+[![Железнодорожная станция Псырцха](https://img.pastvu.com/d/k/7/j/k7j8e06a9qtqnsiuwo.jpg)](https://pastvu.com/p/1201184)
+
+[Источник PastVu №1201184](https://pastvu.com/p/1201184)
+
+**1964–1966 — Платформа Псырцха**
+
+[![Платформа Псырцха](https://img.pastvu.com/d/t/l/z/tlzerwvsn2vvc2khl8.jpg)](https://pastvu.com/p/1715323)
+
+[Источник PastVu №1715323](https://pastvu.com/p/1715323)
+
+### Пещеры
+
+**1910–1917 — Грот святого апостола Симона Кананита**
+
+[![Грот святого апостола Симона Кананита](https://img.pastvu.com/d/r/d/6/rd62za3s8rbpm1pc49.jpg)](https://pastvu.com/p/518934)
+
+[Источник PastVu №518934](https://pastvu.com/p/518934)
+
+**1974–1975 — Новоафонская пещера. Холл административного здания**
+
+[![Новоафонская пещера. Холл административного здания](https://img.pastvu.com/d/n/k/6/nk6xn8ef47fyx5ucp7.jpg)](https://pastvu.com/p/1005917)
+
+[Источник PastVu №1005917](https://pastvu.com/p/1005917)
+
+**1975–1979 — Начальная станция "Входные ворота" Новоафонской пещеры**
+
+[![Начальная станция "Входные ворота" Новоафонской пещеры](https://img.pastvu.com/d/5/2/m/52mgfzbpa75if0b0ck.jpg)](https://pastvu.com/p/1200619)
+
+[Источник PastVu №1200619](https://pastvu.com/p/1200619)
+
+**1981–1982 — Новоафонская пещера. Зал "Абхазия"**
+
+[![Новоафонская пещера. Зал "Абхазия"](https://img.pastvu.com/d/0/o/d/0odzokvioaw6sfn789.jpg)](https://pastvu.com/p/1113800)
+
+[Источник PastVu №1113800](https://pastvu.com/p/1113800)
+
+**1981–1982 — Новоафонская пещера. Озеро в зале "Абхазия"**
+
+[![Новоафонская пещера. Озеро в зале "Абхазия"](https://img.pastvu.com/d/a/c/r/acr9hnxdnfcxx1l3m3.jpg)](https://pastvu.com/p/1113802)
+
+[Источник PastVu №1113802](https://pastvu.com/p/1113802)
+
+### Водопад и гидросооружения
+
+**1880–1890 — Новый Афон. С водопада по течению реки Псырст**
+
+[![Новый Афон. С водопада по течению реки Псырст](https://img.pastvu.com/d/v/w/i/vwihv5xd56eoyvjs0a.png)](https://pastvu.com/p/1018616)
+
+[Источник PastVu №1018616](https://pastvu.com/p/1018616)
+
+**1894–1904 — Водопад**
+
+[![Водопад](https://img.pastvu.com/d/z/x/b/zxbyvavib2orsvknh6.jpg)](https://pastvu.com/p/385085)
+
+[Источник PastVu №385085](https://pastvu.com/p/385085)
+
+**1900–1917 — Крест у источника на реке Псырцха**
+
+[![Крест у источника на реке Псырцха](https://img.pastvu.com/d/z/w/a/zwa2o4ucgbyyp6zatv.jpg)](https://pastvu.com/p/1204557)
+
+[Источник PastVu №1204557](https://pastvu.com/p/1204557)
+
+**1910–1917 — Ново-Афонский Монастырь на Кавказе. Вид с огорода на реку Псырдзха**
+
+[![Ново-Афонский Монастырь на Кавказе. Вид с огорода на реку Псырдзха](https://img.pastvu.com/d/b/b/s/bbssh3afw603pn69s8.jpg)](https://pastvu.com/p/1204687)
+
+[Источник PastVu №1204687](https://pastvu.com/p/1204687)
+
+**1935–1940 — Псырцха. Река Псырцха. Декоративное оформление водоема**
+
+[![Псырцха. Река Псырцха. Декоративное оформление водоема](https://img.pastvu.com/d/3/u/8/3u8ahaok20zribli2p.jpg)](https://pastvu.com/p/2561743)
+
+[Источник PastVu №2561743](https://pastvu.com/p/2561743)
+
+**1960–1968 — Псырцхинская гидроэлектростанция**
+
+[![Псырцхинская гидроэлектростанция](https://img.pastvu.com/d/z/r/p/zrpp8gpag37slqf1fs.jpg)](https://pastvu.com/p/2456783)
+
+[Источник PastVu №2456783](https://pastvu.com/p/2456783)
+
+### Анакопийская крепость
+
+**1890–1917 — Развалины древнего храма**
+
+[![Развалины древнего храма](https://img.pastvu.com/d/x/c/b/xcbyx6qgttit8rhoju.jpg)](https://pastvu.com/p/384699)
+
+[Источник PastVu №384699](https://pastvu.com/p/384699)
+
+**1900–1915 — Новый-Афон. Развалины Римской крепости**
+
+[![Новый-Афон. Развалины Римской крепости](https://img.pastvu.com/d/d/f/5/df5x1tki74idwgnrvn.jpg)](https://pastvu.com/p/1011736)
+
+[Источник PastVu №1011736](https://pastvu.com/p/1011736)
+
+**1963 — Анакопия. Восточная башня**
+
+[![Анакопия. Восточная башня](https://img.pastvu.com/d/b/9/9/b994zxrlbptu98cogy.jpg)](https://pastvu.com/p/2198960)
+
+[Источник PastVu №2198960](https://pastvu.com/p/2198960)
+
+### Монастырь и храмы
+
+**1880–1890 — Новый Афон. Строительство собора**
+
+[![Новый Афон. Строительство собора](https://img.pastvu.com/d/f/w/m/fwmbjfm2wgksxoe8pn.png)](https://pastvu.com/p/1018605)
+
+[Источник PastVu №1018605](https://pastvu.com/p/1018605)
+
+**1900 — Новый Афон. Кельи и хозяйственные постройки вокруг Нового собора**
+
+[![Новый Афон. Кельи и хозяйственные постройки вокруг Нового собора](https://img.pastvu.com/d/g/m/z/gmz9qo5r3gkmibtxzn.jpg)](https://pastvu.com/p/1120183)
+
+[Источник PastVu №1120183](https://pastvu.com/p/1120183)
+
+**1904–1905 — Вход в монастырь**
+
+[![Вход в монастырь](https://img.pastvu.com/d/s/n/7/sn71q8m6nog4c30uj4.jpg)](https://pastvu.com/p/1247535)
+
+[Источник PastVu №1247535](https://pastvu.com/p/1247535)
+
+**1904–1905 — Монастырские службы и старая церковь**
+
+[![Монастырские службы и старая церковь](https://img.pastvu.com/d/0/l/a/0laugmd3lss12njf21.jpg)](https://pastvu.com/p/1247549)
+
+[Источник PastVu №1247549](https://pastvu.com/p/1247549)
+
+**1910–1917 — Ново-Афонский Монастырь на Кавказе. Храм Покрова Пресвятой Богородицы. Гостиницы**
+
+[![Ново-Афонский Монастырь на Кавказе. Храм Покрова Пресвятой Богородицы. Гостиницы](https://img.pastvu.com/d/3/w/n/3wn3secki949ztfmgb.jpg)](https://pastvu.com/p/1204720)
+
+[Источник PastVu №1204720](https://pastvu.com/p/1204720)
+
+**1930–1939 — Псырцха. Санаторий №3**
+
+[![Псырцха. Санаторий №3](https://img.pastvu.com/d/k/h/t/khtg4ug0754yc43re2.jpg)](https://pastvu.com/p/1007777)
+
+[Источник PastVu №1007777](https://pastvu.com/p/1007777)
+
+**1936 — Новоафонский монастырь (Санаторий им. Лакоба)**
+
+[![Новоафонский монастырь (Санаторий им. Лакоба)](https://img.pastvu.com/d/q/v/y/qvyrssaap2vdw4r13e.jpg)](https://pastvu.com/p/687615)
+
+[Источник PastVu №687615](https://pastvu.com/p/687615)
+
+### Парк, пруды и хозяйство
+
+**1895–1910 — Водосвятная часовня на озере**
+
+[![Водосвятная часовня на озере](https://img.pastvu.com/d/2/c/k/2ck4bibe3dnjqmm82h.jpg)](https://pastvu.com/p/385650)
+
+[Источник PastVu №385650](https://pastvu.com/p/385650)
+
+**1900–1908 — Ново-Афонский монастырь. Новый лимонный сад**
+
+[![Ново-Афонский монастырь. Новый лимонный сад](https://img.pastvu.com/d/d/h/b/dhb3za3828zph14i44.jpg)](https://pastvu.com/p/1293884)
+
+[Источник PastVu №1293884](https://pastvu.com/p/1293884)
+
+**1910–1917 — Ново-Афонский монастырь. Пасека**
+
+[![Ново-Афонский монастырь. Пасека](https://img.pastvu.com/d/b/f/i/bficw6t66x3q0uinxl.jpg)](https://pastvu.com/p/1204668)
+
+[Источник PastVu №1204668](https://pastvu.com/p/1204668)
+
+**1938 — Памятник «Ленин и Сталин в Горках»**
+
+[![Памятник «Ленин и Сталин в Горках»](https://img.pastvu.com/d/n/i/j/nij3tya0jtw8qk5yw2.jpg)](https://pastvu.com/p/1427924)
+
+[Источник PastVu №1427924](https://pastvu.com/p/1427924)
+
+**1950 — Скульптура стрельца в приморском парке**
+
+[![Скульптура стрельца в приморском парке](https://img.pastvu.com/d/7/4/1/741ub6gofwtiev3rli.jpg)](https://pastvu.com/p/679561)
+
+[Источник PastVu №679561](https://pastvu.com/p/679561)
+
+### Санатории и городская жизнь
+
+**1880–1890 — Новый Афон. Гостиница на берегу моря, построенная на Генуесской крепости**
+
+[![Новый Афон. Гостиница на берегу моря, построенная на Генуесской крепости](https://img.pastvu.com/d/v/y/e/vye7ocfmq6ubjrmpre.png)](https://pastvu.com/p/1018607)
+
+[Источник PastVu №1018607](https://pastvu.com/p/1018607)
+
+**1930–1935 — Санаторий «Абхазия»**
+
+[![Санаторий «Абхазия»](https://img.pastvu.com/d/n/1/q/n1qgbn3ogwczed41q4.jpg)](https://pastvu.com/p/1146796)
+
+[Источник PastVu №1146796](https://pastvu.com/p/1146796)
+
+**1930–1939 — Ресторан (бывшая трапезная)**
+
+[![Ресторан (бывшая трапезная)](https://img.pastvu.com/d/q/o/c/qocrmus5gkryebunnj.jpg)](https://pastvu.com/p/2307862)
+
+[Источник PastVu №2307862](https://pastvu.com/p/2307862)
+
+**1946 — Гостиница Курортного управления у подножия Иверской горы**
+
+[![Гостиница Курортного управления у подножия Иверской горы](https://img.pastvu.com/d/6/x/5/6x5i5zpmbw7rolhhak.jpg)](https://pastvu.com/p/1201168)
+
+[Источник PastVu №1201168](https://pastvu.com/p/1201168)
+
+**1960–1970 — Кафе "Лебедь"**
+
+[![Кафе "Лебедь"](https://img.pastvu.com/d/5/5/v/55vbxjuyam64dds5ar.jpg)](https://pastvu.com/p/2034439)
+
+[Источник PastVu №2034439](https://pastvu.com/p/2034439)
+
+### Панорамы и побережье
+
+**1903 — Часовня Александра III**
+
+[![Часовня Александра III](https://img.pastvu.com/d/w/d/f/wdfsyg3pygpd3pwt15.jpg)](https://pastvu.com/p/2600017)
+
+[Источник PastVu №2600017](https://pastvu.com/p/2600017)
+
+**1958 — Набережная**
+
+[![Набережная](https://img.pastvu.com/d/7/v/l/7vl7vqev81v9qz4yr7.jpg)](https://pastvu.com/p/2474096)
+
+[Источник PastVu №2474096](https://pastvu.com/p/2474096)
+

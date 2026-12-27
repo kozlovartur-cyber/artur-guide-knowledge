@@ -1,5 +1,7 @@
 # Рица и Рицинский маршрут: фотогалерея
 
+**Рабочая подборка:** 14 сохранённых открытых изображений и 12 архивных снимков PastVu, показанных непосредственно на странице. Оставлены разные исторические сюжеты; похожие виды и малоинформативные кадры не повторяются. Ранее сохранённые отдельные архивы служат резервом; старые количественные сведения ниже относятся к полной исходной коллекции, а не к этой сокращённой рабочей галерее.
+
 **21 сохранённых фотографий Wikimedia Commons с открытыми лицензиями.** Снимки отобраны по самостоятельным сюжетам, без личных и постановочных кадров. Здания, дорога, мосты и природные объекты показаны отдельно. Кадры разных эпох с близких точек оставлены только для наглядного сравнения изменений; Малая Рица выделена в отдельный раздел.
 
 Фотографии и их источники: [манифест с датами, авторством, лицензиями и контрольными суммами](images/commons/ritsa/manifest.json). Размеры приведены к удобному просмотру там, где исходник был большим; кадрирование и ретушь не применялись.
@@ -20,29 +22,11 @@
 
 1964. Автор: Jacques Dupakiers. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:392_-_Hotel_on_the_Ritsa_lake.jpg); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
 
-### Рица в советский период, предположительно 1960-е
-
-![Рица в советский период, предположительно 1960-е](images/commons/ritsa/171453302.jpg)
-
-1960-е годы (предположительно, по данным карточки Commons). Автор: Члены семей Семёновых и Шакуриных: Юрий Поликарпович Шакурин (1938-2000). Загружено единственной наследницей.. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:037-09_%D0%A0%D0%B8%D1%86%D0%B0_%D0%B2_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-
-### Рица и горы в сентябре 1973 года
-
-![Рица и горы в сентябре 1973 года](images/commons/ritsa/96184495.jpg)
-
-1973-09-15. Автор: Vyacheslav Argenberg / Transfer from A. S.. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A1%D0%A1%D0%A1%D0%A0%2C_1973%2C_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%A0%D0%B8%D1%86%D0%B0%2C_%D0%90%D0%B1%D1%85%D0%B0%D0%B7%D0%B8%D1%8F.jpg); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
-
 ### Большая Рица с восточной стороны в 2014 году
 
 ![Большая Рица с восточной стороны в 2014 году](images/commons/ritsa/38247137.jpg)
 
 2014-06-01 13:03. Автор: Hons084. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2014_Reliktowy_Park_Narodowy_Rica%2C_Widok_na_jezioro_Rica_od_strony_wschodniej_%2801%29.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-
-### Пляж восточного берега Рицы
-
-![Пляж восточного берега Рицы](images/commons/ritsa/38011060.jpg)
-
-2014-09-13 12:39:06. Автор: GvozdevN. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D1%86%D0%B0._%D0%9F%D0%BB%D1%8F%D0%B6_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%BC_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D1%83.JPG); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
 ### Гостиница на южном берегу в 2014 году
 
@@ -63,12 +47,6 @@
 ![Правительственная дача на Рице, внешний вид](images/commons/ritsa/106135865.jpg)
 
 2021-05-08 12:52:12. Автор: Natalia Senatorova. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%94%D0%B0%D1%87%D0%B0_%D0%98.%D0%92._%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0_%22%D0%A0%D0%B8%D1%86%D0%B0%22_01.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-
-### Правое крыло правительственной дачи
-
-![Правое крыло правительственной дачи](images/commons/ritsa/54454640.jpg)
-
-Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B5_%D0%BA%D1%80%D1%8B%D0%BB%D0%BE_%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D0%B4%D0%B0%D1%87%D0%B8_-_panoramio.jpg); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
 
 ### Катер у дачи на Рице
 
@@ -96,23 +74,11 @@ Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 2010-08. Автор: himmerka (http://himmerka.livejournal.com/). [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_%D0%B2_%D0%90%D0%B1%D1%85%D0%B0%D0%B7%D0%B8%D0%B8.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
-### Голубое озеро на фоне горной долины
-
-![Голубое озеро на фоне горной долины](images/commons/ritsa/106700679.jpg)
-
-2019-08-01 12:01:31. Автор: Ksenialiana. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blue_Lake%2C_Abkhazia.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
-
 ### Гегский водопад в 2004 году
 
 ![Гегский водопад в 2004 году](images/commons/ritsa/3374712.jpg)
 
 2004-07-04 12:13. Автор: Vyacheslav Argenberg from Rostov-on-Don, Russian Federation. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Waterfall_near_lake_Ritsa.jpg); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
-
-### Юпшара в среднем течении, скальные стены ущелья
-
-![Юпшара в среднем течении, скальные стены ущелья](images/commons/ritsa/8706060.jpg)
-
-2009-09-15. Автор: Шалин. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BF%D1%88%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9%D0%9A%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD.JPG); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
 ### Русло Юпшары в «Каменном мешке»
 
@@ -134,15 +100,11 @@ Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 2012-07-28. Автор: Sergei Kazantsev. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SmallRitsa.JPG); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 
-### Малая Рица осенью, отражение гор
 
-![Малая Рица осенью, отражение гор](images/commons/ritsa/46786210.jpg)
 
-2012-11-05 15:55:05. Автор: SKas. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Smaller_Ritsa.JPG); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+## Исторические фотографии PastVu (12 выбранных кадров)
 
-## Исторические фотографии PastVu — 23 разных кадров
-
-Выбраны самостоятельные сюжеты; фотографии загружаются прямо из публичного источника и показаны здесь, а по нажатию открывается карточка снимка. Копии сохранены для личного просмотра. [Расширенный архив и сведения об отборе](RITSA_PASTVU.md).
+Нажмите на фотографию, чтобы открыть карточку и проверить источник. Фото PastVu показываются прямо с сайта; сохранённые копии предназначены для личного просмотра. [Расширенный каталог](RITSA_PASTVU.md).
 
 ### Исторические виды
 
@@ -158,41 +120,11 @@ Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 [Источник PastVu №713157](https://pastvu.com/p/713157)
 
-**1939–1940. Озеро Рица**
-
-[![Озеро Рица](https://img.pastvu.com/d/8/4/e/84elknkif0uoyidk18.jpg)](https://pastvu.com/p/1009528)
-
-[Источник PastVu №1009528](https://pastvu.com/p/1009528)
-
-**1946–1951. Гостиница на озере Рица**
-
-[![Гостиница на озере Рица](https://img.pastvu.com/d/t/z/r/tzrltcadv3pamvjau7.jpg)](https://pastvu.com/p/1526223)
-
-[Источник PastVu №1526223](https://pastvu.com/p/1526223)
-
-**1947–1949. Вид на гору Ацетука**
-
-[![Вид на гору Ацетука](https://img.pastvu.com/d/d/s/d/dsdbjyxtets9upeaay.jpg)](https://pastvu.com/p/999227)
-
-[Источник PastVu №999227](https://pastvu.com/p/999227)
-
-**1947–1948. Гостиница Рица**
-
-[![Гостиница Рица](https://img.pastvu.com/d/l/l/h/llh8zgyqp1z78ybkzz.jpg)](https://pastvu.com/p/645109)
-
-[Источник PastVu №645109](https://pastvu.com/p/645109)
-
 **1948–1949. Госдача 5 на озере Рица**
 
 [![Госдача 5 на озере Рица](https://img.pastvu.com/d/c/2/v/c2vqwjqmcq7qvaq82l.jpg)](https://pastvu.com/p/1001394)
 
 [Источник PastVu №1001394](https://pastvu.com/p/1001394)
-
-**1948. Участок дороги вокруг озера Рица**
-
-[![Участок дороги вокруг озера Рица](https://img.pastvu.com/d/h/8/y/h8ysk4y0u06za96yq2.jpg)](https://pastvu.com/p/2602287)
-
-[Источник PastVu №2602287](https://pastvu.com/p/2602287)
 
 **1949–1950. Павильон - шашлычная**
 
@@ -224,18 +156,6 @@ Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 [Источник PastVu №2072340](https://pastvu.com/p/2072340)
 
-**1935. Река Бзыбь**
-
-[![Река Бзыбь](https://img.pastvu.com/d/l/p/j/lpjrh4roe70nci4xfs.jpg)](https://pastvu.com/p/2070408)
-
-[Источник PastVu №2070408](https://pastvu.com/p/2070408)
-
-**1938. Дорога на озеро Рица**
-
-[![Дорога на озеро Рица](https://img.pastvu.com/d/p/r/v/prvrrcq6mqyrvfo2ib.jpg)](https://pastvu.com/p/1302038)
-
-[Источник PastVu №1302038](https://pastvu.com/p/1302038)
-
 **1945–1950. Автобус с туристами у Голубого озера**
 
 [![Автобус с туристами у Голубого озера](https://img.pastvu.com/d/h/u/u/huui0va6y7d5e9sjps.jpg)](https://pastvu.com/p/840912)
@@ -248,39 +168,15 @@ Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 [Источник PastVu №329895](https://pastvu.com/p/329895)
 
-**1949. Перед тоннелем по пути на озеро Рица**
-
-[![Перед тоннелем по пути на озеро Рица](https://img.pastvu.com/d/f/w/y/fwyrwy4egfwfaxpwsz.jpg)](https://pastvu.com/p/1933572)
-
-[Источник PastVu №1933572](https://pastvu.com/p/1933572)
-
 **1952. Мост через Гегу**
 
 [![Мост через Гегу](https://img.pastvu.com/d/9/u/4/9u40mjhos72lhczhqx.jpg)](https://pastvu.com/p/2396151)
 
 [Источник PastVu №2396151](https://pastvu.com/p/2396151)
 
-**1955–1960. Мост через реку Гегу**
-
-[![Мост через реку Гегу](https://img.pastvu.com/d/4/u/q/4uq585cs0wepbjac7x.jpg)](https://pastvu.com/p/624341)
-
-[Источник PastVu №624341](https://pastvu.com/p/624341)
-
 **1963. Юпшарское ущелье**
 
 [![Юпшарское ущелье](https://img.pastvu.com/d/g/y/4/gy4lm2ynom195z0juh.jpg)](https://pastvu.com/p/2525481)
 
 [Источник PastVu №2525481](https://pastvu.com/p/2525481)
-
-**1965–1970. Шашлычная у Голубого озера**
-
-[![Шашлычная у Голубого озера](https://img.pastvu.com/d/b/0/5/b051enomtlrigb035w.jpg)](https://pastvu.com/p/458252)
-
-[Источник PastVu №458252](https://pastvu.com/p/458252)
-
-**1974–1975. Окрестности озера Рица. Гегский водопад**
-
-[![Окрестности озера Рица. Гегский водопад](https://img.pastvu.com/d/l/i/j/lijxgffaio5p0tdk25.jpg)](https://pastvu.com/p/637795)
-
-[Источник PastVu №637795](https://pastvu.com/p/637795)
 
