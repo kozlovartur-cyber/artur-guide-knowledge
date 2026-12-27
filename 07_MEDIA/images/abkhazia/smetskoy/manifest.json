@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-26",
-  "photographs": 10,
+  "checked": "2026-12-27",
+  "photographs": 9,
   "documents": 2,
   "entries": [
     {
@@ -77,21 +77,6 @@
       "height": 567,
       "sha256": "7b78829c1b2e953dd8c422dbf857bfdffcc2bc001d7eee7ac6603bec7e2444e7",
       "git_blob_sha": "e48b6e6d590ce81f09be684f17df8ddc360b12af"
-    },
-    {
-      "file": "red_1913_postcard.jpg",
-      "title": "Красный корпус «Гульрипш-2» над садом",
-      "date": "Начало XX века, после 1913",
-      "author": "Неизвестен",
-      "source": "https://abkhazworld.com/aw/Pdf/Agumaa_A_Stariy_Sukhum_2016.pdf#page=41",
-      "rights": "Дореволюционная опубликованная открытка, общественное достояние; указан источник репродукции",
-      "notes": "Агумаа, 2016, с. 80. Дубликат меньшего качества в статье РАН 2020, фото 4, не сохранён.",
-      "kind": "photograph",
-      "bytes": 87457,
-      "width": 662,
-      "height": 467,
-      "sha256": "fb48dd3f411a73f5669450b6e1f0f14de56581c0ad9cbb539473804cf3b3a617",
-      "git_blob_sha": "809935c59f15d17bd2f31be58e3297c6273f9f6a"
     },
     {
       "file": "agudzera_01.jpg",
@@ -184,5 +169,8 @@
       "git_blob_sha": "aab4b6bda4db2e725de279a74e2c664b5518d68e"
     }
   ],
-  "deduplication": "Visual comparison and exact git blob comparison with current repository; duplicate versions of red building, palm avenue and Agudzera omitted; no exact hashes matched repository. Source images retained unmodified."
+  "deduplication": "Visual comparison and exact git blob comparison with current repository; duplicate versions of red building, palm avenue and Agudzera omitted; no exact hashes matched repository. Source images retained unmodified.",
+  "pastvu_private_count": 79,
+  "pastvu_catalog": "../../../SMETSKOY_PASTVU.md",
+  "correction": "Красная цветная открытка совпадает с опубликованной в 1983 году (PastVu 995299, А. Богданов); дореволюционная датировка и свободная лицензия не подтверждены. Публичный файл исключён, копия с верной датировкой в личной коллекции."
 }
