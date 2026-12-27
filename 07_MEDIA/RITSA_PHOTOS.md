@@ -140,42 +140,147 @@ Taken on 7 October 2011. Автор: karel291. [Источник: Wikimedia Com
 
 2012-11-05 15:55:05. Автор: SKas. [Источник: Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Smaller_Ritsa.JPG); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
 
-## Архивные фотографии PastVu — ссылки на первоисточник
+## Исторические фотографии PastVu — 23 разных кадров
 
-Особенно интересные дореволюционные и советские виды. Эти карточки визуально просмотрены, но не включены в счётчик размещённых здесь фотографий. Оригиналы PastVu предназначены для личного некоммерческого архива ([правила §1.15–1.16](https://docs.pastvu.com/en/rules)); в публичной энциклопедии приведены ссылки, а не переопубликованные файлы.
+Выбраны самостоятельные сюжеты; фотографии загружаются прямо из публичного источника и показаны здесь, а по нажатию открывается карточка снимка. Копии сохранены для личного просмотра. [Расширенный архив и сведения об отборе](RITSA_PASTVU.md).
 
-- [1910–1917. Прогулка по озеру "Рице"](https://pastvu.com/p/1016938)
-- [1938–1939. Озеро Рица](https://pastvu.com/p/713157)
-- [1939–1940. Озеро Рица](https://pastvu.com/p/1009528)
-- [1945–1949. Дорога на Авадхару](https://pastvu.com/p/1526220)
-- [1946–1951. Гостиница на озере Рица](https://pastvu.com/p/1526223)
-- [1947–1949. Вид на гору Ацетука](https://pastvu.com/p/999227)
-- [1947–1948. Гостиница Рица](https://pastvu.com/p/645109)
-- [1948–1949. Госдача 5 на озере Рица](https://pastvu.com/p/1001394)
-- [1948–1958. Рица  гостиница и ресторан](https://pastvu.com/p/287353)
-- [1948. Участок дороги вокруг озера Рица](https://pastvu.com/p/2602287)
-- [1949–1950. Павильон - шашлычная](https://pastvu.com/p/643433)
-- [1950–1965. Автобусная стоянка у озера](https://pastvu.com/p/1514940)
-- [1954–1961. Памятник Ленину и Сталину на озере Рица](https://pastvu.com/p/1057255)
-- [1956. Гостиница и ресторан на озере Рица](https://pastvu.com/p/2462369)
-- [1964–1970. Стоянка автобусов у озера](https://pastvu.com/p/1514945)
-- [1971. Озеро Рица](https://pastvu.com/p/1189777)
-- [1935. На дороге к Рице](https://pastvu.com/p/2072340)
-- [1935. Река Бзыбь](https://pastvu.com/p/2070408)
-- [1938. "Голубое озеро"  по дороге в Рицу](https://pastvu.com/p/1302039)
-- [1938. Дорога на озеро Рица](https://pastvu.com/p/1302038)
-- [1945–1950. Автобус с туристами у Голубого озера](https://pastvu.com/p/840912)
-- [1945–1946. Голубое озеро](https://pastvu.com/p/329895)
-- [1946–1949. У Голубого озера](https://pastvu.com/p/1526228)
-- [1949. Перед тоннелем по пути на озеро Рица](https://pastvu.com/p/1933572)
-- [1952. Мост через Гегу](https://pastvu.com/p/2396151)
-- [1955–1960. Мост через реку Гегу](https://pastvu.com/p/624341)
-- [1959. Дорога на озеро Рица](https://pastvu.com/p/1016214)
-- [1963. Юпшарское ущелье](https://pastvu.com/p/2525481)
-- [1965–1970. Шашлычная у Голубого озера](https://pastvu.com/p/458252)
-- [1967. Юпшарское ущелье](https://pastvu.com/p/409973)
-- [1972–1976. Шашлычная  на Голубом озере](https://pastvu.com/p/1343041)
-- [1974–1975. Окрестности озера Рица. Гегский водопад](https://pastvu.com/p/637795)
-- [1979–1980. Гегский водопад](https://pastvu.com/p/967339)
+### Исторические виды
 
-Отобрано для предварительной визуальной проверки 378 карточек из 1005 уникальных записей в двух поисковых областях PastVu (озеро и часть подъездного маршрута). Остальные 627 карточек ещё не просмотрены визуально; полный архив всех карточек не заявляется.
+**1910–1917. Прогулка по озеру "Рице"**
+
+[![Прогулка по озеру "Рице"](https://img.pastvu.com/d/z/v/z/zvzc89l4xqxbexbyas.jpg)](https://pastvu.com/p/1016938)
+
+[Источник PastVu №1016938](https://pastvu.com/p/1016938)
+
+**1938–1939. Озеро Рица**
+
+[![Озеро Рица](https://img.pastvu.com/d/w/z/m/wzmq383tfnmlbhgvv1.jpg)](https://pastvu.com/p/713157)
+
+[Источник PastVu №713157](https://pastvu.com/p/713157)
+
+**1939–1940. Озеро Рица**
+
+[![Озеро Рица](https://img.pastvu.com/d/8/4/e/84elknkif0uoyidk18.jpg)](https://pastvu.com/p/1009528)
+
+[Источник PastVu №1009528](https://pastvu.com/p/1009528)
+
+**1946–1951. Гостиница на озере Рица**
+
+[![Гостиница на озере Рица](https://img.pastvu.com/d/t/z/r/tzrltcadv3pamvjau7.jpg)](https://pastvu.com/p/1526223)
+
+[Источник PastVu №1526223](https://pastvu.com/p/1526223)
+
+**1947–1949. Вид на гору Ацетука**
+
+[![Вид на гору Ацетука](https://img.pastvu.com/d/d/s/d/dsdbjyxtets9upeaay.jpg)](https://pastvu.com/p/999227)
+
+[Источник PastVu №999227](https://pastvu.com/p/999227)
+
+**1947–1948. Гостиница Рица**
+
+[![Гостиница Рица](https://img.pastvu.com/d/l/l/h/llh8zgyqp1z78ybkzz.jpg)](https://pastvu.com/p/645109)
+
+[Источник PastVu №645109](https://pastvu.com/p/645109)
+
+**1948–1949. Госдача 5 на озере Рица**
+
+[![Госдача 5 на озере Рица](https://img.pastvu.com/d/c/2/v/c2vqwjqmcq7qvaq82l.jpg)](https://pastvu.com/p/1001394)
+
+[Источник PastVu №1001394](https://pastvu.com/p/1001394)
+
+**1948. Участок дороги вокруг озера Рица**
+
+[![Участок дороги вокруг озера Рица](https://img.pastvu.com/d/h/8/y/h8ysk4y0u06za96yq2.jpg)](https://pastvu.com/p/2602287)
+
+[Источник PastVu №2602287](https://pastvu.com/p/2602287)
+
+**1949–1950. Павильон - шашлычная**
+
+[![Павильон - шашлычная](https://img.pastvu.com/d/d/w/g/dwglhd3bro0y8c32uz.jpg)](https://pastvu.com/p/643433)
+
+[Источник PastVu №643433](https://pastvu.com/p/643433)
+
+**1950–1965. Автобусная стоянка у озера**
+
+[![Автобусная стоянка у озера](https://img.pastvu.com/d/s/z/h/szhgbee8egxhdeqcsm.jpg)](https://pastvu.com/p/1514940)
+
+[Источник PastVu №1514940](https://pastvu.com/p/1514940)
+
+**1954–1961. Памятник Ленину и Сталину на озере Рица**
+
+[![Памятник Ленину и Сталину на озере Рица](https://img.pastvu.com/d/e/1/u/e1um7ebu8vh8xq7ir2.jpg)](https://pastvu.com/p/1057255)
+
+[Источник PastVu №1057255](https://pastvu.com/p/1057255)
+
+**1956. Гостиница и ресторан на озере Рица**
+
+[![Гостиница и ресторан на озере Рица](https://img.pastvu.com/d/n/f/x/nfx5lijuddemegy4d3.jpg)](https://pastvu.com/p/2462369)
+
+[Источник PastVu №2462369](https://pastvu.com/p/2462369)
+
+**1935. На дороге к Рице**
+
+[![На дороге к Рице](https://img.pastvu.com/d/o/1/2/o12fl6wbs1ayn1fvbc.jpg)](https://pastvu.com/p/2072340)
+
+[Источник PastVu №2072340](https://pastvu.com/p/2072340)
+
+**1935. Река Бзыбь**
+
+[![Река Бзыбь](https://img.pastvu.com/d/l/p/j/lpjrh4roe70nci4xfs.jpg)](https://pastvu.com/p/2070408)
+
+[Источник PastVu №2070408](https://pastvu.com/p/2070408)
+
+**1938. Дорога на озеро Рица**
+
+[![Дорога на озеро Рица](https://img.pastvu.com/d/p/r/v/prvrrcq6mqyrvfo2ib.jpg)](https://pastvu.com/p/1302038)
+
+[Источник PastVu №1302038](https://pastvu.com/p/1302038)
+
+**1945–1950. Автобус с туристами у Голубого озера**
+
+[![Автобус с туристами у Голубого озера](https://img.pastvu.com/d/h/u/u/huui0va6y7d5e9sjps.jpg)](https://pastvu.com/p/840912)
+
+[Источник PastVu №840912](https://pastvu.com/p/840912)
+
+**1945–1946. Голубое озеро**
+
+[![Голубое озеро](https://img.pastvu.com/d/5/8/e/58ezritb2h0ray3c33.jpeg)](https://pastvu.com/p/329895)
+
+[Источник PastVu №329895](https://pastvu.com/p/329895)
+
+**1949. Перед тоннелем по пути на озеро Рица**
+
+[![Перед тоннелем по пути на озеро Рица](https://img.pastvu.com/d/f/w/y/fwyrwy4egfwfaxpwsz.jpg)](https://pastvu.com/p/1933572)
+
+[Источник PastVu №1933572](https://pastvu.com/p/1933572)
+
+**1952. Мост через Гегу**
+
+[![Мост через Гегу](https://img.pastvu.com/d/9/u/4/9u40mjhos72lhczhqx.jpg)](https://pastvu.com/p/2396151)
+
+[Источник PastVu №2396151](https://pastvu.com/p/2396151)
+
+**1955–1960. Мост через реку Гегу**
+
+[![Мост через реку Гегу](https://img.pastvu.com/d/4/u/q/4uq585cs0wepbjac7x.jpg)](https://pastvu.com/p/624341)
+
+[Источник PastVu №624341](https://pastvu.com/p/624341)
+
+**1963. Юпшарское ущелье**
+
+[![Юпшарское ущелье](https://img.pastvu.com/d/g/y/4/gy4lm2ynom195z0juh.jpg)](https://pastvu.com/p/2525481)
+
+[Источник PastVu №2525481](https://pastvu.com/p/2525481)
+
+**1965–1970. Шашлычная у Голубого озера**
+
+[![Шашлычная у Голубого озера](https://img.pastvu.com/d/b/0/5/b051enomtlrigb035w.jpg)](https://pastvu.com/p/458252)
+
+[Источник PastVu №458252](https://pastvu.com/p/458252)
+
+**1974–1975. Окрестности озера Рица. Гегский водопад**
+
+[![Окрестности озера Рица. Гегский водопад](https://img.pastvu.com/d/l/i/j/lijxgffaio5p0tdk25.jpg)](https://pastvu.com/p/637795)
+
+[Источник PastVu №637795](https://pastvu.com/p/637795)
+
