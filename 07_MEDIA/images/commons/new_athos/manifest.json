@@ -583,5 +583,29 @@
     "sha256": "45605915546a0112f28f70c701270e8eebc7a152ecc2953a4839f3a0c8fe80b6",
     "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Abkhazia_Christian_monuments_1899_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "photo": false
+  },
+  {
+    "file": "dubois_anakopia_1833.jpg",
+    "title": "Анакопия и Псырцха, рисунок 1833 года",
+    "date": "1833 (рисунок)",
+    "author": "Фредерик Дюбуа де Монпере",
+    "license": "Public domain (оригинальная гравюра)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "А. В. Аргун, Новый Афон и окрестности, 2013, с.20; гравюра с рисунка Дюбуа де Монпере; https://abkhazinform.com/component/k2/itemlist/date/2015/6/25",
+    "resize": "Извлечение иллюстрации со страницы книги с сохранением подписи; без ретуши",
+    "sha256": "f4378ea99a13f7b483df41647f62975c631eecc1d49defdcf76b31c9b314ffe5",
+    "photo": false
+  },
+  {
+    "file": "lithograph_1901.jpg",
+    "title": "Хромолитография Ново-Афонского монастыря",
+    "date": "1901",
+    "author": "Хромолитография Е. И. Фесенко, Одесса; художник не указан",
+    "license": "Public domain (оригинальная иллюстрация)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "И. Н. Ново-Афонский Симоно-Кананитский монастырь, Одесса, 1901, лист перед с.1; электронная копия РГБ, PDF стр.7",
+    "resize": "JPEG с печатного листа без ретуши",
+    "sha256": "6512b194c327bb91361a5317b91add725068c0f6aa5e1a4d0393a915c6ab6e1c",
+    "photo": false
   }
 ]
