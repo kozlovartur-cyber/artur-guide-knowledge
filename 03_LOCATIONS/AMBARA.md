@@ -26,6 +26,20 @@
 
 [Мюссера](MUSSERA_LIANOZOV.md) · [Пицунда](PITSUNDA.md) · [Цандрипшская базилика](TSANDRIPSH_BASILICA.md).
 
+## Исторические изображения Амбары
+
+**Руины храма Амбара, 1899 год**
+
+[![Руины храма Амбара, 1899 год](../07_MEDIA/images/commons/mussera/ambara_1899.jpg)](https://commons.wikimedia.org/wiki/File:Ambara_church_ruins_in_Abkhazia,_1899.jpg)
+
+Неизвестный автор; общественное достояние по карточке Commons. Копия уменьшена для просмотра, без кадрирования. — [источник](https://commons.wikimedia.org/wiki/File:Ambara_church_ruins_in_Abkhazia,_1899.jpg).
+
+**1972. Художественное изображение средневекового храма Амбара (не фотография)**
+
+[![1972. Художественное изображение средневекового храма Амбара (не фотография)](https://img.pastvu.com/d/a/8/w/a8w7isuk5kp5mo076n.jpg)](https://pastvu.com/p/1718102)
+
+PastVu, датировка карточки — [источник](https://pastvu.com/p/1718102).
+
 ## Источники
 1. Саканиа С.М. *История распространения христианства в Абхазии по материалам церковной археологии IV–XII вв.* Сухум, 2024, [с. 54–57](https://akademra.org/wp-content/uploads/2024/07/dissertacija-sakania-c-m.pdf#page=56) — форма, измерения, историография, малый храм.
 2. Материалы конференции *Геоархеология и археологическая минералогия–2022*, [статья Требелевой и коллег, с. 15–16](https://meetings.chelscience.ru/wp-content/uploads/sites/10/2022/10/%D0%A2%D1%80%D0%B5%D0%B1%D0%B5%D0%BB%D0%B5%D0%B2%D0%B0.pdf#page=2) — гипотеза лагуны и второго храма; проверен текст фрагмента.

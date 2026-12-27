@@ -43,3 +43,24 @@
 3. G. Rajović, S. N. Bratanovskii. «To the Issue of Electrification of the Caucasus at the beginning of the XX century», *Bylye Gody*, 2022, 17(4), 2001–2009, [табл. 3, с. 2005](https://bg.cherkasgu.press/journals_n/1669901277.pdf#page=5), DOI 10.13187/bg.2022.4.2001.
 4. [«Сухумское общество „Электричество“», репортаж 2021 года](https://ekhokavkaza.rferl.org/a/31094405.html) — интервью руководителя СУЭС; [«Раритетная ГЭС», 17.02.2010](https://ekhokavkaza.rferl.org/a/1959984.html) — рассказ работников.
 5. [Материалы контрольной проверки «Черноморэнерго», 2019](https://abkhazinform.com/dokumenty/item/9215-materialy-kontrolnoj-proverki-chernomorenergo), раздел «Баслат ГЭС»; [Бюллетень Верховного суда Республики Абхазия, № 1, 2024, с. 83–84](https://mail7.vs-ra.org/images/PDF/Bul_2024_1.pdf#page=84) — ретроспективные сведения, без утверждения о текущих правах.
+
+## Фотографии станции и истории электрификации Сухума
+
+**Историческое здание Беслетской ГЭС на реке Басла, фотопубликация 2022 года**
+
+[![Каменное здание ГЭС](https://nunataka.ru/wp-content/uploads/2022/04/besletskaya-gidroelektrostanciya-4.jpg)](https://nunataka.ru/besletskaya-ges/)
+
+Агентство «Нунатак», источник изображения — [источник](https://nunataka.ru/besletskaya-ges/).
+
+**Плотина Беслетской ГЭС, вид с нижней стороны, фотопубликация 2022 года**
+
+[![Плотина Беслетской ГЭС](https://nunataka.ru/wp-content/uploads/2022/04/besletskaya-gidroelektrostanciya-6.jpg)](https://nunataka.ru/besletskaya-ges/)
+
+Агентство «Нунатак», источник изображения — [источник](https://nunataka.ru/besletskaya-ges/).
+
+**1945. Жилой дом работников Сухумской гидроэлектростанции (не здание самой ГЭС)**
+
+[![1945. Жилой дом работников Сухумской гидроэлектростанции (не здание самой ГЭС)](https://img.pastvu.com/d/z/6/2/z62tky8dqy6xftpzdp.jpg)](https://pastvu.com/p/1526224)
+
+PastVu, датировка карточки — [источник](https://pastvu.com/p/1526224).
+

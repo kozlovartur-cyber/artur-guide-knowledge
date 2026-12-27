@@ -36,6 +36,16 @@
 
 [Античная Пицунда и собор](PITSUNDA.md) · [Мюссерские госдачи](MUSSERA_STATE_DACHAS.md).
 
+## Фотография резиденции
+
+**2007. Здание, обозначенное в источнике как бывшая госдача Хрущёва (объект №9)**
+
+[![2007. Здание, обозначенное в источнике как бывшая госдача Хрущёва (объект №9)](../07_MEDIA/images/commons/pitsunda/khrushchev_dacha_2007.jpg)](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhazia,_Pitsunda,_Picunda_-_Object_No._9_(State_dacha)_(Pitzunda)_WMID3580323.jpg)
+
+Oxygenium; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Копия уменьшена для просмотра, без кадрирования. — [источник](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhazia,_Pitsunda,_Picunda_-_Object_No._9_(State_dacha)_(Pitzunda)_WMID3580323.jpg).
+
+Номер объекта взят из карточки изображения; соответствие исторических номеров современным постройкам требует документального подтверждения.
+
 ## Источники
 1. [Заявление Н. С. Хрущёва, 14.10.1964](https://docs.historyrussia.org/ru/nodes/487215-zayavlenie-n-s-hruscheva-v-tsk-kpss-ob-osvobozhdenii-ot-zanimaemyh-dolzhnostey-14-oktyabrya-1964-g), РГАНИ. Ф.2. Оп.1. Д.749. Л.103–104. Проверена карточка документа.
 2. *Исторический архив*, 1993, № 1, с. 3–4, [PDF](https://imwerden.de/pdf/istorichesky_arkhiv_1993_1__ocr.pdf#page=4), документальная публикация по АПРФ, составители Мельчин, Сигачев, Степанов. Проверен фрагмент введения.

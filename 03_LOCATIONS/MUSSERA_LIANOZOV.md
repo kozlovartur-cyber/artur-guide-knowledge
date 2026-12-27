@@ -26,6 +26,22 @@
 
 [Маршрут Пицунда — Мюссера — Алахадзы](../04_ROUTES/PITSUNDA_MUSSERA_ALAKHADZY.md) · [Амбара](AMBARA.md) · [госдачи](MUSSERA_STATE_DACHAS.md).
 
+## Фотографии дореволюционного курорта и его наследия
+
+**Колоннада дореволюционной постройки, современный вид**
+
+[![Сохранившаяся колоннада](https://img-fotki.yandex.ru/get/4914/55228259.d/0_72b07_867c79f5_orig.jpg)](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/mramornoe_nasledie_rybnogo_korolja/2-1-0-91)
+
+«Записки Гагроведа», снимок из публикации 2011 года с последующими дополнениями — [источник](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/mramornoe_nasledie_rybnogo_korolja/2-1-0-91).
+
+**Старинный вид Мюссеры: дома на берегу и застройка на склоне**
+
+[![Мюссера на дореволюционном снимке](https://img-fotki.yandex.ru/get/940967/55228259.4e/0_10d510_446aac60_orig.jpg)](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/mramornoe_nasledie_rybnogo_korolja/2-1-0-91)
+
+«Записки Гагроведа», репродукция исторического изображения; точная дата и атрибуция отдельных построек не установлены — [источник](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/mramornoe_nasledie_rybnogo_korolja/2-1-0-91).
+
+Название здания с колоннадой остаётся предметом исследования: его нельзя безусловно подписывать как личный особняк Лианозова.
+
 ## Источники
 1. «Записки Гагроведа». [Мраморное наследие «нефтяного короля»](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/mramornoe_nasledie_rybnogo_korolja/2-1-0-91), 2011, доп. 2018, 2026 — транскрипции объявлений, открыток, путеводителя, биографическая реконструкция и гипотеза гостиницы. Проверено 23.12.2026.
 2. Мачавариани К. Д. *Описательный путеводитель по городу Сухуму и Сухумскому округу*, 1913, [НЭБ](https://rusneb.ru/catalog/000199_000009_002713526/) — каталог проверен, фрагмент о моторной лодке прочитан в транскрипции Гаграведа, оригинальная страница не сверена.
