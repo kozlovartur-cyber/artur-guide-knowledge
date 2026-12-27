@@ -92,6 +92,8 @@
 
 2012-05-28. Автор: Bearcub. [Карточка источника](https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Akhali_Atoni_-_%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_WMID3204340.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Уменьшенная копия.
 
+## Водопад, ГЭС, станция Псырцха
+
 ### Монастырский водопад
 
 ![Монастырский водопад](images/commons/new_athos/commons_158605045.jpg)
@@ -109,6 +111,14 @@
 ![Павильон Псырцха со стороны железнодорожной платформы до восстановления](images/commons/new_athos/commons_4548861.jpg)
 
 публикация 2008 (дата съёмки не указана). Автор: Yufereff. [Карточка источника](https://commons.wikimedia.org/wiki/File:Psyrtskha_platform.JPG); [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). Уменьшенная копия.
+
+### Скульптура на скале около храма Симона Кананита
+
+![Каменная женская фигура около храма Симона Кананита](images/commons/new_athos/commons_53175994.jpg)
+
+Современное скульптурное произведение у водопада, а не дореволюционная роспись «Страшный Суд» монаха Савина. 30.07.2010; Наталья Филатова. [Карточка источника](https://commons.wikimedia.org/?curid=53175994); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). Уменьшенная копия. [Общий вид скальной стены культурного центра, фотограф Нина Благова](https://rutraveller.ru/album/840555?page=2). Не установлено, что все фигуры на стене изображают святых или воинов.
+
+## Вокзал и парк
 
 ### Главный железнодорожный вокзал Новый Афон (не Псырцха)
 
@@ -147,6 +157,8 @@
 ![Электропоезд Эп-563 на станции «Зал Апсны»](images/commons/new_athos/commons_37638941.jpg)
 
 2014-10-30. Автор: Сергей Болашенко. [Карточка источника](https://commons.wikimedia.org/wiki/File:Ep-563.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Уменьшенная копия.
+
+## Отдельный исторический план
 
 ### План Ново-Афонского Симоно-Кананитского монастыря из книги архимандрита Леонида
 
