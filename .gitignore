@@ -36,3 +36,6 @@ venv/
 .local/
 .tmp/
 exports/
+
+# Local mobile derivatives (never commit)
+/build/
