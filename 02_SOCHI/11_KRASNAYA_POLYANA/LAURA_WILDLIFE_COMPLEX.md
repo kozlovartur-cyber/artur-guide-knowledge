@@ -5,7 +5,7 @@ district:
 era: []
 category:
 - Красная Поляна
-- Достопримечательности
+- Природа
 coords: null
 routes:
 - krasnaya_polyana_rosa_khutor

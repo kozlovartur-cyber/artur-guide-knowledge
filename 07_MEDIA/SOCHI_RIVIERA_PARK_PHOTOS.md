@@ -118,13 +118,13 @@
 
 ### Воссозданная дача · 2017 (не подлинное здание конца XIX века)
 
-![Новое здание дачи Хлудова. 2017 год.jpg](images/sochi/riviera_park/riviera_khludov_reconstruction_2017.jpg)
+![Воссозданная дача Хлудова в парке «Ривьера», 2017 год](images/sochi/riviera_park/riviera_khludov_reconstruction_2017.jpg)
 
 Воссозданная дача в 2017 году, не подлинное здание конца XIX века. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B4%D0%B0%D1%87%D0%B8_%D0%A5%D0%BB%D1%83%D0%B4%D0%BE%D0%B2%D0%B0._2017_%D0%B3%D0%BE%D0%B4.jpg) · 4640×3280 · Автор: Carbonkidka · CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/ ; оригинал без изменения; права на изображённые объекты при публичной публикации проверить отдельно.
 
 ### Часы-ракушка у входа · 22.07.2010
 
-![Часы у входа в парк "Ривьера" - panoramio.jpg](images/sochi/riviera_park/riviera_shell_clock_2010.jpg)
+![Часы-ракушка у входа в парк «Ривьера», 2010 год](images/sochi/riviera_park/riviera_shell_clock_2010.jpg)
 
 Часы-ракушка у входа, узнаваемая современная деталь; снимок от 22.07.2010. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D1%81%D1%8B_%D1%83_%D0%B2%D1%85%D0%BE%D0%B4%D0%B0_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA_%22%D0%A0%D0%B8%D0%B2%D1%8C%D0%B5%D1%80%D0%B0%22_-_panoramio.jpg) · 3264×2448 · Автор: [Olya Usovaツ] · CC BY 3.0; https://creativecommons.org/licenses/by/3.0/ ; оригинал без изменения; права на изображённые объекты при публичной публикации проверить отдельно.
 

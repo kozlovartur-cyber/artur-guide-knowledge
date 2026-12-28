@@ -34,43 +34,43 @@
 
 ### Вид с 14-го этажа «Жемчужины»: боковая колоннада, крыша, окружающая застройка.
 
-![Zimny theater, Sochi View Front.jpg](images/sochi/winter_theatre/winter_view_hotel_2018.jpg)
+![Зимний театр с высоты гостиницы «Жемчужина»: боковая колоннада и крыша](images/sochi/winter_theatre/winter_view_hotel_2018.jpg)
 
 Вид с 14-го этажа «Жемчужины»: боковая колоннада, крыша, окружающая застройка. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:Zimny_theater%2C_Sochi_View_Front.jpg) · 4000×3000 · Автор: Niklitov · CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; оригинал без изменения. 
 
 ### Аэрофотопанорама: здание и Театральная площадь
 
-![Аэрофотоснимок Зимнего театра 04.jpg](images/sochi/winter_theatre/winter_aerial_2018.jpg)
+![Зимний театр и Театральная площадь: вид сверху](images/sochi/winter_theatre/winter_aerial_2018.jpg)
 
 Аэрофотопанорама: здание и Театральная площадь. В описании дата съёмки 11.05.2018, поле Date 23.09.2018. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%90%D1%8D%D1%80%D0%BE%D1%84%D0%BE%D1%82%D0%BE%D1%81%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA_%D0%97%D0%B8%D0%BC%D0%BD%D0%B5%D0%B3%D0%BE_%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0_04.jpg) · 4384×3288 · Автор: Евгений Лодянов · CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; оригинал без изменения. 
 
 ### Вид из колоннады на вечернее небо.
 
-![Здание зимнего театра - 03.JPG](images/sochi/winter_theatre/winter_portico_2014.jpg)
+![Вид из колоннады Зимнего театра на вечернее небо](images/sochi/winter_theatre/winter_portico_2014.jpg)
 
 Вид из колоннады на вечернее небо. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B8%D0%BC%D0%BD%D0%B5%D0%B3%D0%BE_%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0_-_03.JPG) · 831×1133 · Автор: Zenchikova · CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/ ; оригинал без изменения. 
 
 ### Детали коринфских капителей и карниза.
 
-![Здание зимнего театра - 05.JPG](images/sochi/winter_theatre/winter_capitals_2014.jpg)
+![Коринфские капители и карниз Зимнего театра](images/sochi/winter_theatre/winter_capitals_2014.jpg)
 
 Детали коринфских капителей и карниза. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B8%D0%BC%D0%BD%D0%B5%D0%B3%D0%BE_%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B0_-_05.JPG) · 827×1120 · Автор: Zenchikova · CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/ ; оригинал без изменения. 
 
 ### Женская фигура на фронтоне, крупный план.
 
-![Зимний театр Сочи Скульптура на крыше 2018 год (фото 1).jpg](images/sochi/winter_theatre/winter_sculpture_1_2018.jpg)
+![Женская фигура на фронтоне Зимнего театра: крупный план](images/sochi/winter_theatre/winter_sculpture_1_2018.jpg)
 
 Женская фигура на фронтоне, крупный план. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%A1%D0%BE%D1%87%D0%B8_%D0%A1%D0%BA%D1%83%D0%BB%D1%8C%D0%BF%D1%82%D1%83%D1%80%D0%B0_%D0%BD%D0%B0_%D0%BA%D1%80%D1%8B%D1%88%D0%B5_2018_%D0%B3%D0%BE%D0%B4_(%D1%84%D0%BE%D1%82%D0%BE_1).jpg) · 3264×5252 · Автор: Aleksandra057 · CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; оригинал без изменения. Поле Date Commons содержит ошибочную дату 30.11.1899; название и EXIF подтверждают 2018 (EXIF 23.09.2018). Отдельно проверять права на изображённое произведение перед публичным использованием.
 
 ### Аллегория с изображением головы (ваятельное искусство), крупный план.
 
-![Зимний театр Сочи Скульптура на крыше 2018 год (фото 3).jpg](images/sochi/winter_theatre/winter_sculpture_3_2018.jpg)
+![Аллегория скульптуры на фронтоне Зимнего театра](images/sochi/winter_theatre/winter_sculpture_3_2018.jpg)
 
 Аллегория с изображением головы (ваятельное искусство), крупный план. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%A1%D0%BE%D1%87%D0%B8_%D0%A1%D0%BA%D1%83%D0%BB%D1%8C%D0%BF%D1%82%D1%83%D1%80%D0%B0_%D0%BD%D0%B0_%D0%BA%D1%80%D1%8B%D1%88%D0%B5_2018_%D0%B3%D0%BE%D0%B4_(%D1%84%D0%BE%D1%82%D0%BE_3).jpg) · 3012×4792 · Автор: Aleksandra057 · CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; оригинал без изменения. Поле Date Commons содержит ошибочную дату 30.11.1899; название и EXIF подтверждают 2018 (EXIF 23.09.2018). Отдельно проверять права на изображённое произведение перед публичным использованием.
 
 ### Аллегория с чертёжными инструментами/геометрическими деталями (зодчество), крупный план.
 
-![Зимний театр Сочи Скульптура на крыше 2018 год (фото 5).jpg](images/sochi/winter_theatre/winter_sculpture_5_2018.jpg)
+![Аллегория архитектуры с чертёжными инструментами на фронтоне Зимнего театра](images/sochi/winter_theatre/winter_sculpture_5_2018.jpg)
 
 Аллегория с чертёжными инструментами/геометрическими деталями (зодчество), крупный план. [Паспорт оригинала](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%A1%D0%BE%D1%87%D0%B8_%D0%A1%D0%BA%D1%83%D0%BB%D1%8C%D0%BF%D1%82%D1%83%D1%80%D0%B0_%D0%BD%D0%B0_%D0%BA%D1%80%D1%8B%D1%88%D0%B5_2018_%D0%B3%D0%BE%D0%B4_(%D1%84%D0%BE%D1%82%D0%BE_5).jpg) · 3756×5009 · Автор: Aleksandra057 · CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; оригинал без изменения. Поле Date Commons содержит ошибочную дату 30.11.1899; название и EXIF подтверждают 2018 (EXIF 23.09.2018). Отдельно проверять права на изображённое произведение перед публичным использованием.
 

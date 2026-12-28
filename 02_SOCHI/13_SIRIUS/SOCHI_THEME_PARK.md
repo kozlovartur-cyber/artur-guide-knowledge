@@ -5,7 +5,8 @@ era:
 - Современность
 category:
 - Сириус
-- Достопримечательности
+- Фольклор
+- Архитектура
 coords: null
 routes:
 - sirius_olympic_park

@@ -5,7 +5,6 @@ era:
 - Современность
 category:
 - Природа
-- Достопримечательности
 coords: null
 routes:
 - sochi_city_matsesta

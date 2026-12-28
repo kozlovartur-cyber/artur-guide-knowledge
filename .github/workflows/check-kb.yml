@@ -21,7 +21,13 @@ jobs:
             **/*.md
             **/*.json
             /scripts/check_kb.py
-      - name: Check links, images, navigation, sources and file sizes
+            /scripts/requirements.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: python3 -m pip install -r scripts/requirements.txt
+      - name: Check links, images, navigation, sources, metadata and file sizes
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
           GITHUB_TOKEN: ${{ github.token }}
