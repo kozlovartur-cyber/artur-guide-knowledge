@@ -1,3 +1,19 @@
+---
+region: Абхазия
+district:
+- Гагрский район
+- Гудаутский район
+era: []
+category:
+- Природа
+- Парки и сады
+coords: null
+routes:
+- pitsunda_mussera_alakhadzy
+updated: '2026-12-26'
+status: working
+---
+
 # Пицундо-Мюссерский заповедник: сосновые рощи и колхидские леса
 
 [Исторические и современные фотографии](../07_MEDIA/PITSUNDA_PHOTOS.md#озеро-инкит-роща-и-берег).

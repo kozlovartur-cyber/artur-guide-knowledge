@@ -1,3 +1,18 @@
+---
+region: Абхазия
+district: []
+era: []
+category:
+- Природа
+- Озёра
+coords: null
+routes:
+- gagra_ritsa
+- golden_ring
+updated: '2026-12-28'
+status: working
+---
+
 # Голубое озеро (Цхына): маленькое окно в подземную Арабику
 
 [Исторические и современные фотографии](../07_MEDIA/RITSA_PHOTOS.md#голубое-озеро-под-известняковым-обрывом).

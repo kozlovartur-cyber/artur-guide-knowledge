@@ -1,3 +1,21 @@
+---
+region: Абхазия
+district:
+- Гудаутский район
+era:
+- Средневековье
+category:
+- История
+- Архитектура
+- Храмы
+coords: null
+routes:
+- new_athos_mussera
+- pitsunda_mussera_alakhadzy
+updated: '2026-12-27'
+status: working
+---
+
 # Амбара (Мюссера): три церкви под одной крышей
 
 ## Фотографии храма Амбара

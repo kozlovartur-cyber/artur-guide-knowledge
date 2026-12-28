@@ -1,3 +1,22 @@
+---
+region: Абхазия
+district:
+- Гагрский район
+era:
+- Средневековье
+category:
+- История
+- Архитектура
+- Храмы
+coords:
+  lat: 43.37935
+  lon: 40.07094
+  point: Памятник, приблизительно (каталог Соборы.ру)
+routes: []
+updated: '2026-12-26'
+status: working
+---
+
 # Цандрипшский храм (Цандрыпшская, Гантиадская базилика)
 
 [![Общий вид, 2007](../07_MEDIA/images/commons/tsandripsh/alaexis_2007.jpg)](../07_MEDIA/TSANDRIPSH_BASILICA_PHOTOS.md)

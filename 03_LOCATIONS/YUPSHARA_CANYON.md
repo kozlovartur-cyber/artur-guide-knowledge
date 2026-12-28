@@ -1,3 +1,18 @@
+---
+region: Абхазия
+district:
+- Гудаутский район
+era: []
+category:
+- Природа
+coords: null
+routes:
+- gagra_ritsa
+- golden_ring
+updated: '2026-12-28'
+status: working
+---
+
 # Юпшарский каньон и Юпшарские ворота
 
 [Исторические и современные фотографии](../07_MEDIA/RITSA_PHOTOS.md#главные-природные-достопримечательности).

@@ -1,3 +1,19 @@
+---
+region: Абхазия
+district:
+- Гагрский район
+era:
+- Античность
+- Средневековье
+category:
+- История
+coords: null
+routes:
+- pitsunda_mussera_alakhadzy
+updated: '2026-12-28'
+status: working
+---
+
 # Пицунда и древний Питиунт
 
 [Исторические и современные фотографии](../07_MEDIA/PITSUNDA_PHOTOS.md).

@@ -1,3 +1,19 @@
+---
+region: Сочи
+district:
+- Центральный район
+era:
+- Советский период
+category:
+- История
+- Архитектура
+coords: null
+routes:
+- sochi_city_matsesta
+updated: '2026-12-28'
+status: working
+---
+
 # Зелёный театр парка «Ривьера»: летняя эстрада в саду
 
 Ул. Егорова, 1, [парк «Ривьера»](../09_RUSSIAN_EMPIRE/RIVIERA_PARK.md), возле розария.

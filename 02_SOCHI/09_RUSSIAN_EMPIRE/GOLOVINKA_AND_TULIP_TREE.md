@@ -1,3 +1,18 @@
+---
+region: Сочи
+district:
+- Лазаревский район
+era:
+- Российская империя
+category:
+- История
+coords: null
+routes:
+- sochi_city_matsesta
+updated: '2026-12-26'
+status: working
+---
+
 # Головинка: долина Шахе, Головинское укрепление и тюльпановое дерево
 
 Лазаревский район, устье Шахе. Тюльпановое дерево находится по адресу ул. Линейная, 9, согласно [паспорту памятника природы](https://www.uooptkk.ru/tyulpannoe-derevo-posazhennoe-n-n-raevskim).

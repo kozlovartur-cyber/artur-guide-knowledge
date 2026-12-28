@@ -1,3 +1,18 @@
+---
+region: Сочи
+district:
+- Центральный район
+era: []
+category:
+- Природа
+- Парки и сады
+coords: null
+routes:
+- sochi_city_matsesta
+updated: '2026-12-26'
+status: working
+---
+
 # «Фитофантазия» у Зимнего театра — сад непрерывного цветения
 
 Ул. Театральная, 4/а, рядом с [Зимним театром](../10_SOVIET_SOCHI/WINTER_THEATRE.md).

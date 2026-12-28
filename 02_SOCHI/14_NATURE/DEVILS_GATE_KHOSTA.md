@@ -1,3 +1,17 @@
+---
+region: Сочи
+district:
+- Хостинский район
+era: []
+category:
+- Природа
+coords: null
+routes:
+- sochi_city_matsesta
+updated: '2026-12-28'
+status: working
+---
+
 # Чёртовы ворота — каньон реки Хоста
 
 Хостинский участок Кавказского заповедника.

@@ -1,3 +1,19 @@
+---
+region: Сочи
+district:
+- Хостинский район
+era:
+- Российская империя
+category:
+- История
+- Музеи
+coords: null
+routes:
+- sochi_city_matsesta
+updated: '2026-12-26'
+status: working
+---
+
 # Народный дом Хосты и Музей истории Хостинского района
 
 Хоста, ул. 50 лет СССР, 28.
