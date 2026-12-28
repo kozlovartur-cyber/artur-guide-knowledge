@@ -99,7 +99,7 @@
 
 ## Структура
 - `01_ABKHAZIA/` — [история](01_ABKHAZIA/HISTORY.md), [правители](01_ABKHAZIA/RULERS.md), культура, [география](01_ABKHAZIA/GEOGRAPHY.md) и [абхазский язык для туристов](01_ABKHAZIA/LANGUAGE.md).
-- `02_SOCHI/` — [Сочи, Красная Поляна, Олимпиада и Сириус](02_SOCHI/README.md): 228 тематических досье и аттестация.
+- `02_SOCHI/` — [Сочи, Красная Поляна, Олимпиада и Сириус](02_SOCHI/README.md): тематические досье и аттестация.
 - `03_LOCATIONS/` — карточки объектов.
 - `04_ROUTES/` — маршруты и логистика.
 - `05_GUIDE_SCRIPTS/` — экскурсионные рассказы.
@@ -128,6 +128,7 @@
 - [Текущее состояние и следующий шаг](PROJECT_STATE.md)
 - [Рабочие правила](AGENTS.md) · [Журнал изменений](CHANGELOG.md) · [Архив истории](docs/archive/README.md)
 - [Тематические источники и библиографии](06_SOURCES/SOURCES.md)
+- [Автоматическая проверка качества](.github/workflows/check-kb.yml) · [Результаты проверок](https://github.com/kozlovartur-cyber/artur-guide-knowledge/actions/workflows/check-kb.yml)
 - [Большой Сочи и Мацеста: маршрут](04_ROUTES/SOCHI_CITY_MATSESTA.md) и [живой сценарий](05_GUIDE_SCRIPTS/SOCHI_CITY_MATSESTA.md).
 - [Маршрут Гагра — Рица](04_ROUTES/GAGRA_RITSA.md) и [живой сценарий](05_GUIDE_SCRIPTS/GAGRA_RITSA.md).
 
