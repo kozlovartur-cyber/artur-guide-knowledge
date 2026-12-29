@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -10,6 +11,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Абхазский язык: что интересно знать путешественнику
 
@@ -95,6 +97,9 @@ status: working
 
 Аҟәа (условно «Акуа» или «Аква») — абхазское название Сухума. Сухум, Сухуми, древнегреческая Диоскуриада и позднейшие названия имеют свою историю, это не буквальные переводы одного слова. У гидронима Бзыбь (Бзып) и названий исторических обществ также существует собственная история; похожее звучание само по себе мало что доказывает.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 - [Институт языкознания РАН, «Абхазский язык»](https://minlang.iling-ran.ru/lang/abkhazskiy-yazyk) — генеалогия, фонология, морфология, социолингвистика.
 - [ИЯз РАН, исследование диалектов Турции](https://iling-ran.ru/web/sites/default/files/books/2023/aak60/aak60_36.pdf#page=1).
@@ -109,3 +114,5 @@ status: working
 - [Видеокурс Всемирного абхазо-абазинского конгресса](https://www.abaza.org/en/category/projects/lang), [уроки самоучителя](https://www.learn-abkhazian.com/ru/).
 
 [История садзских и горных обществ](../02_SOCHI/04_INDIGENOUS_PEOPLES/SADZ_AND_MOUNTAIN_ABKHAZ_COMMUNITIES.md) · [Сухум](../03_LOCATIONS/SUKHUM.md) · [Застольный этикет](CUSTOMS_APSUARA_HOSPITALITY.md) · [Литература и просветители](LITERATURE_AND_ENLIGHTENERS.md) · [Советский период и язык образования](HISTORY_1931_1991.md).
+
+</details>

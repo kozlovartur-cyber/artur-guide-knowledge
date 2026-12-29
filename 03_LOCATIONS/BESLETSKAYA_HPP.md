@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Беслетская ГЭС: как Сухум зажёг электрические фонари
 
@@ -54,14 +56,6 @@ status: working
 - [Гидростанция на реке Басла и фотографии трансформаторной станции](https://abkhazworld.com/aw/Pdf/Agumaa_A_Stariy_Sukhum_2016.pdf#page=28) — иллюстрации в книге А. С. Агумаа, с. 54–57 (PDF-с. 28–29).
 - [Отчёт 2010 года с фотографией сохранившейся ГЭС](https://ekhokavkaza.rferl.org/a/1959984.html).
 
-### Источники
-
-1. А. С. Агумаа. «Сухумъ. Очерки по истории и архитектуре города (кон. XIX – нач. XX вв.)», Сухум, 2023, с. 147–151 (PDF-с. 74–76); [раннее издание «Старый Сухум», 2016](https://abkhazworld.com/aw/Pdf/Agumaa_A_Stariy_Sukhum_2016.pdf#page=27).
-2. Газета [«Кавказ», № 79 от 8 (21) апреля 1911 г., с. 2](https://dspace.nplg.gov.ge/bitstream/1234/283441/1/Kavkaz_1911_N79.pdf#page=2) — спор об аренде земли под городской электростанцией, источник времени строительства.
-3. G. Rajović, S. N. Bratanovskii. «To the Issue of Electrification of the Caucasus at the beginning of the XX century», *Bylye Gody*, 2022, 17(4), 2001–2009, [табл. 3, с. 2005](https://bg.cherkasgu.press/journals_n/1669901277.pdf#page=5), DOI 10.13187/bg.2022.4.2001.
-4. [«Сухумское общество „Электричество“», репортаж 2021 года](https://ekhokavkaza.rferl.org/a/31094405.html) — интервью руководителя СУЭС; [«Раритетная ГЭС», 17.02.2010](https://ekhokavkaza.rferl.org/a/1959984.html) — рассказ работников.
-5. [Материалы контрольной проверки «Черноморэнерго», 2019](https://abkhazinform.com/dokumenty/item/9215-materialy-kontrolnoj-proverki-chernomorenergo), раздел «Баслат ГЭС»; [Бюллетень Верховного суда Республики Абхазия, № 1, 2024, с. 83–84](https://mail7.vs-ra.org/images/PDF/Bul_2024_1.pdf#page=84) — ретроспективные сведения, без утверждения о текущих правах.
-
 ## Фотографии станции и истории электрификации Сухума
 
 **Старинная открытка: здание ГЭС рядом с водосбросом плотины**
@@ -88,3 +82,15 @@ status: working
 
 PastVu, датировка карточки — [источник](https://pastvu.com/p/1526224).
 
+<details>
+<summary>Источники</summary>
+
+### Источники
+
+1. А. С. Агумаа. «Сухумъ. Очерки по истории и архитектуре города (кон. XIX – нач. XX вв.)», Сухум, 2023, с. 147–151 (PDF-с. 74–76); [раннее издание «Старый Сухум», 2016](https://abkhazworld.com/aw/Pdf/Agumaa_A_Stariy_Sukhum_2016.pdf#page=27).
+2. Газета [«Кавказ», № 79 от 8 (21) апреля 1911 г., с. 2](https://dspace.nplg.gov.ge/bitstream/1234/283441/1/Kavkaz_1911_N79.pdf#page=2) — спор об аренде земли под городской электростанцией, источник времени строительства.
+3. G. Rajović, S. N. Bratanovskii. «To the Issue of Electrification of the Caucasus at the beginning of the XX century», *Bylye Gody*, 2022, 17(4), 2001–2009, [табл. 3, с. 2005](https://bg.cherkasgu.press/journals_n/1669901277.pdf#page=5), DOI 10.13187/bg.2022.4.2001.
+4. [«Сухумское общество „Электричество“», репортаж 2021 года](https://ekhokavkaza.rferl.org/a/31094405.html) — интервью руководителя СУЭС; [«Раритетная ГЭС», 17.02.2010](https://ekhokavkaza.rferl.org/a/1959984.html) — рассказ работников.
+5. [Материалы контрольной проверки «Черноморэнерго», 2019](https://abkhazinform.com/dokumenty/item/9215-materialy-kontrolnoj-proverki-chernomorenergo), раздел «Баслат ГЭС»; [Бюллетень Верховного суда Республики Абхазия, № 1, 2024, с. 83–84](https://mail7.vs-ra.org/images/PDF/Bul_2024_1.pdf#page=84) — ретроспективные сведения, без утверждения о текущих правах.
+
+</details>

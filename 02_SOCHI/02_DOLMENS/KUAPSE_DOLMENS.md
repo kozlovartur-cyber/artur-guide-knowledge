@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Дольмены Куапсе: Мамедова щель и «Берендеево царство»
 
@@ -49,6 +51,9 @@ status: working
 
 [Полевое сообщение национального парка и фотографии](https://npsochi.ru/news/dolmen-na-novykh-territoriyakh-natsionalnogo-parka/).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Сочинский национальный парк, 08.02.2026: историко-культурное наследие бассейна Куапсе](https://npsochi.ru/working/istoriko-kulturnoe-nasledie/istoriko-kulturnoe-nasledie-basseyna-reki-kuapse-/?ELEMENT_CODE=istoriko-kulturnoe-nasledie-basseyna-reki-kuapse-) — по новой брошюре «Богатое наследие малой реки». Подробный текст прочитан 25.12.2026.
@@ -60,3 +65,5 @@ status: working
 
 
 Природные и культурные сюжеты в отдельном [досье Мамедова ущелья и Берендеева царства](../14_NATURE/MAMEDOVO_GORGE_BERENDEY.md). В июле 2026 СНП описал 500-метровую кольцевую часть с дольменом «Целитель»; это туристическое имя, не функция археологического памятника.
+
+</details>

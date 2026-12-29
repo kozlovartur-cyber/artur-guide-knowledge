@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Парк слонов в Сочи: история проекта, животные и сезонный маршрут
 
@@ -24,6 +26,9 @@ status: working
 
 После официального открытия следующего сезона возможна отдельная поездка в Адлерский район; адрес, режим, дорога и программа зависят от объявления владельца. Мацестинская чайная экскурсия остаётся самостоятельным маршрутом. История проекта связана с [Сочинским цирком](../10_SOVIET_SOCHI/SOCHI_CIRCUS.md), [Мацестой](../09_RUSSIAN_EMPIRE/MATSESTA.md) и [Ахштырским ущельем](../11_KRASNAYA_POLYANA/SKYPARK.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Росгосцирк, открытие площадки в 2021](https://circus.ru/press-service/news/polnotsennyy-otdykh-i-vosstanovitelnye-protsedury-v-sochi-otkryt-sanatoriy-dlya-slonov/) — сообщение организатора.
@@ -31,3 +36,5 @@ status: working
 3. [История проекта](https://slonsochi.ru/history) — собственная хронология оператора, сведения 2026.
 4. [Интервью основателя о смене площадок, 2025](https://www.osnmedia.ru/world/park-s-tsirkovymi-slonami-otkrylsya-pod-sochi/) и [репортаж 30.07.2026](https://www.e1.ru/text/animals/2026/07/30/76560354/) — вторичные источники, проверка географии.
 5. [Smithsonian National Zoo — Asian elephant](https://nationalzoo.si.edu/animals/asian-elephant) — биология вида и охрана; [WWF](https://www.worldwildlife.org/species/elephant/asian-elephant/) — значение местообитаний.
+
+</details>

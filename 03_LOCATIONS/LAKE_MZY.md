@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Озеро Мзы (Мзымна): ледниковая чаша и летопись на дне
 
@@ -31,6 +33,9 @@ status: working
 
 Мзы — отдельный сезонный пеший маршрут. Парк включает его в многодневную программу «Озёра и водопады» с размещением в Ауадхаре, но общая длина программы не равна расстоянию до одного озера. Актуальный маршрут, состояние троп, набор высоты, снег и погода определяют безопасную доступность. На территории парка нельзя купаться, собирать растения, брать пробы или выходить на закрытые участки и лёд.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [РРНП, озеро Мзы](https://ritsa-park.ru/index.php/component/content/article/19-terms/121-ozero-mzy?Itemid=437).
 2. [РРНП, гидрология](https://ritsa-park.ru/index.php/about-us/team/gidrologiya).
@@ -38,3 +43,5 @@ status: working
 4. [Официальная многодневная программа](https://ritsa-park.ru/index.php/services/uslugi-i-tury/tur-marshrut-ozera-i-vodopady) и [режим парка](https://ritsa-park.ru/index.php/pages/2015-02-02-15-05-34).
 
 Связи: [Ауадхара](AUADKHARA.md) · [Малая Рица](SMALL_RITSA.md) · [Большая Рица](RITSA.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Парк «Ривьера» и Хлудовская сторона
 
@@ -48,15 +50,6 @@ status: working
 
 Дача оставалась историческим зданием до 2009 года, когда оригинал был утрачен. В 2012 году её воссоздали с применением современных материалов и отдельными изменениями проекта. Поэтому дом, который мы видим сегодня, — воссоздание, а не оригинальная постройка 1896 года. Особенно ценны архивные фотографии, показывающие дачу до утраты. Площадь парка на краевом туристическом ресурсе составляет 14,7 га, официальный исторический материал указывает 12 га к 1917 году: это данные разных периодов. Парк охраняется как объект культурного наследия, охранное обязательство от 28.04.2021 №203-кн. В перечне практической аттестации Сочи — объект №19.
 
-## Источники
-- https://rivierasochi.ru/history ; https://rivierasochi.ru/dendrologiya ; https://rivierasochi.ru/pravila.
-- Музей «Корни и крылья», авторский очерк, печатные с.29–31: https://sochimuseum-history.ru/m/u/fragment-dlya-sayta-73a10-251021.pdf (в истории парка, атрибуция, 2009, бюст).
-- Институт наследия им. Д.С. Лихачёва, монография «Культурные ландшафты исторических поселений…», PDF с.246: https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=246 .
-- Российский национальный музей музыки: [письмо Хлудову](https://music-museum.ru/collections/expomusic/blagodarstvennoe-pismo-vasiliyu-xludovu.html), [орган Ладегаста](https://music-museum.ru/collections/expomusic/organ-rabotyi-mastera-fridrixa-ladegasta.html), подтверждение дара 1886 и установки 1898.
-- А. В. Верещагин, 1874, с.39 и 49: [оригинальный скан](../../06_SOURCES/VERESHCHAGIN_1874.md).
-- Градостроительный совет, 5.09.2023 https://grad-sochi.ru/2023/09/05/20357/ (воссоздание и отличия).
-
-
 ## Фотоархив
 [Парк «Ривьера»: 19 оригинальных фотографий и архивные ссылки](../../07_MEDIA/SOCHI_RIVIERA_PARK_PHOTOS.md). Сопоставить две дореволюционные открытки дачи (1900–1912) и современную фотографию воссозданного здания 2017 года; исторический снимок 1975 года показывает посадку магнолии участниками программы «Союз — Аполлон».
 
@@ -73,3 +66,20 @@ status: working
 Связь Аллеи космонавтов с современным названием [аэропорта Сочи](../15_ENGINEERING/SOCHI_AIRPORT.md): указ №246 31.05.2019 присвоил имя В. И. Севастьянова. Музей Сочи отмечает его бюст в парке и первую шахматную партию Космос—Земля 9 июня 1970.
 
 - [Верещагин, оригинал 1874](../../06_SOURCES/VERESHCHAGIN_1874.md) · [история парка](https://rivierasochi.ru/history) · [история утраты оригинальной дачи](https://arch-sochi.ru/2009/11/snos-dachi-hludova/) · [Кавказская Ривьера](CAUCASIAN_RIVIERA.md).
+
+<details>
+<summary>Источники</summary>
+
+## Источники
+- https://rivierasochi.ru/history ; https://rivierasochi.ru/dendrologiya ; https://rivierasochi.ru/pravila.
+- Музей «Корни и крылья», авторский очерк, печатные с.29–31: https://sochimuseum-history.ru/m/u/fragment-dlya-sayta-73a10-251021.pdf (в истории парка, атрибуция, 2009, бюст).
+- Институт наследия им. Д.С. Лихачёва, монография «Культурные ландшафты исторических поселений…», PDF с.246: https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=246 .
+- Российский национальный музей музыки: [письмо Хлудову](https://music-museum.ru/collections/expomusic/blagodarstvennoe-pismo-vasiliyu-xludovu.html), [орган Ладегаста](https://music-museum.ru/collections/expomusic/organ-rabotyi-mastera-fridrixa-ladegasta.html), подтверждение дара 1886 и установки 1898.
+- А. В. Верещагин, 1874, с.39 и 49: [оригинальный скан](../../06_SOURCES/VERESHCHAGIN_1874.md).
+- Градостроительный совет, 5.09.2023 https://grad-sochi.ru/2023/09/05/20357/ (воссоздание и отличия).
+
+**Фотоархив**
+
+Источники: [краевой туристический ресурс](https://kurortkuban.ru/visit/objects/park-rivera/).
+
+</details>

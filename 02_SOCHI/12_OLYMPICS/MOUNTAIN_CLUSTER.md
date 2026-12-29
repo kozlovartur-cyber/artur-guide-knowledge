@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Горный кластер Олимпиады: от долины к снегу
 
@@ -64,6 +66,9 @@ status: working
 
 С Роза Долины видны набережные и мосты, нижняя станция подъёмника и склоны. Видимость трасс и отдельных спортивных объектов зависит от выбранной площадки. На Роза Пике облачность и азимут определяют панораму Аибги, Каменного Столба, Ачишхо, Чугуша и других вершин; не все они одновременно видны из одной точки. Подъём на 2320 м зависит от работы канатной дороги. Тренировочные и закрытые спортивные трассы не являются свободными прогулочными маршрутами; билеты, часы и режимы доступа меняются.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. МОК, The Olympic Winter Games, 16.07.2026, с.9: https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf#page=9 ; МОК, RusSki Gorki: https://www.olympics.com/ioc/news/russki-gorki-jumping-centre
 2. Сириус, обзор к 11-летию: https://sirius.gov.ru/tpost/rovno-11-let-nazad-v-rossii-startovali-xxii-zimnie-olimpiyskie-igry
@@ -80,3 +85,5 @@ status: working
 12. FIS, официальный протокол тренировки мужского скоростного спуска, 6.02.2014: https://medias3.fis-ski.com/pdf/2014/AL/0333/2014AL0333_T1.pdf#page=9.
 13. [FIS, результаты 11.02.2014](https://www.fis-ski.com/DB/general/results.html?competitorid=181636&raceid=3853&sectorcode=JP); [FIS, биография Карины Фогт](https://www.fis-ski.com/ski-jumping/news/2022-23/carina-vogt-announces-her-retirement).
 14. IPC, [руководство для СМИ, горнолыжный центр и пара-сноуборд](https://www.paralympic.org/sites/default/files/document/140221100032904_Sochi%2B2014%2BParalympic%2BGames%2BMedia%2BHandbook.pdf#page=23), [Сочи-2014](https://www.paralympic.org/sochi-2014), [архив результатов](https://www.paralympic.org/sochi-2014/results).
+
+</details>

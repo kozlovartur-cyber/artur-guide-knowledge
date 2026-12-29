@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Замок Баграта в Сухуме: повседневная жизнь за крепостными стенами
 
@@ -29,6 +31,9 @@ status: working
 
 Кладка и раскопанные участки хрупки; осмотр возможен только с разрешённых безопасных мест.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Администрация Сухума, достопримечательности, 24.09.2026](https://sukhum.apsny.land/o-gorode/dostoprimechatelnosti) — раздел замка, изложение Бгажбы.
 2. [УП-149 от 12.07.2004](https://www.minkult.apsny.land/images/docs/Ukaz_spisok%20OIKN.pdf#page=1).
@@ -36,3 +41,5 @@ status: working
 4. [Сборник Южного федерального университета, с.63 PDF](https://www.raai.sfedu.ru/10_nauka/docs/Sbornik_100_years.pdf#page=63) — работы Трапша и археология.
 5. О.Х. Бгажба, «История изучения средневековых памятников Абхазии», 1967, с.115–128. [Библиографический указатель](https://www.apsuara.ru/portal/node/672) — библиографическая запись; полный текст статьи не открыт.
 Связи: [Сухум: археология](SUKHUM_ARCHAEOLOGY_AND_URBAN_HISTORY.md) · [Келасурская стена](KELASUR_WALL.md) · [Беслетский мост](BESLETI_BRIDGE.md).
+
+</details>

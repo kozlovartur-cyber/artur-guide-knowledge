@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Ткуарчал (Ткварчели): город горняков и индустриальное наследие
 
@@ -42,6 +44,9 @@ status: working
 
 [Фотографии города](../07_MEDIA/TKUARCHAL_PHOTOS.md): шахты, ГРЭС, канатная дорога, вокзал, кварталы и старые снимки. В Горном музее хранятся 22 фотографии Ткварчельских угольных копей 1900 года, снятые Л. И. Пименидисом; отдельный аукционный каталог описывает альбом из 34 фотографий о посещении копей министром А. С. Ермоловым. Сведения и ссылки на оба собрания — в галерее.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Указ 09.04.1942, ЭБИД; публикация «Советская Абхазия» 11.04.1942](https://www.docs.historyrussia.org/ru/nodes/210284-ukaz-prezidiuma-verhovnogo-soveta-gruzinskoy-ssr-ob-obrazovanii-g-tkvarcheli-9-aprelya-1942-g).
@@ -51,3 +56,5 @@ status: working
 5. [Sputnik, городской юбилей, 2022](https://sputnik-abkhazia.ru/20220409/gorod-s-gromkim-proshlym-i-tikhim-nastoyaschim-80-let-tkuarchalu-1038569432.html) — ретроспективные сведения, интервью, история города после 1990-х.
 
 [Акармара](AKARMARA.md) · [Уголь и ГРЭС](TKUARCHAL_COAL_AND_ENERGY.md) · [Водопады](AKARMARA_WATERFALLS.md) · [Лашкендар](LASHKENDAR_TEMPLE.md) · [Советская история](../01_ABKHAZIA/HISTORY_1931_1991.md).
+
+</details>

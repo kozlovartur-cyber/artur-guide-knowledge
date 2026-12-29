@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Голубое озеро (Цхына): маленькое окно в подземную Арабику
 
@@ -62,6 +64,9 @@ status: working
 
 [Репруа](REPRUA.md), [Бзыбское ущелье](BZYB_GORGE.md), [Юпшарский каньон](YUPSHARA_CANYON.md), [Рица](RITSA.md) · [Маршрут Гагра — Рица](../04_ROUTES/GAGRA_RITSA.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Рицинский реликтовый национальный парк. [«Голубое озеро»](https://ritsa-park.ru/index.php/services/dostoprimechatelnosti/123-goluboe-ozero); [«Геологическое строение. Рельеф»](https://ritsa-park.ru/index.php/about-us/team/geologiya). Просмотрено 23.12.2026.
@@ -73,3 +78,5 @@ status: working
 
 - [Климчук, Encyclopedia of Caves, 2019, гидрогеология](https://www.sciencedirect.com/topics/earth-and-planetary-sciences/submarine-discharge)
 - [Чирикба, Словарь географических названий, 2022, с.400](https://abkhazworld.com/aw/Pdf/v_chirikba_dictionary_of_geographical_names_of_abkhazia_and_other_states.pdf#page=401).
+
+</details>

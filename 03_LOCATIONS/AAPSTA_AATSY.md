@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Аапста и Аацинское ущелье: река со скрытыми подземными связями
 
@@ -25,8 +27,13 @@ status: working
 
 В ущелье бывают высокая вода и мокрые камни; доступ должен быть организованным, прогноз важен по всему водосбору. Необорудованные подходы по руслу, пещеры, купание и употребление воды без подтверждения безопасности не подходят для обычной экскурсии.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Диссертация Е. Кимкетова, 2023, с.143 PDF](https://akademra.org/wp-content/uploads/2023/12/kimketov_e_metodologiya_resursnogo_i_tehniko-tehnologicheskogo_obosnovaniya_tselesoobraznosti_primeneniya_energeticheskih_ustanovok_diss_2023_ok.pdf#page=143).
 2. [Исследование карстовых вод массива, ИСТИНА МГУ](https://istina.msu.ru/download/691390293/1sqvba%3A05TzMjnKoB8SqCECQx9-astMpCE/#page=3), [материалы конференции 2014, таблица опытов](https://viv-asu.ru/index.php/component/phocadownload/category/1-files?Itemid=69&download=107%3Askachat&lang=ru#page=103).
 3. [Вокруг Гудауты, Sputnik 2018](https://sputnik-abkhazia.ru/20180615/vokrug-gudauty-1024207199.html) — природная локация, не действующий паспорт маршрута.
 Связи: [Гудаута](GUDAUTA.md) · [Мчишта](OTKHARA_MCHISHTA.md) · [Гегский водопад](GEGA_WATERFALL.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Зимний театр, бывший кинотеатр «Гагра»
 
@@ -34,8 +36,13 @@ status: working
 
 **Посещение помещений аварийного здания небезопасно.** [Поздняя фотогалерея Гагры](../07_MEDIA/GAGRA_LATER.md) позволяет увидеть исторические ракурсы прежнего ансамбля без необходимости заходить внутрь.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [«Курорт Гагра и перспективы его развития», 1977, с.78 PDF](https://dspace.nplg.gov.ge/bitstream/1234/540500/1/Kurorti_Gagra_Da_Misi_Ganvitarebis_Perspeqtivebi_1977.pdf#page=78) — дата 1956, два зала, ансамбль и гастроли, перевод с грузинского.
 2. [Sputnik, культурная выставка 2021](https://sputnik-abkhazia.ru/20210917/Opticheskie-klony-v-teatre-neobychnuyu-vystavku-organizovali-v-Gagre-1033222438.html).
 3. [sochi1.ru, 29.11.2026, современное состояние](https://sochi1.ru/text/world/2026/11/29/76798848/).
 Связи: [Гагрская колоннада](GAGRA_COLONNADE.md) · [Гагра](GAGRA.md) · [Театр Чанба](SUKHUM_DRAMA_THEATRE.md) · [Зимний театр Сочи](../02_SOCHI/10_SOVIET_SOCHI/WINTER_THEATRE.md) — не один и тот же театр.
+
+</details>

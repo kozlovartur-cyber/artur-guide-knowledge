@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Головинка: долина Шахе, Головинское укрепление и тюльпановое дерево
 
@@ -51,5 +53,14 @@ status: working
 
 Продолжение истории долины — [33 водопада](../14_NATURE/THIRTY_THREE_WATERFALLS.md), [Солохаул](SOLOHAUL_KOSHMAN.md) и [Ахинтам и Ахын](../16_LEGENDS/AKHYN_AND_SACRED_LANDSCAPES.md). Это отдельные географические объекты.
 
-**Источники:** [музей, рисунок форта](https://sochimuseum-history.ru/blog/5/3826), [Самарский художественный музей](https://artmus.ru/collection/cat-5.html), [региональная ООПТ, паспорт](https://www.uooptkk.ru/tyulpannoe-derevo-posazhennoe-n-n-raevskim), [реестр деревьев](https://treeportal.ru/index.php?Itemid=0&adid=93&catid=1&option=com_adsmanager&page=show_ad), [РГО, 2022](https://rgo.ru/activity/redaction/news/kak-spasayut-samoe-bolshoe-v-rossii-tyulpanovoe-derevo/). Рисунок, картина и фото пока доступны ссылками; оригиналы не скачивались.
+
 Детальная гидрология, паводки и природная среда долины рассмотрены в [досье Шахе](../14_NATURE/SHAKHE_RIVER.md); длина и площадь водосбора в разных работах расходятся, не использовать точное значение без пояснения источника.
+
+<details>
+<summary>Источники</summary>
+
+**Охрана дерева и почему нельзя подходить к корням**
+
+**Источники:** [музей, рисунок форта](https://sochimuseum-history.ru/blog/5/3826), [Самарский художественный музей](https://artmus.ru/collection/cat-5.html), [региональная ООПТ, паспорт](https://www.uooptkk.ru/tyulpannoe-derevo-posazhennoe-n-n-raevskim), [реестр деревьев](https://treeportal.ru/index.php?Itemid=0&adid=93&catid=1&option=com_adsmanager&page=show_ad), [РГО, 2022](https://rgo.ru/activity/redaction/news/kak-spasayut-samoe-bolshoe-v-rossii-tyulpanovoe-derevo/). Рисунок, картина и фото пока доступны ссылками; оригиналы не скачивались.
+
+</details>

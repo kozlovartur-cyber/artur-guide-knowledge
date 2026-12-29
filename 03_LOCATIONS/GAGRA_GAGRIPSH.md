@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Гагрипш: знаменитый ресторан, Временная гостиница и история курорта
 
@@ -40,6 +42,9 @@ status: working
 
 [Архив Гагры до 1917 года](../07_MEDIA/GAGRA_PRE1917.md) · [Снимки более поздних эпох](../07_MEDIA/GAGRA_LATER.md). Права на публичную републикацию отдельного изображения устанавливаются по архивному источнику.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Администрация Гагры, история курорта](https://gagra.biz/istoriya-gagry/), [117-летие Гагрипша](https://gagra.biz/legendarnomu-restoranu-gagripsh-117-let/) — местная версия, разночтения происхождения.
 2. [«Гагрипш»: история в деталях, Гагравед](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/gagripsh_istorija_v_detaljakh/2-1-0-81), [приложение 1](https://gagraved.ru/index/gagripsh_istorija_v_detaljakh_prilozhenie_1/0-30) — сопоставление фото, ранних документов и воспоминаний.
@@ -48,3 +53,5 @@ status: working
 5. [Перечень памятников архитектуры Гагры, позиция 19](https://afon-abkhazia.ru/files/%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B8_%D0%93%D0%B0%D0%B3%D1%80%D0%B0%20%D0%B8%20%D0%B3%D0%B0%D0%B3%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf#page=1).
 Осмотр интерьера зависит от работы ресторана и его правил доступа. 
 Связи: [Гагра](GAGRA.md) · [дореволюционные здания](GAGRA_PRE_REVOLUTIONARY_BUILDINGS.md) · [колоннада](GAGRA_COLONNADE.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Эшерские дольмены и кромлехи: археология бронзового века
 
@@ -36,6 +38,9 @@ status: working
 
 [Скан книги А. А. Формозова](https://www.phantastike.com/history/pamyatniki_pervobytnogo_iskusstva/pdf/); рассказ о перевозке передан по цитированию в издании Шарикова и Комиссар, а не по оригинальному полевому отчёту.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Д.С. Бжания, сборник 2023, с.105–111](https://abgosmuzei.ru/files/Bzhania_D_Issledovania_arkheolog_pamiatnikov_Abkhazii_2023.pdf#page=110) — история исследований, Куфтин, Джапаридзе, Шамба.
 2. Г.К. Шамба, «Эшерские кромлехи», Сухуми, 1974, с.3–44, цит. по Бжания; отдельный оригинал пока не прочитан.
@@ -44,3 +49,5 @@ status: working
 5. [УП-149, п.13](https://www.minkult.apsny.land/images/docs/Ukaz_spisok%20OIKN.pdf#page=1).
 
 Связи: [Отхара](OTKHARA_DOLMENS.md) · [Эшерское городище](ESHER_SETTLEMENT.md) · [дольмены Западного Кавказа](../02_SOCHI/02_DOLMENS/WESTERN_CAUCASUS_DOLMENS.md).
+
+</details>

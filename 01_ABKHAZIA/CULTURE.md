@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -9,6 +10,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Культура Абхазии: обычаи, этикет, семейные традиции
 
@@ -116,13 +118,8 @@ status: working
 
 **Как рассказать на экскурсии:** когда гости впервые видят белую ладонь на флаге, предложить им сосчитать звёзды и объяснить, что их семь по числу исторических областей. Затем показать всадника на гербе и перейти к [нартскому эпосу](CUSTOMS_FOLKLORE_MUSIC_AND_DANCE.md), связав символику с культурой, а не с сухим перечислением цветов.
 
-**Источники по символике:**
-- [Закон от 23.07.1992 о новой государственной символике](https://rrc.ge/law/kan_1992_07_23_r.htm), опубликован в газете «Республика Абхазия» 28.07.1992.
-- [Госархив Абхазии: история флага, 23.07.2026](https://www.gosarchive.apsny.land/novosti/istoriya-gosudarstvennogo-flaga-respubliki-abkhaziya) — автор, дата, традиционные толкования.
-- [Сборник законодательных актов, конституционные законы о флаге № 1801-с-IV и гербе № 1802-с-IV от 23.07.2007](https://apsnyteka.org/file/szara_33.pdf#page=3), приняты 11 июля, вступили в силу 1 сентября 2007 года.
-- Л. А. Нагогева. [«Символика руки у абхазов и абазин: традиционная семантика и новые значения»](https://journal.kunstkamera.ru/files/journal_kunstkamera/2025_01/04_nagoeva.pdf), *Кунсткамера*, 2025, № 1 (27), с. 49–63, DOI 10.31250/2618-8619-2025-1(27)-49-63.
-- [В. А. Чирикба, «Абхазия и итальянские города-государства», 2020, гл. 14, исторические изображения флагов](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=164).
-- [Выступление председателя Генассамблеи ООН о территориальной целостности Грузии, 4 июня 2026](https://www.un.org/pga/80/2026/06/04/pga-remarks-at-an-annual-meeting-on-guam-status-of-internally-displaced-persons-and-refugees-from-abkhazia-georgia-and-the-tskhinvali-region-south-ossetia-georgia/).
+<details>
+<summary>Источники</summary>
 
 ## Основные источники раздела
 
@@ -139,3 +136,15 @@ status: working
 - [Святилища и родовые моления](CUSTOMS_SACRED_SITES_AND_RELIGION.md) · [Моление Адлейбовых](https://journals.iea.ras.ru/vestantrop/article/view/686) · [Родовой культ Маршан](https://journals.iea.ras.ru/vestantrop/article/view/1036) · [Поминальные традиции](CUSTOMS_MOURNING_AND_MEMORY.md) · [Адат и посредничество](CUSTOMS_ADAT_MEDIATION.md).
 - [Народные ремёсла и костюм](CUSTOMS_CRAFTS_AND_COSTUME.md) · [Кухня, сады, чай и виноградарство](CUSTOMS_CUISINE_GARDENS_AND_WINE.md) · [Фольклор, музыка и танцы](CUSTOMS_FOLKLORE_MUSIC_AND_DANCE.md) · [Народные игры и воспитание](CUSTOMS_GAMES_AND_EDUCATION.md).
 - [Литература и просветительство](LITERATURE_AND_ENLIGHTENERS.md) · [История Абхазии](HISTORY_ANTIQUITY_TO_KINGDOM.md) · [Махаджирство и диаспора](HISTORY_MUHAJIR_DIASPORA.md).
+
+**Гимн «Аиа́аира»**
+
+**Источники по символике:**
+- [Закон от 23.07.1992 о новой государственной символике](https://rrc.ge/law/kan_1992_07_23_r.htm), опубликован в газете «Республика Абхазия» 28.07.1992.
+- [Госархив Абхазии: история флага, 23.07.2026](https://www.gosarchive.apsny.land/novosti/istoriya-gosudarstvennogo-flaga-respubliki-abkhaziya) — автор, дата, традиционные толкования.
+- [Сборник законодательных актов, конституционные законы о флаге № 1801-с-IV и гербе № 1802-с-IV от 23.07.2007](https://apsnyteka.org/file/szara_33.pdf#page=3), приняты 11 июля, вступили в силу 1 сентября 2007 года.
+- Л. А. Нагогева. [«Символика руки у абхазов и абазин: традиционная семантика и новые значения»](https://journal.kunstkamera.ru/files/journal_kunstkamera/2025_01/04_nagoeva.pdf), *Кунсткамера*, 2025, № 1 (27), с. 49–63, DOI 10.31250/2618-8619-2025-1(27)-49-63.
+- [В. А. Чирикба, «Абхазия и итальянские города-государства», 2020, гл. 14, исторические изображения флагов](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=164).
+- [Выступление председателя Генассамблеи ООН о территориальной целостности Грузии, 4 июня 2026](https://www.un.org/pga/80/2026/06/04/pga-remarks-at-an-annual-meeting-on-guam-status-of-internally-displaced-persons-and-refugees-from-abkhazia-georgia-and-the-tskhinvali-region-south-ossetia-georgia/).
+
+</details>

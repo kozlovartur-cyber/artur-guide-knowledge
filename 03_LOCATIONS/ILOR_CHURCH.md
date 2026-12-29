@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Илорский храм Святого Георгия: история даров и легенда о быке
 
@@ -41,6 +43,9 @@ status: working
 
 Храм до позднейших изменений. ноябрь 2009; Alaexis. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [источник](https://commons.wikimedia.org/wiki/File:Ilori_church.JPG).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Православная энциклопедия, «Илори»](https://www.pravenc.ru/text/389441.html?reader=1) — надписи, датировка, церковная и художественная история.
@@ -48,3 +53,5 @@ status: working
 3. [Туристическо-паломнический центр «Елисавета»](https://abhaznik.ru/ekskursii/ilorskiy-hram/) — местное изложение преданий, не доказательство чудесных сюжетов.
 
 [Очамчыра](OCHAMCHIRA_GYENOS.md) · [Моква](MOKVA_CATHEDRAL.md) · [Бедия](BEDIA_CATHEDRAL.md) · [Обычное право и посредничество](../01_ABKHAZIA/CUSTOMS_ADAT_MEDIATION.md).
+
+</details>

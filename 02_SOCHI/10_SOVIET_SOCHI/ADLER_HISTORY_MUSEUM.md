@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Музей истории Адлерского района
 
@@ -26,9 +28,14 @@ status: working
 
 Это самостоятельный районный музей, не Музей истории города-курорта Сочи и не Музей истории и археологии Сириуса. На посещение обычно стоит выделить 45–75 минут. Адрес входа, часы работы и состав экспозиций могут меняться; фондовые экспонаты не всегда доступны посетителям.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Культура.РФ: описание учреждения](https://www.culture.ru/institutes/63723/muzei-istorii-adlerskogo-raiona).
 2. [Музей Н. А. Островского: открытие нового здания Адлерского музея](https://muzei-ostrovskogo.ru/press-center/news/novosti-muzeya/otkrytie-novogo-zdaniya-muzeya-istorii-adlerskogo-rayona/) — партнёрское свидетельство 2024.
 3. [Арх-Сочи: обновлённый музей, март 2024](https://arch-sochi.ru/2024/03/otkryt-obnovlyonnyj-muzej-istorii-adlerskogo-rajona/), [градостроительный совет, 2024](https://grad-sochi.ru/2024/03/11/26400/).
 4. [Адлер, история](../09_RUSSIAN_EMPIRE/ADLER_HISTORY.md), [Сочи, аэропорт](../15_ENGINEERING/SOCHI_AIRPORT.md), [форелеводческий завод](ADLER_TROUT_FARM.md).
+
+</details>

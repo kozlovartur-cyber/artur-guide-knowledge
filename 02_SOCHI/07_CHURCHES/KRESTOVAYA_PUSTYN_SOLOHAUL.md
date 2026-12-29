@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Крестовая пустынь в Солохауле: русско-сербские монашеские традиции
 
@@ -38,9 +40,14 @@ status: working
 
 Действующие монастырские и храмовые помещения имеют собственный режим посещения, рассказ и съёмка должны учитывать монашескую жизнь и богослужения. Святые источники являются объектом религиозного почитания, а не научно подтверждённым средством лечения; пить воду без подтверждённых санитарных данных не рекомендуется.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Первичное решение Синода от 7.03.2000](https://mospat.ru/archive/86366-zhurnal-zasedaniya-svyashchennogo-sinoda-ot-7-marta-2000-goda/).
 - [Православная энциклопедия, т.65, с.354, опубликовано 21.07.2026](https://pravenc.ru/text/2875773.html).
 - [Синодальный монастырский справочник](https://www.mtrm.ru/monastyri/monastery/muzhskoy-monastyr-krestovaya-pustyn-sela-solokh-aul/) · [официальный сайт обители](https://krestovayapustin.cerkov.ru/).
 - [Солохаул и Кошман](../09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md) · [долина Шахе](../14_NATURE/SHAKHE_RIVER.md).
+
+</details>

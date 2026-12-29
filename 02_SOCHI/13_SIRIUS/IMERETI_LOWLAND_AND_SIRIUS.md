@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Имеретинская низменность и Сириус: от древних поселений до федеральной территории
 
@@ -48,28 +50,6 @@ XXII зимние Олимпийские игры прошли 7–23 февра
 22 декабря 2020 года принят закон №437-ФЗ о федеральной территории «Сириус» — первой федеральной территории России. По статье 2 это публично-правовое образование с особой организацией власти и хозяйственной деятельности. Сириус не субъект Российской Федерации и не отдельное государство. Образовательный центр, посёлок и федеральная территория — разные понятия. Статья 6 и приложения 1–2 определяют границы, статьи 10–15 — органы власти. На дату проверки доступна редакция от 29.12.2025; переходный период продлён до 31.12.2030. [11] По статистическому ежегоднику Краснодарстата на 1 января 2025 года — площадь около 14 км² (округлённая величина из таблицы), 14 448 постоянных жителей. Это население территории на указанную дату, не число всех туристов и приезжающих на работу. [18]
 В 2026 году состоялись выборы второго созыва Совета федеральной территории. Девять членов второго созыва избраны жителями 18–20 сентября 2026 года; развитие агломерации до 2050 года, научный кампус и природно-климатический парк остаются задачами и проектами, а не полностью осуществлёнными объектами. [19]
 
-## Источники
-1. Орнитологическое исследование, с.385: https://npsochi.ru/upload/iblock/e6e/8zdk0q6iwhokkc8i7l3n6k99ucl6c7ow.pdf#page=3
-2. ИА РАН, Археологические полевые работы при проектировании и строительстве, с.18: https://archaeolog.ru/media/2016/broshura/buklet_rus.pdf#page=18
-3. ИА РАН, Новые экспедиции, 2015, с.40–41: https://archaeolog.ru/media/books_2015/ia-novyye-exp-2015.pdf#page=40
-4. ИА РАН, Раскопки храма у с. Веселое, 21.12.2011: https://archaeolog.ru/press/articles/n156
-5. Средневековые христианские храмы Северо-Восточного Причерноморья, каталог, т. III, раздел храма Веселое: https://subtropras.ru/wp-content/uploads/2025/10/Храмы_Сочи.pdf#page=68
-6. МОК, The Olympic Winter Games, 16.07.2026, с.8: https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf#page=8
-7. Официальный путеводитель Игр: https://library.olympics.com/default/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=159156&parentDocumentId=42031&skipCopyright=true&skipWatermark=true#page=25
-8. https://sochisirius.ru/edu-info/main
-9. https://sochisirius.ru/o-siriuse/obschaja-informatsija
-10. https://sochisirius.ru/news/1
-11. https://www.consultant.ru/document/cons_doc_LAW_371784/
-
-12. Кавказский заповедник, СНП, Майкопский университет: физико-географическое исследование Имеретинской низменности, с.3–4: https://npsochi.ru/upload/iblock/58f/njxmqeu4suxqle3clw3cjcgl3itvfv7m.pdf#page=2.
-13. Краеведческий очерк о топониме и карта 1912 года (гипотезы, не акт именования): https://viktor-dnk.ru/toponymy/imereti/.
-14. «Кавказъ», №70, 25.03.1912, с.4, заметка об охране памятников природы: https://upload.wikimedia.org/wikipedia/commons/b/bd/Kavkaz_1912_N70.pdf#page=4.
-15. Andres Aule, *Eestlastega seotud kohanimised Kaukaasias*, Таллин, 2025, с.52–53, Mereküla: https://ida.aule.ee/kirjutised/topo.pdf#page=52.
-16. Е. Ю. Полянская, «Опыт применения методов геометрической морфометрии при анализе форм каменных мотыжек сочи-адлерского типа», КСИА, 249, 2017, с.74–82: https://archaeolog.ru/media/ksia/ksia-249-1-redu.pdf#page=75.
-17. Л. В. Яворская, «Археозоологические материалы из поселений Веселое-1 и Веселое-2 эпохи раннего железного века», с.167–175: https://archaeolog.ru/media/series/analitich/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_3.pdf#page=167.
-18. Краснодарстат, [территория и население на 01.01.2025](https://23.rosstat.gov.ru/storage/mediabank/egegodnik_24.pdf#page=13).
-19. [Администрация Сириуса, второй созыв Совета в 2026](https://sirius.gov.ru/tpost/26-oktyabrya-sostoitsya-pervoe-zasedanie-soveta-federalnoy-territorii-sirius-vtorogo-sozyva-/), [статья 6 закона о границах](https://www.consultant.ru/document/cons_doc_LAW_371784/fb14ceaf7306a283189ba9ee84837457a1dabf8e/).
-
 ## Связанные материалы
 - [Старообрядцы и эстонские поселенцы](OLD_BELIEVERS_MARLINSKY.md).
 - [Южные культуры](SOUTHERN_CULTURES_PARK.md): Драчевский, Регель, Скриванник, 1910–1912 и советское пополнение коллекции.
@@ -96,3 +76,30 @@ XXII зимние Олимпийские игры прошли 7–23 февра
 
 
 Отдельные объекты: [станция Сириус](../15_ENGINEERING/SIRIUS_RAILWAY_STATION.md) — прежний Имеретинский курорт официально переименован в 2026, [местный музей](SIRIUS_HISTORY_MUSEUM.md), [Главный медиацентр](SIRIUS_MAIN_MEDIA_CENTRE.md), [архитектура Образовательного центра](SIRIUS_EDUCATION_ARCHITECTURE.md).
+
+<details>
+<summary>Источники</summary>
+
+## Источники
+1. Орнитологическое исследование, с.385: https://npsochi.ru/upload/iblock/e6e/8zdk0q6iwhokkc8i7l3n6k99ucl6c7ow.pdf#page=3
+2. ИА РАН, Археологические полевые работы при проектировании и строительстве, с.18: https://archaeolog.ru/media/2016/broshura/buklet_rus.pdf#page=18
+3. ИА РАН, Новые экспедиции, 2015, с.40–41: https://archaeolog.ru/media/books_2015/ia-novyye-exp-2015.pdf#page=40
+4. ИА РАН, Раскопки храма у с. Веселое, 21.12.2011: https://archaeolog.ru/press/articles/n156
+5. Средневековые христианские храмы Северо-Восточного Причерноморья, каталог, т. III, раздел храма Веселое: https://subtropras.ru/wp-content/uploads/2025/10/Храмы_Сочи.pdf#page=68
+6. МОК, The Olympic Winter Games, 16.07.2026, с.8: https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf#page=8
+7. Официальный путеводитель Игр: https://library.olympics.com/default/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=159156&parentDocumentId=42031&skipCopyright=true&skipWatermark=true#page=25
+8. https://sochisirius.ru/edu-info/main
+9. https://sochisirius.ru/o-siriuse/obschaja-informatsija
+10. https://sochisirius.ru/news/1
+11. https://www.consultant.ru/document/cons_doc_LAW_371784/
+
+12. Кавказский заповедник, СНП, Майкопский университет: физико-географическое исследование Имеретинской низменности, с.3–4: https://npsochi.ru/upload/iblock/58f/njxmqeu4suxqle3clw3cjcgl3itvfv7m.pdf#page=2.
+13. Краеведческий очерк о топониме и карта 1912 года (гипотезы, не акт именования): https://viktor-dnk.ru/toponymy/imereti/.
+14. «Кавказъ», №70, 25.03.1912, с.4, заметка об охране памятников природы: https://upload.wikimedia.org/wikipedia/commons/b/bd/Kavkaz_1912_N70.pdf#page=4.
+15. Andres Aule, *Eestlastega seotud kohanimised Kaukaasias*, Таллин, 2025, с.52–53, Mereküla: https://ida.aule.ee/kirjutised/topo.pdf#page=52.
+16. Е. Ю. Полянская, «Опыт применения методов геометрической морфометрии при анализе форм каменных мотыжек сочи-адлерского типа», КСИА, 249, 2017, с.74–82: https://archaeolog.ru/media/ksia/ksia-249-1-redu.pdf#page=75.
+17. Л. В. Яворская, «Археозоологические материалы из поселений Веселое-1 и Веселое-2 эпохи раннего железного века», с.167–175: https://archaeolog.ru/media/series/analitich/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_3.pdf#page=167.
+18. Краснодарстат, [территория и население на 01.01.2025](https://23.rosstat.gov.ru/storage/mediabank/egegodnik_24.pdf#page=13).
+19. [Администрация Сириуса, второй созыв Совета в 2026](https://sirius.gov.ru/tpost/26-oktyabrya-sostoitsya-pervoe-zasedanie-soveta-federalnoy-territorii-sirius-vtorogo-sozyva-/), [статья 6 закона о границах](https://www.consultant.ru/document/cons_doc_LAW_371784/fb14ceaf7306a283189ba9ee84837457a1dabf8e/).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Хоста: от долины Хамыш до малого курортного города
 
@@ -52,9 +54,18 @@ status: working
 
 Исторические храм и Народный дом находятся в современной городской ткани; их можно изучать с открытых общественных участков либо по правилам конкретного учреждения. Соседняя Тисо-самшитовая роща отличается от парков с привезёнными растениями: здесь сохранился естественный колхидский лес.
 
-**Источники:** [Чирикба, 2020](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=112), [Твёрдый: Хоста](https://budetinteresno.info/toponim/tverdiy/perevod_2399.html), [музей: история](https://dk243.esgms.ru/about/69), [Костиников, 12.08.2026](https://sochi1.ru/text/gorod/2026/08/12/76584305/), [архивное исследование](https://sochirvio.ru/modules/blog/datafiles/FILE_7E534C-602740-CE23D2-7E426C-BBB76F-C4459C.pdf#page=149), [АрхКалендарь](https://arch-sochi.ru/archcalendar/).
+
 
 Дополнительные местные досье: [Народный дом и музей](KHOSTA_HISTORY_MUSEUM.md), [дача Квитко](KVITKO_DACHA.md) — не посещать, [Белые скалы](../14_NATURE/NAVALISHCHENSKOE_WHITE_ROCKS.md) закрыты, [Чёртовы ворота](../14_NATURE/DEVILS_GATE_KHOSTA.md) — только осмотр по открытой оборудованной тропе заповедника.
 
 
 [Река Хоста и её две составляющие](../14_NATURE/KHOSTA_RIVER.md): собственно нижняя Хоста и линия с горными верховьями имеют разные длины.
+
+<details>
+<summary>Источники</summary>
+
+**Советский курорт и административные изменения**
+
+**Источники:** [Чирикба, 2020](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=112), [Твёрдый: Хоста](https://budetinteresno.info/toponim/tverdiy/perevod_2399.html), [музей: история](https://dk243.esgms.ru/about/69), [Костиников, 12.08.2026](https://sochi1.ru/text/gorod/2026/08/12/76584305/), [архивное исследование](https://sochirvio.ru/modules/blog/datafiles/FILE_7E534C-602740-CE23D2-7E426C-BBB76F-C4459C.pdf#page=149), [АрхКалендарь](https://arch-sochi.ru/archcalendar/).
+
+</details>

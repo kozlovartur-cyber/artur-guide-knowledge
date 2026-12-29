@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Сад российско-японской дружбы и его сочинские авторы
 
@@ -27,6 +29,9 @@ status: working
 
 Сад связан с историей [Сергея Венчагова](VENCHAGOV_SOCHI_GARDEN_STYLE.md), [«Фитофантазии»](FITOFANTAZIYA_GARDEN.md) и [Дендрария](../09_RUSSIAN_EMPIRE/DENDRARIUM.md), но отличается от отдельного сада «Дерево Дружбы» у Бытхи. Посещение возможно с открытых дорожек; временные ограждения обозначают закрытые участки.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Вячеслав Внуков, републикация воспоминаний](https://arch-sochi.ru/2022/08/nasledie-arhitektorov-vnukov-v-s/).
@@ -34,3 +39,5 @@ status: working
 - [Коммерсантъ, 01.10.2025](https://www.kommersant.ru/doc/8079449) · [ТВ Краснодар](https://tvkrasnodar.ru/stroitelstvo-i-zhkkh/2025/10/01/na-blagoustroystvo-sada-rossiysko-yaponskoy-druzhby-napravili-15-mln-rubley-v-sochi-/).
 - [Интерфакс, планы охраны 2023](https://www.interfax-russia.ru/south-and-north-caucasus/news/dubravy-i-terenkury-s-orhideyami-kolhidskiy-les-i-dekorativnye-skvery-poluchat-status-osobo-ohranyaemyh-v-sochi).
 - [Сообщение главы города, декабрь 2026](https://max.ru/agproshunin/AaKCzP2_OjI).
+
+</details>

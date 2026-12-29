@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Сухумский маяк: французский инженер, конкурент Эйфеля
 
@@ -39,6 +41,9 @@ status: working
 
 В официальном путеводителе городской управы Сухума 1912 года описаны именно 137 чугунных ступеней; французский фонарь совершал полный оборот за минуту при помощи часового механизма. В 1880 году его установили взамен вывезенного в 1877-м. В ту эпоху извозчик до маяка и обратно с получасовым ожиданием стоил 1 рубль 20 копеек, а за год сюда приходили около 200–250 посетителей, которым предлагали записаться в книге. Это данные о дореволюционной экскурсии, не описание нынешнего режима посещения. Источник: «Путеводитель по городу Сухуму», 1912, в репринте «Редкие книги об Абхазии», вып. II, 2024, с. 250.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. А. Агумаа. «Старый Сухум», 2016, с.40–42. [Историческая книга](https://abkhazworld.com/aw/Pdf/Agumaa_A_Stariy_Sukhum_2016.pdf#page=22).
 2. [Администрация Сухума, маяк, 2026](https://sukhum.apsny.land/o-gorode/dostoprimechatelnosti/mayak-v-sukhume).
@@ -46,3 +51,5 @@ status: working
 4. [Официальный сайт Эйфелевой башни: 72 имени](https://www.toureiffel.paris/en/news/130-years/whose-are-72-names-inscribed-eiffel-tower-and-why-are-they-there), [Эйфель и сотрудники](https://www.toureiffel.paris/en/news/130-years/gustave-eiffel-and-his-collaborators), [история проекта](https://www.toureiffel.paris/en/the-monument/history).
 5. [Торгово-промышленная палата, версия 1864](https://www.tppra.org/news/publication/mayak-v-sukhume-chastichka-frantsii-v-stolitse-abkhazii-7843.html) — вторичное расхождение, не приоритет.
 Связи: [Сухумская набережная](SUKHUM_EMBANKMENT.md) · [Сухум](SUKHUM.md) · [Архитектура Сухума](SUKHUM_ARCHAEOLOGY_AND_URBAN_HISTORY.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Народный дом Хосты и Музей истории Хостинского района
 
@@ -47,8 +49,13 @@ status: working
 
 Осмотр музея обычно занимает около 45–60 минут. Сайт публикует действующие часы, льготы и временные выставки. Обращения за неопубликованным архивным материалом требуют отдельного согласования.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Официальный музей: история Народного дома и архивные сведения](https://dk243.esgms.ru/about/66), [о музее и фондах](https://dk243.esgms.ru/about/69), [главная страница](https://dk243.esgms.ru/).
 2. [Культура.РФ: постоянная экспозиция 2026](https://www.culture.ru/events/6425845/vystavka-khostinskii-raion-s-drevneishikh-vremen-do-sovremennosti?institute=6924), [лекция о Маяковском 24.07.2026](https://www.culture.ru/events/7083666/lekciya-vstrecha-s-mayakovskim?institute=6924).
 3. [История Хосты](KHOSTA_HISTORY.md), [Преображенский храм](../07_CHURCHES/KHOSTA_TRANSFIGURATION_CHURCH.md).
+
+</details>

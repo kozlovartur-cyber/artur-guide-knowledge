@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Аэропорт Сочи имени Виталия Севастьянова
 
@@ -29,6 +31,9 @@ status: working
 
 Аэропорт связан с [Адлерским вокзалом](ADLER_RAILWAY_STATION.md) транспортной историей курорта. Актуальный статус рейсов, расписание, доступ к терминалам и пересадки определяются информацией аэропорта и перевозчиков.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -37,3 +42,5 @@ status: working
 3. [Росавиация: указ №246 о присвоении имён](https://special.favt.gov.ru/novosti-aktualnaja-informacija?id=5464), [текст указа](https://www.garant.ru/products/ipo/prime/doc/72155492/).
 4. [МАИ: биография Севастьянова](https://history.mai.ru/personalities/item.php?id=114091), [Центр подготовки космонавтов: Севастьянов](https://www.gctc.ru/main.php?id=1129), [Музей истории Сочи: шахматная партия](https://sochimuseum-history.ru/blog/5/3805).
 5. [Адлерский вокзал](ADLER_RAILWAY_STATION.md), [парк Ривьера](../09_RUSSIAN_EMPIRE/RIVIERA_PARK.md).
+
+</details>

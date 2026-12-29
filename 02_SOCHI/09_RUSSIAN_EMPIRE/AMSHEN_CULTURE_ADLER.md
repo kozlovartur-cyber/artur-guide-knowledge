@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Амшенский двор и история амшенских армян Черноморского побережья
 
@@ -40,6 +42,9 @@ status: working
 
 Амшенский двор совмещает ресторанную и музейную функции. Посещение экспозиции, экскурсия и вход имеют условия оператора. Это стилизованный современный ансамбль, а не подлинный старинный двор.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Официальная история комплекса](https://amshen-dvor.ru/istoriya-kompleksa/), [музей](https://amshen-dvor.ru/muzej/), [контакты](https://amshen-dvor.ru/kontakty/).
@@ -47,3 +52,5 @@ status: working
 3. [Исследование армянской миграции, ЭО 2006 №1](https://eo.iea.ras.ru/wp-content/uploads/2006/01/eoarchive_2006_1_062_koriakin.pdf#page=1).
 4. [В. З. Акопян, Армянская епархия на Северном Кавказе и её приходы, 1717–1917](https://cyberleninka.ru/article/n/armyanskaya-eparhiya-na-severnom-kavkaze-i-ee-prihody-1717-1917/pdf#page=54).
 5. [Адлерское форелевое хозяйство](../10_SOVIET_SOCHI/ADLER_TROUT_FARM.md), [история Адлера](ADLER_HISTORY.md).
+
+</details>

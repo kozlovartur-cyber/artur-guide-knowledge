@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-27'
 status: working
 ---
+-->
 
 # Пицунда: правительственная резиденция и советский курорт
 
@@ -63,6 +65,9 @@ Oxygenium; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Ко�
 
 Номер объекта взят из карточки изображения; соответствие исторических номеров современным постройкам требует документального подтверждения.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Заявление Н. С. Хрущёва, 14.10.1964](https://docs.historyrussia.org/ru/nodes/487215-zayavlenie-n-s-hruscheva-v-tsk-kpss-ob-osvobozhdenii-ot-zanimaemyh-dolzhnostey-14-oktyabrya-1964-g), РГАНИ. Ф.2. Оп.1. Д.749. Л.103–104. Проверена карточка документа.
 2. *Исторический архив*, 1993, № 1, с. 3–4, [PDF](https://imwerden.de/pdf/istorichesky_arkhiv_1993_1__ocr.pdf#page=4), документальная публикация по АПРФ, составители Мельчин, Сигачев, Степанов. Проверен фрагмент введения.
@@ -78,3 +83,5 @@ Oxygenium; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Ко�
 - [Природоохранное ведомство](https://eco.apsny.land/index.php/prirodnye-obekty), [100-летие заповедной рощи, интервью директора 2026](https://www.apsnypress.info/ru/item/19162-zapovednik-pitsundskoj-sosnovoj-roshchi-otmechaet-100-letie) — индексированный фрагмент, полный сайт перенаправляет; не подтверждает документально юридические границы.
 - [Исторический архив 1993, документ №1–2](https://imwerden.de/pdf/istorichesky_arkhiv_1993_1__ocr.pdf#page=5); [записи Брежнева, т.3, 2016, прим.102](https://djvu.online/file/WNBLyjMzeFuzh); [Артамонов, история строительства](https://history.wikireading.ru/214222) — авторская реконструкция (оригинальные постановления не сверены).
 - [Дипломатические архивы Франции, FR MAE 208QO, д.673](https://archivesdiplomatiques.diplomatie.gouv.fr/media/ddb4adda-d2a2-4f4c-b9f8-4aa116ee154e.pdf#page=28), [Le Monde, сообщение 14.03.1974](https://www.lemonde.fr/archives/article/1974/03/14/m-brejnev-insiste-aupres-de-m-pompidou-sur-la-necessite-de-conclure-par-un-sommet-la-conference-sur-la-securite-europeenne_2513698_1819218.html); архивная опись и современная событию газета подтверждают 12–13 марта.
+
+</details>

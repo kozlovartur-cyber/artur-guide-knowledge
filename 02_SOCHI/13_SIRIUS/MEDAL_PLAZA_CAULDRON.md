@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Медальная площадь, чаша Олимпийского огня и Поющий фонтан
 
@@ -38,6 +40,9 @@ status: working
 
 Изменение конфигурации автодрома в 2023 было среди мер по улучшению связей с площадью. [Автодром](SIRIUS_AUTODROM.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Хоризонт-Иванов: собственный проект чаши, производитель конструкции](https://www.horizontivanov.com/projects/firebird-sochi/?pid=379) — 280 т, 48,5 м, монтаж.
@@ -48,3 +53,5 @@ status: working
 6. [История Олимпиады](../12_OLYMPICS/OLYMPIC_HISTORY_2014.md), [Фишт](../12_OLYMPICS/FISHT_STADIUM.md), [фотогалерея](../../07_MEDIA/SOCHI_OLYMPIC_PARK_PHOTOS.md).
 
 7. [МОК: справочник зимних Игр, редакция 16.07.2026, с.9](https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf#page=9) — официальное подтверждение Родниной и Третьяка.
+
+</details>

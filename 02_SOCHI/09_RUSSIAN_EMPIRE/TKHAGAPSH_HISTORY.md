@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Тхагапш: Божьи Воды, аул Кирова и историческая мечеть
 
@@ -42,6 +44,9 @@ status: working
 
 В 1939 году в Тхагапше собирали материалы этнографы Евгений Шиллинг и Сергей Токарев. Найденные ими фотодокументы спустя десятилетия использованы В.В. Штыбиным для научной переоценки молитвенных крестов причерноморских шапсугов. Описание и оговорки — в [отдельной главе о джорах и тапши](../04_INDIGENOUS_PEOPLES/SHAPSUG_SACRED_OBJECTS.md). Это интересный повод рассказать о разных слоях духовной истории края, не навешивая на нынешних жителей исторические религиозные ярлыки.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [И.А. Тверитинов, 1992, с. 21](https://eo.iea.ras.ru/wp-content/uploads/1992/01/eoarchive_1992_1_021_tveritinov.pdf#page=1).
@@ -50,3 +55,5 @@ status: working
 - [«Архитектура Сочи», 2010](https://arch-sochi.ru/2010/07/mechet-otkryvaetsya-posle-restavracii/) · [сообщение об открытии](https://vestikavkaza.ru/news/23332.html).
 - [Кадастр СНП, с.183](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=183).
 - [Лазаревское](LAZAREVSKOE_HISTORY.md) · [шапсуги](../04_INDIGENOUS_PEOPLES/SHAPSUGS_AND_BLACK_SEA_AULS.md).
+
+</details>

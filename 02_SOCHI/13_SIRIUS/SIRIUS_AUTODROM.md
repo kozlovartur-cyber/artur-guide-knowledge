@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Сириус Автодром — гоночная история Олимпийского парка
 
@@ -25,9 +27,14 @@ status: working
 
 В материалах администрации 2023 упоминается автомобильная коллекция Ника Панули: гоночные машины, экипировка пилотов и современное искусство с автоспортивной тематикой. Режим музея и допуск на гоночное покрытие зависят от действующей программы оператора.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Formula 1: российский Гран-при, история и Тильке](https://www.formula1.com/en/racing/2021/russia), [официальный результат 2014](https://www.formula1.com/en/results/2014/races/913/russia/race-result), [Кубок конструкторов 2014](https://www.formula1.com/en/latest/article/race-hamilton-triumphs-mercedes-secure-constructors-crown.6c8IHP0FfksiAy1InvBGNr.6c8IHP0FfksiAy1InvBGNr).
 2. [Formula 1: сотая победа Хэмилтона и восемь побед Mercedes](https://www.formula1.com/en/latest/article/russian-grand-prix-facts-and-stats-2021-hamilton-hits-f1-century.2tYr9Ww3JShpsdnE6lJZAm), [результат 2021](https://www.formula1.com/en/results/2021/races/1077/russia/race-result).
 3. [Сириус: изменение трассы 2023](https://sirius-ft.ru/tpost/aprx6v2i71-v-siriuse-nachalis-raboti-po-izmeneniyu), [11-летие автодрома в 2025](https://sirius-ft.ru/tpost/gonki-drayv-i-tvorchestvo-sirius-avtodrom-otmechaet-svoy-odinnadtsatyy-den-rozhdeniya).
 4. [Медальная площадь](MEDAL_PLAZA_CAULDRON.md), [Фишт](../12_OLYMPICS/FISHT_STADIUM.md).
+
+</details>

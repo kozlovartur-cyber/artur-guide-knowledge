@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Навагинская: как появилась главная пешеходная улица Сочи
 
@@ -22,6 +24,9 @@ status: working
 
 Поэтому при прогулке рядом с современными пальмами и фонтанами видны и элементы более старого градостроительного замысла. Башня [железнодорожного вокзала](RAILWAY_STATION.md) и шпиль [морского вокзала](MARINE_STATION.md) были его композиционными ориентирами, хотя одновременно их видно не с каждой точки улицы. С Навагинской удобно выходить к [Платановой аллее и историческим кварталам](../09_RUSSIAN_EMPIRE/HISTORIC_CITY_QUARTERS.md). Происхождение именно названия улицы требует документа о его присвоении; совпадение с Навагинским укреплением и названием полка пока не позволяет установить точную историю топонима.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -29,3 +34,5 @@ status: working
 - [И.В. Ярошевский, книга «Архитектура и власть», 2001, републикация](https://arch-sochi.ru/2010/10/igor-yaroshevskiy-proekt-modernizatsii-torgovoy-galerei/).
 - [Проект пешеходной зоны в 2013](https://arch-sochi.ru/2013/08/peshehodnaya-zelyonaya-zona-na-ul-navaginskaya-dva-shaga-do-mechtyi/) · [микрорайоны, 2022](https://arch-sochi.ru/2022/12/proshloe-i-budushhee-mikrorajony-sochi/).
 - [Морской вокзал](MARINE_STATION.md) · [железнодорожный вокзал](RAILWAY_STATION.md) · [Платановая аллея и кварталы](../09_RUSSIAN_EMPIRE/HISTORIC_CITY_QUARTERS.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Светлана: пансион Фронштейна, дача Якобсона и развитие курортного района
 
@@ -36,6 +38,9 @@ status: working
 
 Жилая вилла, ранний пансион, дача-лечебница и санаторный комплекс — разные типы курортной архитектуры. Их исторические фасады можно сопоставить с расположенным поблизости советским виадуком; доступ на закрытые участки здравницы определяется её правилами.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Санаторий «Светлана»: история, участки и досье зданий](https://svetlana-sochi.ru/about/history/) · [юбилейная публикация](https://svetlana-sochi.ru/news/120-let/).
@@ -43,3 +48,5 @@ status: working
 - [Муниципальный перечень, решение №202](https://www.kontur-extern.ru/info/normativ/document/130/5077-reshenie-gorodskogo-sobraniya-sochi-krasnodarskogo-kraya-ot-29-12-2009-n-202); [паспорт города 2024, с.72](https://sochi.ru/gorod/obshchaya-informatsiya/pasport-goroda-sochi/%D0%A1%D0%BE%D1%87%D0%B8_%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82_1%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%202024.pdf#page=72).
 - [Библиотека Сочи, исторические улицы, с.8](https://library-sochi.ru/pic/f-640.pdf#page=8).
 - [Верещагин, 1874](../../06_SOURCES/VERESHCHAGIN_1874.md) · [Приморский парк и парк Фрунзе](PRIMORSKY_AND_FRUNZE_PARKS.md) · [курортные виадуки](../15_ENGINEERING/SOCHI_MATSESTA_VIADUCTS.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Поцелуевский гастроном: утраченный торговый дом Черномордиковых
 
@@ -33,6 +35,9 @@ status: working
 
 Старинное здание исчезло в начале 2000-х, однако рядом сохранился исторический телеграф. Старые фотографии помогают увидеть разницу между утраченной дореволюционной торговой постройкой и новым зданием на её месте.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Архитектура Сочи, 2012](https://arch-sochi.ru/2012/11/torgovyiy-tsentr-potseluevskiy-na-ulitse-voykova-proshloe-i-budushhee/).
@@ -40,3 +45,5 @@ status: working
 - [ЦБС Сочи, календарь памятных дат](https://library-sochi.ru/pic/f-1117.pdf#page=3), [библиотечный сборник о почётных гражданах](https://library-sochi.ru/pic/f-542.pdf#page=13).
 - [Сочинские медиа, 2014, вопросы статуса участка](https://sochi.media/2014/04/05/poteryannyj-gastronom/) — журналистская публикация, не действующий правовой акт.
 - [Исторические кварталы](HISTORIC_CITY_QUARTERS.md) · [Центральный рынок](../10_SOVIET_SOCHI/SOCHI_CENTRAL_MARKET.md).
+
+</details>

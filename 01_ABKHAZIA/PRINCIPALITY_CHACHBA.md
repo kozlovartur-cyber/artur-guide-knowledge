@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Абхазское княжество и владетельный дом Чачба (Шервашидзе): до 1810 года
 
@@ -34,9 +36,14 @@ status: working
 
 Подробнее: [Лыхны](../03_LOCATIONS/LYKHNY.md) и [княжество 1810–1864](HISTORY_PRINCIPALITY_1810_1864.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. J. Giunashvili. [ABḴĀZ, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/abkaz/).
 2. [Официальная историческая справка МИД Абхазии](https://www.mfaapsny.org/ru/helpful-information/history/) — версия национальной историографии, сопоставлять с научными работами.
 3. [J. Karalidze, Migration of Abkhazians..., 2022](https://yearbook.openjournals.ge/index.php/kly/article/view/6982) — контекст дипломатических конфликтов.
 4. [A. Saparov, From Conflict to Autonomy in the Caucasus, 2014, гл.1](https://abkhazworld.com/aw/Pdf/From_Conflict_to_Autonomy_in_the_Caucasus_Arsene_Saparov.pdf#page=43).
 5. И. Долидзе. [Лыхны, Православная энциклопедия](https://pravenc.ru/text/2110946.html).
+
+</details>

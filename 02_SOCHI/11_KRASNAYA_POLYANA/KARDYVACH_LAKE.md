@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Озеро Кардывач — истоки Мзымты
 
@@ -36,6 +38,9 @@ status: working
 
 Кардывач — отдельное путешествие по официальному маршруту №9 Кавказского заповедника, а не объект зимнего автомобильного тура. Доступ обычно ограничен бесснежным сезоном, правилами национального парка и заповедника.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и фотографии
 
 - [Государственный доклад края, 2023, с.41](https://sitcek.ru/wp-content/uploads/doklad-oos-2023.pdf#page=41), [официальный паспорт маршрута №9](https://www.kavkazzapoved.ru/routes/no-9-urochische-engelmanovy-polyany-ozero-kardyvach).
@@ -44,3 +49,5 @@ status: working
 - [РАН: экспедиция 2024](https://new.ras.ru/press-center/k-ozyeram-kavkazskogo-zapovednika-proveli-pervuyu-s-sovetskikh-vremyen-ekoekspeditsiyu/) · [Почвенный институт им. Докучаева](https://esoil.ru/events/fieldwork/caucasus_reserve_expedition/).
 - [Субтропический научный центр РАН, видео 2026](https://subtropras.ru/2026/09/%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D1%80%D0%BE%D0%BB%D0%B8%D0%BA-%D0%BE%D0%B1-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%80%D0%B4%D1%8B%D0%B2%D0%B0%D1%87/).
 - [Минеральные источники верхней Мзымты](UPPER_MZYMTA_MINERAL_SPRINGS.md) · [Ачишхо и озёра Хмелевского](ACHISHKHO_KHMELEVSKY_LAKES.md) · [Ацангуары Аибги](../05_MEDIEVAL/AIBGA_ATSANGUARS.md).
+
+</details>

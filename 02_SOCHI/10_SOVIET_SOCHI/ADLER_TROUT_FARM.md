@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Племенной форелеводческий завод «Адлер» в Казачьем Броде
 
@@ -39,6 +41,9 @@ status: working
 
 Экскурсия по установленному производственному маршруту занимает около 40–60 минут. Часы, билеты, правила кормления рыб и возможность посещения публикует [оператор](https://forelevoe-hozyaistvo.ru/ekskursii/). Рыбалка — отдельная услуга.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Росрыболовство, 10.11.2017](https://fish.gov.ru/otrasl-v-tsifrakh/2017/11/10/v-sochi-obsudili-voprosy-regulirovaniya-rybolovstva-i-vosproizvodstva-vodnykh-bioresursov/) — 1964, проектная мощность, линии форели.
@@ -46,3 +51,5 @@ status: working
 3. [Оператор предприятия](https://forelevoe-hozyaistvo.ru/), [породы форели](https://forelevoe-hozyaistvo.ru/porody-foreli/), [реорганизация 2019](https://forelevoe-hozyaistvo.ru/news/reorganizacziya-plemennoj-forelevodcheskij-zavod-adler/).
 4. [Отраслевая справка о статусе 1993/1995](https://akvakultura.ru/company?id=55&print=).
 5. [Мзымта](../14_NATURE/MZYMTA_RIVER.md), [Амшенский двор](../09_RUSSIAN_EMPIRE/AMSHEN_CULTURE_ADLER.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Долина Аше и водопады Псыдах и Шапсуг
 
@@ -22,9 +24,14 @@ status: working
 
 В 2024 году национальный парк сообщил об обновлении настилов, лестниц и мостов. Указанная длина 1,3 км относится к тропе на водопадах, не ко всем дорогам в долине. Условия проезда и посещения зависят от погоды и действующих разрешений. При паводках или неблагоприятной погоде посещение отменяется; доступ возможен только по оборудованным маршрутам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
 1. [СНП: официальный паспорт Псыдах и Шапсуг](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/vodopady-psydakh-i-shapsug/).
 2. [Кадастровые сведения 2025, с.178](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=178).
 3. [СНП: реконструкция троп, 2024](https://npsochi.ru/news/33-vodopada-vodopady-psydakh-i-shapsug-zmeykovskie-vodopady-stoimost-biletov-na-obekty-uvelichitsya-/); [пропуска и отдельные билеты](https://npsochi.ru/tickets/propusk/).
+
+</details>

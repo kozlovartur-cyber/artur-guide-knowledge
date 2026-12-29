@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Псоу: восточная речная долина Сочи и водораздел Аибги
 
@@ -21,6 +23,9 @@ status: working
 
 В нижней части бассейна исследовано [Нижнешиловское поселение](../01_PREHISTORY/NIZHNESHILOVSKAYA_SITE.md), свидетельство древнего населения края. История местных [садзских обществ](../04_INDIGENOUS_PEOPLES/SADZ_AND_MOUNTAIN_ABKHAZ_COMMUNITIES.md) также предшествует современным политическим границам. Часть Псоу ныне служит линией фактического пограничного контроля между Россией и Абхазией, международный статус которой является спорным. Действующий порядок пересечения границы требует отдельной проверки. Посещение охраняемых приграничных территорий и горных маршрутов возможно только в разрешённом порядке.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -28,3 +33,5 @@ status: working
 - [М.А. Ренева, «Обзор гидронимов СНП», 2023, табл.1](https://npsochi.ru/upload/iblock/be1/yvakaerqth55qh83nxdfk7spqw01rtum.pdf#page=5).
 - [СНП: физико-географические и гидрологические сведения, с.76](https://npsochi.ru/upload/iblock/266/7y4c9qrkzfwc8uq0611krjcp1e3bhequ.pdf#page=76).
 - [Аибга](../11_KRASNAYA_POLYANA/AIBGA_RIDGE.md) · [Менделиха](../11_KRASNAYA_POLYANA/MENDELIKHA_WATERFALLS.md) · [Мзымта](MZYMTA_RIVER.md) · [древние общества садзов](../04_INDIGENOUS_PEOPLES/SADZ_AND_MOUNTAIN_ABKHAZ_COMMUNITIES.md).
+
+</details>

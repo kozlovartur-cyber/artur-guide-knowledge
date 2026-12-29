@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Олимпийский стадион «Фишт» — от церемоний к футболу
 
@@ -28,9 +30,14 @@ status: working
 
 Уже в 2018 Фишт принял шесть матчей чемпионата мира: четыре групповых, 1/8 финала и четвертьфинал. 15 июня Португалия сыграла с Испанией 3:3 — все три гола португальцев забил Криштиану Роналду. 7 июля Россия и Хорватия сыграли вничью 2:2 после дополнительного времени, а хорваты выиграли 4:3 по пенальти. Денис Черышев забил один из памятных голов турнира. FIFA указывает вместимость 44 287 мест для турнирной конфигурации 2018 года; Populous округляет её примерно до 45 тысяч. Это не постоянная вместимость во всех режимах.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Populous: Fisht Stadium and Sochi 2014](https://populous.com/showcases/fisht-olympic-sochi-stadium-2014) — автор проекта, замысел и конфигурации.
 2. [РФС: стадион Фишт](https://www.rfs.ru/stadium/31) — архитектурная история и первые футбольные матчи.
 3. [FIFA: паспорт стадиона](https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/fisht-stadium-2664632), [Португалия — Испания](https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/portugal-spain-russia-2018-world-cup-at-home-3069617), [Россия — Хорватия](https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/croatia-show-nerves-of-steel-to-make-semis).
 4. [Прибрежный кластер](COASTAL_CLUSTER.md), [фотоархив Олимпийского парка](../../07_MEDIA/SOCHI_OLYMPIC_PARK_PHOTOS.md).
+
+</details>

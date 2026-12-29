@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Национальная картинная галерея Абхазии: история утраты и возрождения
 
@@ -32,9 +34,14 @@ status: working
 
 25 августа 2026 года открылась выставка Батала Джапуа «Аиаҵәа». Художник связывает название с абхазским словом, передающим сине-зелёную цветовую сферу. На ней было 33 работы, экспозиция планировалась примерно на два месяца. Галерея снова проводит персональные выставки, но конкретные экспозиции меняются. Реставрационные помещения не общедоступны, использование современных картин в рекламе требует проверки прав.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Апсныпресс, интервью директора: последствия и консервация, 2025](https://www.apsnypress.info/ru/item/14327-natsionalnaya-kartinnaya-galereya-god-spustya-posledstviya-uroki-i-nadezhdy).
 2. [История галереи к 62-летию, 17.03.2026](https://sputnik-abkhazia.ru/20260317/1061706038.html).
 3. [Открытие здания, 11.07.2025](https://abkhazinform.com/item/24998-natsionalnaya-kartinnaya-galereya-otkrylas-v-sukhume), [выставка спасённых работ, 23.07.2025](https://www.apsnypress.info/ru/item/16609-v-natsionalnoj-kartinnoj-galeree-otkrylas-vystavka-vozrozhdenie-galerei).
 4. [Выставка Батала Джапуа, 25.08.2026](https://sputnik-abkhazia.ru/20260825/1065179908.html).
 Связи: [Государственный музей](ABKHAZ_STATE_MUSEUM.md) · [Абхазский драмтеатр](SUKHUM_DRAMA_THEATRE.md) · [Сухум](SUKHUM.md).
+
+</details>

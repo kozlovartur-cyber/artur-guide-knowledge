@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Санаторий имени Серго Орджоникидзе: дворец для отдыха и загадка фонтана
 
@@ -85,6 +87,9 @@ status: working
 
 Исторические фотографии [РГАНТД](https://rgantd.ru/vystavki/archive-ntd/razdel-2.htm) позволяют сравнить строительство и ранний облик ансамбля. Памятник рассказывает о масштабах советского курорта, но реставрация и охрана требуют ограничения доступа.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Чекерес О. Ю. Строительство санатория «Наркомтяжпром» (5 декабря 1932 г. — 6 ноября 1937 г.). Gardarika, 2015, №1, с.33–39. [DOI](https://doi.org/10.13187/gard.2015.2.33) · [даты, смета](https://oaji.net/pdf.html?n=2015%2F1533-1429705783.pdf#page=2) · [строительство](https://oaji.net/pdf.html?n=2015%2F1533-1429705783.pdf#page=3) · [архитектура](https://oaji.net/pdf.html?n=2015%2F1533-1429705783.pdf#page=4) · [архивные реквизиты](https://oaji.net/pdf.html?n=2015%2F1533-1429705783.pdf#page=5). Проверены индексированные страницы научной статьи.
@@ -97,3 +102,5 @@ status: working
 8. [Архитектура Сочи, ноябрь 2025, сообщение о совещании Минстроя](https://arch-sochi.ru/2025/11/glava-minstroya-rossii-provyol-soveshhanie-po-voprosam-razvitiya-infrastrukturnogo-i-zhilishhnogo-stroitelstva-sochi/).
 
 [История Мацесты](../09_RUSSIAN_EMPIRE/MATSESTA.md) · [К указателю Сочи](../README.md).
+
+</details>

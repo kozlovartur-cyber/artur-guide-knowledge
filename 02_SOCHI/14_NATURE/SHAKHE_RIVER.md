@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Шахе: горная река, долина шапсугов и жизнь галечников
 
@@ -27,6 +29,9 @@ status: working
 
 Верховья Шахе связаны с заповедником, а свободный проезд туда не гарантирован. На экскурсии допустимо наблюдение с общественных открытых точек, пересечение русла при изменчивом уровне воды опасно.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -35,3 +40,5 @@ status: working
 - Г.И. Остапенко, К.А. Гузенко, Р.А. Ротай, Е.Ф. Чебанова. «Защита берегов от размыва на реке Шахе», [КубГАУ, PDF с.174](https://kubsau.ru/upload/science/second-inter-eco-2019.pdf#page=174).
 - [Питание реофильных рыб Шахе, научная статья](https://sciup.org/pitanie-reofilnyh-vidov-ryb-v-reke-shahe-chernomorskoe-poberezhe-severo-zapadnogo-148199160).
 - [Головинка](../09_RUSSIAN_EMPIRE/GOLOVINKA_AND_TULIP_TREE.md) · [Солохаул](../09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md) · [33 водопада](THIRTY_THREE_WATERFALLS.md) · [шапсуги](../04_INDIGENOUS_PEOPLES/SHAPSUGS_AND_BLACK_SEA_AULS.md).
+
+</details>

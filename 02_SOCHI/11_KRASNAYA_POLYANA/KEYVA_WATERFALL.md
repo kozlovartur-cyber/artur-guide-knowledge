@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Водопад Кейва
 
@@ -24,6 +26,9 @@ status: working
 
 Водопад расположен на лесном ручье среди влажного широколиственного леса, мхов и тенистых скал. Его часто называют непересыхающим и незамерзающим, но количество воды, состояние тропы и льда меняются в зависимости от сезона. В кадастровом описании национального парка зафиксирован маршрут длиной 4 км с набором высоты около 550 м. Это полноценная пешая прогулка по горам, а не остановка на обычной автомобильной экскурсии. Маршрут значится в официальном перечне под №88, и парк сообщал об уборке его территории в мае 2026 года. В зимний период доступность тропы, наличие льда и пропуска проверяются отдельно.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и фотографии
 
 - [Кадастровые сведения СНП, с.182](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=182), [официальный перечень маршрутов](https://npsochi.ru/upload/iblock/d3e/wp6z24hofszzjyiu7t1rq8gfawasfb7j.pdf#page=5).
@@ -31,3 +36,5 @@ status: working
 - [FunSochi](https://funsochi.ru/summer/trekking/vodopad-keiva) · [Туристер](https://www.tourister.ru/world/europe/russia/city/krasnaya-polyana/waterfall/36406) — история названия.
 - [Фото объекта на Wikimedia Commons](https://commons.wikimedia.org/wiki/File%3A%D0%92%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4_%D0%9A%D0%B5%D0%B9%D0%B2%D0%B0.jpg) (внешняя ссылка).
 - [Музей и школьные походы Цхомария](KRASNAYA_POLYANA_HISTORY_MUSEUM.md) · [Эстосадок и дом Таммсааре](ESTOSADOK_TAMMSAARE.md) · [Ачишхо](ACHISHKHO_KHMELEVSKY_LAKES.md).
+
+</details>

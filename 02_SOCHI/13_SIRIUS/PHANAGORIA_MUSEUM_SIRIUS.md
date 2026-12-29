@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Филиал музея-заповедника «Фанагория» в Сириусе: Боспор, античность и археология
 
@@ -48,6 +50,9 @@ status: working
 
 Для осмотра с рассказом обычно потребуется около 60–90 минут. Музей публикует действующий режим и сеансы на своей официальной карточке; в старых справочниках встречается другой график. Экспозиция меняется, и наличие отдельных предметов не гарантировано.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Сириус: открытие филиала 09.07.2021](https://sochisirius.ru/news/4621); [официальный сайт музея, филиал](https://phanagoria-museum.ru/sochi).
@@ -56,3 +61,5 @@ status: working
 4. [ИА РАН: древнеперсидская надпись](https://archaeolog.ru/online-museum/onlayn-vystavka-svideteli-proshlogo-iskusstvo-i-remeslo-v-arkheologicheskikh-nakhodkakh/drevnepersidskaya-nadpis), [Гипанис-4: спор Дарий/Ксеркс](https://archaeolog.ru/press/pubs/gipanis-4-fanagoriya-ot-persov-do-khristianstva), [Древности Боспора 31, 2026, с.78](https://archaeolog.ru/media/periodicals/drevnosti-bospora/DB31.pdf#page=78).
 5. [ИА РАН: открытие и датировка ранних монет](https://archaeolog.ru/press/news/desyat-samykh-yarkikh-otkrytiy-instituta-arkheologii-ran-v-2020-g), [том 8, 2020](https://archaeolog.ru/el-bib/el-cat/el-series/fanagoria/phanagoria-8).
 6. [Университет Сириус: древняя ДНК Фанагории, 2026](https://siriusuniversity.ru/media/news/uchyenye-siriusa-prochitali-dnk-zhiteley-drevney-fanagorii/?special_version=N) — сообщение научной организации; полную статью и методы отдельно сверить при подготовке научной лекции.
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Панорамы гида: Сочи, Красная Поляна, Кардывач
 
@@ -132,6 +134,9 @@ status: working
 
 [Сочи](../../07_MEDIA/SOCHI_PHOTOS.md), [Мацеста](../../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md), [Красная Поляна](../../07_MEDIA/KRASNAYA_POLYANA_PHOTOS.md), [Ахцу](../../07_MEDIA/AHCU_ROAD_PHOTOS.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [СНП, Орлиные скалы](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/orlinye-skaly/) и [паспорт, стр. 3, §2.9](https://npsochi.ru/upload/medialibrary/62f/wu5ew65rffe4p3grdyn8j95fdg3160ok.pdf#page=3): виды, координаты; числовые ошибки сверены отдельно.
@@ -161,3 +166,5 @@ status: working
 
 
 Дополнительный [географический паспорт Аибги](../11_KRASNAYA_POLYANA/AIBGA_RIDGE.md) различает гору Аибга, курортные вершины и более широкую горную систему; [Бзерпинский карниз](../11_KRASNAYA_POLYANA/BZERPINSKY_CORNICE.md) — вид на Аибгу, Чугуш, Псеашхо и Ачишхо по паспорту №8а. Углы и направления с этой площадки самостоятельно не определены.
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # «Айсберг» — фигурное катание и шорт-трек
 
@@ -26,6 +28,9 @@ status: working
 
 В апреле 2014 дворец, отдельный тренировочный центр и трамплины Русские горки «Юг Спорт» получил в оперативное управление (справка учреждения 2020). В ранних проектах обсуждалось превращение Айсберга в велотрек, но эту идею не реализовали. В 2015 здесь проводили ледовое шоу «Год после Игр». Ретроспектива администрации Сириуса 2026 года подтверждает работу хоккейных и фигурных клубов и занятий спортивной школы. Тренировки не обязательно открыты зрителям; посещение зависит от афиши и режима доступа.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [ISU Grand Prix Final 2012: официальный архив результатов](https://results.isu.org/results/gpf1213/index.htm), 6–9 декабря, Iceberg.
@@ -33,3 +38,5 @@ status: working
 3. [МОК: Magic moments, обзор Игр](https://www.olympics.com/ioc/news/magic-moments-a-glance-back-at-sochi-2014); [Iceberg Skating Palace](https://www.olympics.com/ioc/news/iceberg-skating-palace).
 4. [Юг Спорт: олимпийское наследие, 2020](https://www.yug-sport.ru/about/news/shest-let-nazad-startovali-zimnie-olimpijskie-igry-v-sochi).
 5. [Сириус: ретроспектива 2026](https://sirius-ft.ru/tpost/dvenadtsat-let-spustya-vspominaem-pervye-zimnie-olimpiyskie-igry-v-rossii).
+
+</details>

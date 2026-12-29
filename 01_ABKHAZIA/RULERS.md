@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -9,6 +10,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Правители Абхазии и Абхазского царства
 
@@ -40,16 +42,6 @@ status: working
 Историки по-разному читают ранние хроники
 Существуют разные интерпретации ранних хроник и генеалогии Леонов. Giuli Alasania (2007) оспаривает распространённое прочтение свидетельств о двух Леонах VIII века. А. В. Аргун предлагает подробную реконструкцию двух последовательных правителей. Генеалогия и последовательность ранних правителей остаются предметом дискуссии.
 
-## Источники
-1. Baumer, Christoph. *History of the Caucasus. Volume I: At the Crossroads of Empires*. 2021. Appendix III, pp. 310–311; note 63, p. 337.
-2. Rapp, Stephen H. *Studies in Medieval Georgian Historiography: Early Texts and Eurasian Contexts*. 2003. *Divan of the Ap’xazian Kings*, pp. 481–484.
-3. Аргун А. В. *Путешествие в глубь веков по Музею Абхазского царства. Летопись абхазских царей*. Новый Афон, 2021.
-4. Giunashvili, Jamshid. “ABḴĀZ.” *Encyclopaedia Iranica*, 1982/2018.
-5. Alasania, Giuli. “On the Personality of the Creator of the Abkhaz Kingdom.” *Bulletin of the Georgian National Academy of Sciences*, vol. 175, no. 3, 2007.
-
-25.12.2026: список сопоставлен строка за строкой с [текстом приложения III, с.310–311](https://lib.ysu.am/open_books/413858_1.pdf#page=316). Даты совпадают; Baumer отдельно исключает Баграта II из своей общей оговорки о приблизительности. Это сверка одного научного списка, а не независимое доказательство каждого царствования. [Общий исторический очерк](HISTORY_ANTIQUITY_TO_KINGDOM.md) · [Заметка о Леонах](RESEARCH_NOTES_LEON_I_II_III.md).
-
-
 ## Сравнительная хронология по А.Ю. Виноградову
 
 В [работе «Абхазское царство — опыт политогенеза», с.52](https://id.hse.ru/data/2026/05/19/200634942/Polystoria_Tsari_text_site1.pdf#page=52) приведены отдельные исторические хронологии (Вахушти, Такаишвили, Гуливици, Туманов, Лордкипанидзе и Виноградов). Авторская колонка отличается от предыдущей таблицы по ряду дат, что особенно заметно при сопоставлении царствований Леона II, Георгия II и Леона III. 
@@ -75,3 +67,17 @@ status: working
 ## Владетельный дом Чачба (отдельный период)
 
 Позднее владетельное княжество и Абхазское царство IX–X веков относятся к разным политическим эпохам. [Чачба до 1810](PRINCIPALITY_CHACHBA.md) — контекст, Келеш-бей (до гибели 1808), Аслан-бей и борьба за владение 1808–1810; [1810–1864](HISTORY_PRINCIPALITY_1810_1864.md) — официально признанный Георгий 1810–1821, Дмитрий 1821–1822, Михаил 1823–1864 (умер в 1866). Признание князя 1810, международная дипломатия последующих лет и прямое управление 1864 — раздельные события. В источниках датировка вступления владетелей и степень власти по отдельным регионам различаются.
+
+<details>
+<summary>Источники</summary>
+
+## Источники
+1. Baumer, Christoph. *History of the Caucasus. Volume I: At the Crossroads of Empires*. 2021. Appendix III, pp. 310–311; note 63, p. 337.
+2. Rapp, Stephen H. *Studies in Medieval Georgian Historiography: Early Texts and Eurasian Contexts*. 2003. *Divan of the Ap’xazian Kings*, pp. 481–484.
+3. Аргун А. В. *Путешествие в глубь веков по Музею Абхазского царства. Летопись абхазских царей*. Новый Афон, 2021.
+4. Giunashvili, Jamshid. “ABḴĀZ.” *Encyclopaedia Iranica*, 1982/2018.
+5. Alasania, Giuli. “On the Personality of the Creator of the Abkhaz Kingdom.” *Bulletin of the Georgian National Academy of Sciences*, vol. 175, no. 3, 2007.
+
+25.12.2026: список сопоставлен строка за строкой с [текстом приложения III, с.310–311](https://lib.ysu.am/open_books/413858_1.pdf#page=316). Даты совпадают; Baumer отдельно исключает Баграта II из своей общей оговорки о приблизительности. Это сверка одного научного списка, а не независимое доказательство каждого царствования. [Общий исторический очерк](HISTORY_ANTIQUITY_TO_KINGDOM.md) · [Заметка о Леонах](RESEARCH_NOTES_LEON_I_II_III.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Алахадзы: три древних храма и хозяйство Николая Игумнова
 
@@ -62,6 +64,9 @@ status: working
 
 [Пицунда](PITSUNDA.md) · [Мюссера](MUSSERA_LIANOZOV.md) · [маршрут](../04_ROUTES/PITSUNDA_MUSSERA_ALAKHADZY.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Л. Г. Хрушкова, КСИА, вып. 209, с. 104–105](https://archaeolog.ru/media/books_ksia/ksia_209.pdf#page=105) — археологические данные о базилике, размеры, перестройки; просмотрен соответствующий фрагмент.
 2. ГлавУпДК при МИД / Департамент культурного наследия Москвы. [Проект информационной надписи на доме Игумнова, 2022](https://www.mos.ru/upload/documents/files/7263/BYakimanka_43-1infdoskabyklet2022-03-23.pdf#page=3), раздел общих сведений. Проверены архитекторы, место и отделка.
@@ -70,3 +75,5 @@ status: working
 5. Рабочий материал «Пицунда, Алахадзы и Мюссера» (15.12.2026) — ранние заметки; источники сверены выборочно.
 
 - [Чирикба, словарь 2022, с.399](https://abkhazworld.com/aw/Pdf/v_chirikba_dictionary_of_geographical_names_of_abkhazia_and_other_states.pdf#page=400).
+
+</details>

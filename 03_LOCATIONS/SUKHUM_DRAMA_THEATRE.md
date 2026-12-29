@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Абхазский драмтеатр имени Самсона Чанба: от роликового катка до национальной сцены
 
@@ -43,9 +45,14 @@ status: working
 
 Источник: М. Кокоскир, «Архитектура Сухума в прессе и документах советского периода. 1920–1955 годы», Сухум, 2024, с. 82–87 (по предоставленной книге); воспоминания Левинтаса «Столичные грифоны» из переданного одностраничного материала.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [А. Агумаа, Старый Сухум, 2016, с.104–105](https://abkhazworld.com/aw/Pdf/Agumaa_A_Stariy_Sukhum_2016.pdf#page=53).
 2. [Официальная история театра](https://apsuatheatre.com/ru/v-nachalo/istoriya), [здание и вместимость](https://apsuatheatre.com/ru/v-nachalo/zdanie-teatra), [актуальная афиша](https://apsuatheatre.com/ru/).
 3. [«Махаджиры», официальный спектакль](https://apsuatheatre.com/ru/about/item/135-makhadzhiry).
 4. [Sputnik 2019, фасад и интервью сотрудника](https://sputnik-abkhazia.ru/20190623/Lyudi-teatra-chi-byusty-ustanovleny-vdol-fasada-zdaniya-Abkhazdrama-1027710694.html), [история реконструкции 2016](https://sputnik-abkhazia.ru/20160507/1018174021.html).
 Связи: [Сухумская набережная](SUKHUM_EMBANKMENT.md) · [Сухум](SUKHUM.md) · [Национальная картинная галерея](SUKHUM_ART_GALLERY.md).
+
+</details>

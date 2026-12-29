@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Курортный ансамбль Пицунды: семь высоток, модернизм и штормы 1969 года
 
@@ -43,6 +45,9 @@ status: working
 
 Архитектуру можно увидеть с разрешённых участков побережья. Доступ на территорию и работу корпусов определяют действующие правила и сезон; посещение технических зон и крыш не является обычной частью экскурсии.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. М.В. Посохин, «Новый черноморский курорт — Пицунда», *Архитектура СССР*, 1960, №3. [Оглавление журнала](https://books.totalarch.com/magazines/architecture_ussr/1960_03), [оцифрованная страница проекта](https://fliphtml5.com/xqknl/dpze/architecture_ussr_1960_03/61/).
@@ -53,3 +58,5 @@ status: working
 6. [Официальная публикация о дате открытия и исторических сюжетах](https://kurort-pitsunda.org/novosti/5-noyabrya-1967-goda-byl-otkryt-kurortnyj-kompleks-piczunda/) — ретроспективный материал.
 
 [Пицунда](PITSUNDA.md) · [Заповедник](PITSUNDA_MUSSERA_RESERVE.md) · [Гагра](GAGRA.md) · [Советское курортное хозяйство](../01_ABKHAZIA/SOVIET_RESORT_HISTORY.md).
+
+</details>

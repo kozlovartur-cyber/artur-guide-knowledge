@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Центральный стадион имени Славы Метревели: спортивный Сочи до 2014 года
 
@@ -26,6 +28,9 @@ status: working
 
 Прибрежная спортивная база и десятилетия опыта тренировочных сборов составили часть спортивной инфраструктуры города задолго до Олимпиады. После 2018 года здесь продолжали проводить футбольные сборы. Это иной объект, чем олимпийский [«Фишт»](../12_OLYMPICS/FISHT_STADIUM.md) в Сириусе; оба хорошо дополняют историю, представленную в [Музее спортивной славы](../12_OLYMPICS/SOCHI_SPORTS_GLORY_MUSEUM.md). Доступ на поле и в тренировочные помещения регулируется оператором, посещение трибун зависит от мероприятий.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -34,3 +39,5 @@ status: working
 - [«Юг Спорт»: 60-летие Кубка Европы](https://www.yug-sport.ru/about/news/v-sochi-sostoyalos-torzhestvennoe-meropriyatie-posvyashchennoe-60-letiyu-so-dnya-pobedy-sbornoj-komandy-sssr-v-kubke-evropy-po-futbolu).
 - [Архитектурная хронология](https://arch-sochi.ru/2019/03/1919-2018-100-let-v-istorii-arhitekturyi-goroda-kurorta-sochi-chast-3/).
 - [Музей спортивной славы](../12_OLYMPICS/SOCHI_SPORTS_GLORY_MUSEUM.md) · [Фишт](../12_OLYMPICS/FISHT_STADIUM.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Абхазская литература и просветительство: Гулиа, Шинкуба, Искандер
 
@@ -47,6 +49,9 @@ status: working
 
 На сухумской набережной рядом со старыми улицами и культурными учреждениями интересно вспомнить и Абхазский государственный драматический театр, историю становления национальной сцены и Самсона Чанба. Его пьеса «Махаджиры» (1920) связана с культурной памятью о переселениях XIX века. Программы театра, мемориальных домов и выставок со временем меняются.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [ИНИОН РАН, биография Дмитрия Гулиа](https://rsh.inion.ru/persons/details/911/); [БРЭ, Гулиа](https://old.bigenc.ru/literature/text/1935251); [История.РФ](https://history.ru/encyclopedia/gulia-dmitriy-iosifovich). Разночтения о научных учреждениях оставлены открытыми.
@@ -56,3 +61,5 @@ status: working
 - [МГПУ, 95-летие Фазиля Искандера](https://www.mgpu.ru/k-95-letiyu-so-dnya-rozhdeniya-fazilya-iskandera/); [биографический очерк](https://www.abaza.org/fazil-iskander-mudrets-iz-chegema); [наследие Искандера в АГУ](https://apsnypress.info/ru/item/19497-golos-epokhi-i-kulturnyj-mayak-v-agu-berezhno-khranyat-tvorcheskoe-nasledie-fazilya-iskandera).
 
 [Абхазский язык](LANGUAGE.md) · [Фольклор](CUSTOMS_FOLKLORE_MUSIC_AND_DANCE.md) · [Переселения и диаспора](HISTORY_MUHAJIR_DIASPORA.md) · [Сухум](../03_LOCATIONS/SUKHUM.md) · [Абхазский драматический театр](../03_LOCATIONS/SUKHUM_DRAMA_THEATRE.md).
+
+</details>

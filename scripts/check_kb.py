@@ -43,7 +43,7 @@ REGION_BOUNDS = {
     'Сириус': (43.35, 43.50, 39.85, 40.10),
     'Абхазия': (41.90, 43.80, 39.85, 42.40),
 }
-FRONT_START = re.compile(r'\A---[ \t]*\r?\n')
+FRONT_START = re.compile(r'\A(?P<hidden><!--[ \t]*\r?\n)?---[ \t]*\r?\n')
 FRONT_END = re.compile(r'^---[ \t]*\r?$', re.M)
 MD_IMAGE_ALT = re.compile(r'(?<!\\)!\[((?:\\.|[^\]\\])*)\](?=\s*[\(\[])')
 HTML_IMG = re.compile(r'<img\b[^>]*>', re.I | re.S)
@@ -217,7 +217,13 @@ def split_frontmatter(text: str):
     close = FRONT_END.search(text, start.end())
     if not close:
         return None, start.end()
-    return text[start.end():close.start()], close.end()
+    end = close.end()
+    if start.group('hidden'):
+        comment_end = re.match(r'\r?\n-->[ \t]*(?:\r?\n|$)', text[end:])
+        if not comment_end:
+            return None, end
+        end += comment_end.end()
+    return text[start.end():close.start()], end
 
 
 def metadata_errors(path: str, text: str):
@@ -265,6 +271,8 @@ def metadata_errors(path: str, text: str):
             yield 'invalid_metadata', path, 'updated: expected an ISO date or null'
     if 'status' in data and (not isinstance(data['status'], str) or not data['status'].strip()):
         yield 'invalid_metadata', path, 'status: expected a non-empty string'
+    if not text.startswith('<!--'):
+        yield 'visible_metadata', path, 'wrap YAML in an HTML comment so GitHub does not display a table'
     if 'coords' in data and data['coords'] is not None:
         coords = data['coords']
         if not isinstance(coords, dict):

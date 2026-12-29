@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Мамай-Кале — древняя крепость на берегу Чёрного моря
 
@@ -69,6 +71,9 @@ status: working
 
 Мамай-Кале и российский форт Александрия — разные районы и памятники. Находки в историческом центре Сочи описаны отдельно. Нынешнее состояние руин и свободный доступ не подтверждены.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и визуальные материалы
 
 1. Bell J. S. *Journal of a Residence in Circassia during the Years 1837, 1838, and 1839*. London, E. Moxon, 1840, т. I, письмо III, с.47–51, особенно с.49. [Полный оригинал](https://archive.org/details/journalofresiden01belluoft/page/n80/mode/1up). Прочитан и сверен со сканом, public domain.
@@ -79,3 +84,5 @@ status: working
 6. [Обзор античной истории Сочи](../03_ANTIQUITY/GREEK_ROMAN_CONTACTS.md) · [Годлик](GODLIK_FORTRESS.md) · [Хостинская крепость](KHOSTA_FORTRESS.md).
 
 Проверено 25.12.2026.
+
+</details>

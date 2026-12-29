@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Органный зал имени Алисы Дебольской: музыкальная школа и орган «опус 3578»
 
@@ -28,8 +30,13 @@ status: working
 
 В августе 2025 года сообщалось о планах капитального ремонта, необходимости обновить смету и найти финансирование. Публикация не подтверждает ни завершения ремонта, ни закрытия зала. Концерты и доступ определяются по [официальной афише](https://www.skfo.online/organhall-cpk3/).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Культура.РФ](https://www.culture.ru/institutes/24845/koncertnyi-zal-organnoi-i-kamernoi-muzyki-im-alisy-debolskoi).
 - [Официальная история зала](https://www.skfo.online/organhall-cpk3/), [история инструмента](https://www.skfo.online/organ/).
 - [Russian Art Archive Network](https://russianartarchive.net/en/catalogue/organization/OSWD), [архитектурная публикация 2025](https://arch-sochi.ru/2025/08/planiruetsya-kapitalnyj-remont-organnogo-zala/).
+
+</details>

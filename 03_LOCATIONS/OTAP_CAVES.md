@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Пещеры Отапа: Абрскила и Голова Отапа
 
@@ -33,6 +35,9 @@ status: working
 
 Обе пещеры водные, уровень воды может резко вырасти из-за осадков выше по водосбору. Посещение возможно только с ответственным местным проводником по открытому маршруту. Закрытые и необорудованные ходы, переправы и самостоятельный сбор натёков или живых организмов недопустимы.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Сайт Новоафонской пещеры, Абрскил](https://www.afon-cave.ru/inner-section/other/drugie-peshchery-abkhazii/peshchera-abrskil-v-sele-otap/), [Голова Отапа](https://afon-cave.ru/inner-section/other/drugie-peshchery-abkhazii/peshchera-golova-otapa/) — исторические параметры организованных экскурсий.
@@ -42,3 +47,5 @@ status: working
 5. [Sputnik, 17.01.2024, интервью о посещениях и закрытии](https://sputnik-abkhazia.ru/20240117/okolo-200-chelovek-posetili-pescheru-abraskila-na-novogodnikh-prazdnikakh-1049843388.html).
 
 [Очамчыра](OCHAMCHIRA_GYENOS.md) · [Моква](MOKVA_CATHEDRAL.md) · [Абхазский фольклор](../01_ABKHAZIA/CUSTOMS_FOLKLORE_MUSIC_AND_DANCE.md) · [Амткел и Шакуран](AMTKEL_SHAKURAN.md) · [Келасурская стена](KELASUR_WALL.md).
+
+</details>

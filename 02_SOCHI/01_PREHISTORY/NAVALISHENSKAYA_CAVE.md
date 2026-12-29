@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Навалишенская (Навалищенская) пещера: одна из первых исследованных стоянок Кавказа
 
@@ -43,6 +45,9 @@ status: working
 
 Сходные археологические памятники — [Ахштырская пещера](AKHSHTYRSKAYA_CAVE.md) и [Малая Воронцовская](MALAYA_VORONTSOVSKAYA_CAVE.md); количество найденных вещей зависит от исследованной площади и сохранности слоёв. Национальный парк относит Навалишенскую к труднодоступным памятникам Хостинского каньона, не к оборудованным туристическим объектам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Любин В. П., Щелинский В. Е. Исследование Навалишенской пещеры в 1965 г. КСИА, вып. 111, 1967, с. 73 и далее. [Начало статьи](https://archaeolog.ru/media/books_ksia/ksia_111.pdf#page=75) · [таблица фауны](https://archaeolog.ru/media/books_ksia/ksia_111.pdf#page=79) · [иллюстрации и слои](https://archaeolog.ru/media/books_ksia/ksia_111.pdf#page=80). Сверены индексированные фрагменты оригинала.
@@ -53,3 +58,5 @@ status: working
 6. [Сочинский национальный парк: исследования Л. Н. Соловьёва и повторные поиски](https://npsochi.ru/news/issledovatelskaya_deyatelnost_ln_soloveva_na_territorii_sochinskogo_nacionalnogo_parka/) · [музейный обзор, 2014](https://www.sochimuseum-history.ru/blog/5/2196).
 
 [К указателю Сочи](../README.md).
+
+</details>

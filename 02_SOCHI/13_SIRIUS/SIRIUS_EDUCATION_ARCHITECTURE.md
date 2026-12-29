@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Образовательный центр «Сириус»: архитектура, три направления и кампус
 
@@ -32,9 +34,14 @@ status: working
 
 В дальнейшем планируются и реализуются разные этапы развития университета. Отдельные лаборатории, жилые и общественные пространства могут находиться на разных этапах реализации. Учебные и жилые зоны не являются свободным туристическим маршрутом.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Студия 44: Образовательный центр «Сириус», авторский проект 2016](https://studio44.ru/project/obrazovatelnyj-centr-dlya-odarennyh-detej-quot-sirius-quot/) — авторы, площадь, архитектурная концепция.
 2. [Студия 44: награды фестиваля «Зодчество-2021»](https://studio44.ru/studiya-44-privezla-s-festivalya-zodchestvo-2021-tri-nagrady/).
 3. [Администрация: новые общественные пространства жилого кампуса](https://sirius-ft.ru/tpost/v-zhilykh-zdaniyakh-kampusa-siriusa-poyavyatsya-novye-etazhi-s-obshchestvennymi-prostranstvami).
 4. [Университет: создание 01.07.2019](https://siriusuniversity.ru/about/?special_version=N); [главный медиацентр](SIRIUS_MAIN_MEDIA_CENTRE.md).
+
+</details>

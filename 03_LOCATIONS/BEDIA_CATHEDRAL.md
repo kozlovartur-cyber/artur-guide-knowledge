@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Бедийский собор: Баграт III и золотая чаша
 
@@ -49,6 +51,9 @@ status: working
 
 Золотая чаша, хранящаяся в музейном собрании в Тбилиси. январь 2009 (дата фотографии); Giorgi Barateli. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [источник](https://commons.wikimedia.org/wiki/File:Bediacup.jpg).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Е.Ю. Ендольцева, Г.А. Сангулия. «Каменная пластика собора в с. Агу-Бедия (Абхазия): проблемы датировки и типологии», *ПИФК*, 2016, №4, с.139–156. [Статья](https://pifk.magtu.ru/journal/2016/4/139/).
@@ -58,3 +63,5 @@ status: working
 5. [Исторический обзор Explore Georgia](https://explore-georgia.ge/ru/mesta/bediiskii-sobor) — вторичное изложение, даты перестроек сопоставлять с научной литературой.
 
 [Абхазское царство и династии IX–X](../01_ABKHAZIA/KINGDOM_NINTH_TENTH_CENTURIES.md) · [Моква](MOKVA_CATHEDRAL.md) · [Илор](ILOR_CHURCH.md) · [Лашкендар](LASHKENDAR_TEMPLE.md).
+
+</details>

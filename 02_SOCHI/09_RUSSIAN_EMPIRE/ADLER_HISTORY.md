@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Адлер: Лайазо, Арыдба, торговый посёлок и олимпийская эпоха
 
@@ -53,6 +55,15 @@ status: working
 
 Историю старого посёлка и многонационального района дополняют музей Адлера и сквер Бестужева. Парк «Южные культуры», курортные объекты и Олимпийский парк представляют разные этапы развития. Современная административная граница между Адлером и Сириусом не совпадает с историческими названиями местности. Режим музея и доступ к историческим объектам публикуют соответствующие учреждения.
 
-**Источники:** [Чирикба, 2020](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=114), [Кварчия, 2025](https://apsnyteka.org/file/Kvarchiya_V_Abhazo_abazin_familii_i_rodovye_imena_v_kartvel_antroponimii_2025.pdf#page=53), [архивный путеводитель](https://guides.rusarchives.ru/funds/144/rayonnye-komitety-kpss-g-sochi), [научная статья](https://sciup.org/stanovlenie-kurortnoj-industrii-na-chernomorskom-poberezhe-kavkaza-v-nachale-xx-v-140205826), [официальная страница музея](https://www.culture.ru/institutes/63723/muzei-istorii-adlerskogo-raiona).
+
 
 Дополнительные местные досье: [Курортный городок: Церетели](../10_SOVIET_SOCHI/ADLER_RESORT_TSERETELI.md), [музей Адлера](../10_SOVIET_SOCHI/ADLER_HISTORY_MUSEUM.md), [аэропорт](../15_ENGINEERING/SOCHI_AIRPORT.md), [форелеводческий завод](../10_SOVIET_SOCHI/ADLER_TROUT_FARM.md), [Амшенский двор](AMSHEN_CULTURE_ADLER.md).
+
+<details>
+<summary>Источники</summary>
+
+**Историческая прогулка**
+
+**Источники:** [Чирикба, 2020](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=114), [Кварчия, 2025](https://apsnyteka.org/file/Kvarchiya_V_Abhazo_abazin_familii_i_rodovye_imena_v_kartvel_antroponimii_2025.pdf#page=53), [архивный путеводитель](https://guides.rusarchives.ru/funds/144/rayonnye-komitety-kpss-g-sochi), [научная статья](https://sciup.org/stanovlenie-kurortnoj-industrii-na-chernomorskom-poberezhe-kavkaza-v-nachale-xx-v-140205826), [официальная страница музея](https://www.culture.ru/institutes/63723/muzei-istorii-adlerskogo-raiona).
+
+</details>

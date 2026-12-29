@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Нижняя Пластунка: открытая стоянка и древнее каменное сырьё
 
@@ -35,6 +37,9 @@ status: working
 
 Нижняя Пластунка — археологический памятник в долине реки Сочи, а не оборудованная экскурсионная остановка. Поиск и сбор предметов в культурном слое нарушает сохранность истории.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Щелинский В. Е. Палеолит Черноморского побережья Северо-Западного Кавказа (памятники открытого типа), 2007. [Глава 5, с.55](https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdanija/pdf/Shelinsky_2007.pdf/at_download/file#page=56) · [сырьевой контекст, с.26](https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdanija/pdf/Shelinsky_2007.pdf/at_download/file#page=27) · [сопоставление позднего палеолита, с.88](https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdanija/pdf/Shelinsky_2007.pdf#page=89). Проверены индексированные части оригинальной монографии.
@@ -42,3 +47,5 @@ status: working
 3. [Ацинская](ATSINSKAYA_CAVE.md), [Навалишенская](NAVALISHENSKAYA_CAVE.md) — связанные памятники.
 
 [К указателю Сочи](../README.md).
+
+</details>

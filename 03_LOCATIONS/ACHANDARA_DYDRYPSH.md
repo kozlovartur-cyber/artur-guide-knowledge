@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Ачандара и Дыдрыпшь-ныха: как меняются живые традиции
 
@@ -24,7 +26,12 @@ status: working
 
 Святыня — часть жизни общины, а не экскурсионный аттракцион. Закрытые моления, участие в обрядах и их съёмка не входят в обычную экскурсию. Условия посещения определяют носители традиции.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. Р.Ш. Зельницкая, [Святилище Дыдрыпшь-ныха вчера и сегодня](https://journal.kunstkamera.ru/archive/2023_nomer_1_19/zelnickaya_r_sh_svyatiliwe_dydrypshnyha_vchera_i_segodnya), 2023, №1(19).
 2. [Полный текст PDF](https://journal.kunstkamera.ru/files/journal_kunstkamera/2023_01/10_zel_nickaya.pdf#page=1).
 Связи: [обзор святынь](../01_ABKHAZIA/CUSTOMS_SACRED_SITES_AND_RELIGION.md) · [Лыхны](LYKHNY.md) · [Гудаута](GUDAUTA.md) · [Псху](PSKHU.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # «Фестивальный»: концертный зал на склоне Турецкого оврага
 
@@ -30,7 +32,12 @@ status: working
 
 В культурном центре города [Зимний театр](WINTER_THEATRE.md), [Морской вокзал](MARINE_STATION.md), [Маяк](../15_ENGINEERING/SOCHI_LIGHTHOUSE.md) и [Органный зал](ORGAN_HALL.md) образуют интересную прогулочную последовательность; к проектированию Органного зала также причастен Сердюков. Внешний осмотр «Фестивального» возможен с городских прогулочных улиц, доступ в зрительный зал зависит от афиши и действующих правил.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Официальный сайт](https://www.festival-sochi.ru/), [Культура.РФ](https://www.culture.ru/institutes/21132/koncertnyi-zal-festivalnyi-g-sochi), [история учреждения](https://www.festival-sochi.ru/about/history/).
 - [Градсовет, экскурсия 2024](https://grad-sochi.ru/2024/10/22/33151/) · [Архитектура Сочи, 2013](https://arch-sochi.ru/2013/09/kontsertnyiy-zal-festivalnyiy/).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Моквский собор: царь Леон, роскошное Евангелие и княжеская усыпальница
 
@@ -49,6 +51,9 @@ status: working
 
 Лист Моквского Евангелия. около 1300 — рукопись; Неизвестный мастер рукописи. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), [источник](https://commons.wikimedia.org/wiki/File:Mokvi_Gospels_1300.jpg).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Православная энциклопедия, «Моквская епархия»](https://www.pravenc.ru/text/2564016.html), [«Мокви»](https://www.pravenc.ru/text/2564014.html?reader=1) — источники, датировка, церковная история.
@@ -58,3 +63,5 @@ status: working
 5. [«Богословские труды», 46, 2015](https://azbyka.ru/otechnik/pravoslavnye-zhurnaly/bogoslovskie-trudy-46/) — аргументация архитектурного и историко-церковного контекста.
 
 [Очамчыра](OCHAMCHIRA_GYENOS.md) · [Илор](ILOR_CHURCH.md) · [Бедия](BEDIA_CATHEDRAL.md) · [Абхазское царство](../01_ABKHAZIA/KINGDOM_NINTH_TENTH_CENTURIES.md) · [Княжество 1810–1864](../01_ABKHAZIA/HISTORY_PRINCIPALITY_1810_1864.md).
+
+</details>

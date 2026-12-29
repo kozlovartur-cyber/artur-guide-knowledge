@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # «Буран» и Парк науки и искусства Сириуса
 
@@ -34,6 +36,9 @@ status: working
 
 Здание Главного медиацентра принимало прессу во время Игр 2014 года; позднее его помещения связаны с развитием образовательной, научной и выставочной инфраструктуры Сириуса. Нахождение «Бурана» рядом делает эту трансформацию наглядной: не только новые стадионы, но и новые научно-культурные объекты.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Образовательный центр Сириус: отправка Бурана, 27.06.2017](https://sochisirius.ru/news/1335) — происхождение аппарата, план перевозки и музейной адаптации.
@@ -41,3 +46,5 @@ status: working
 3. [Сириус и Росатом: открытие планетария, 2018](https://sochisirius.ru/news/2025).
 4. [Официальная карточка музейной экскурсии](https://sochisirius.ru/obrazovatiel-nyie-proghrammy/ekskursionnaia-deiatelnost/ekskursiia-v-orbital-nyi-korabl-buran), [альбом проекта порта, 2023, с.5](https://morproekt.ru/attachments/article/182/buklet_list2_2023.pdf#page=5).
 5. [Имеретинский порт](IMERETI_PORT.md), [музей Фанагории](PHANAGORIA_MUSEUM_SIRIUS.md), [образовательные объекты](EDUCATION_SCIENCE_CULTURE.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Ткварчельский угольный район: от шахты до металлургического завода
 
@@ -39,6 +41,9 @@ status: working
 
 [Фотоархив Ткуарчала](../07_MEDIA/TKUARCHAL_PHOTOS.md) — угольная дорога, горная железная дорога, виды исторической ГРЭС и вокзала, найденные источники дореволюционных фотографий угольных копей.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [ЭБИД, документы Ткварчели](https://docs.historyrussia.org/ru/indexes/values/104773) и [Ткварчельской ГРЭС](https://docs.historyrussia.org/ru/indexes/values/784104) — архивные записи.
@@ -51,3 +56,5 @@ status: working
 8. [Sputnik, окрестности Акармары, 2025](https://sputnik-abkhazia.ru/20250803/tkuarchal-zabytye-poselki-i-nemetskoe-nasledie-1056618997.html) — сведения о сооружениях требуют проверки по проектной документации.
 
 [Ткуарчал](TKUARCHAL.md) · [Акармара](AKARMARA.md) · [Водопады](AKARMARA_WATERFALLS.md).
+
+</details>

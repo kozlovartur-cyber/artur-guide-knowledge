@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -15,6 +16,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Озеро Рица: природная история, научные экспедиции и легенды
 
@@ -180,6 +182,9 @@ status: working
 
 [Архивная записка](https://docs.historyrussia.org/ru/nodes/363278), [текст архивного исследования, 2005](https://archive.svoboda.org/programs/TD/2005/TD.121005.asp), [Вестник Абхазии №6, 2023](https://nfsp.ru/wp-content/uploads/2023/02/%D0%92%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D0%BA-%D0%90%D0%B1%D1%85%D0%B0%D0%B7%D0%B8%D0%B8-6-2.pdf#page=3).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники о природе Рицы
 
 1. Рицинский реликтовый национальный парк, «Озеро Рица»: https://ritsa-park.ru/index.php/services/dostoprimechatelnosti/120-ozero-ritsa
@@ -211,3 +216,5 @@ status: working
 
 
 **Выше Рицы:** [Ауадхара](AUADKHARA.md) — хронология курорта и источников, пансионат не оказывает санаторного лечения; [Мзы](LAKE_MZY.md) — каровое озеро, гидрография и отчёт экспедиции РАН 2013. Доступность этих объектов зависит от сезона, состояния дороги и правил посещения.
+
+</details>

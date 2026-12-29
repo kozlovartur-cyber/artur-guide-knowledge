@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Крабовое ущелье в Лазаревском
 
@@ -21,9 +23,14 @@ status: working
 
 Пресноводные крабы — естественные обитатели этой экосистемы, а не животные, выпущенные специально для туристов. По одному крабу невозможно судить о химическом качестве воды, её пригодности для питья или численности популяции. Если повезёт увидеть животное, его нельзя ловить или беспокоить. Названия купелей не означают разрешённого и безопасного купания. После осадков течение может резко усилиться; посещение возможно только по открытой оборудованной тропе.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
 1. [СНП: официальный паспорт Крабового ущелья](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/krabovoe-ushchele/).
 2. [СНП: природоохранная акция 10.07.2024](https://npsochi.ru/news/ne-privyazyvay-svoi-zhelaniya-volontyery-natsparka-raschistili-krabovoe-ushchele-i-chudo-krasotku-ot/).
 3. [Правила безопасности СНП](https://npsochi.ru/rules/bezopasnost-v-sochinskom-natsionalnom-parke/).
+
+</details>

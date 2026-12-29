@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Ледовый дворец «Большой» — застывшая капля и главная хоккейная арена
 
@@ -25,9 +27,14 @@ status: working
 
 С 2014 Большой — домашняя арена ХК «Сочи». В отчёте МОК о наследии упоминаются танцевальные мероприятия 2014 года и представления Cirque du Soleil 2016–2018 годов. Так огромный ледовый дворец стал не просто памятником Играм, а действующим комплексом. Включение световой композиции, вход на мероприятия и действующая афиша зависят от расписания оператора.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [ХК «Сочи»: арена, проектирование, эксплуатация](https://www.hcsochi.ru/club/arena/).
 2. [IIHF Guide and Record Book 2024, мужской турнир 2014, с.204](https://blob.iihf.com/iihf-media/iihfmvc/media/contentimages/4_sport/g_and_r/iihf_guide_record_book_2024_121223.pdf#page=211), [официальный женский турнир](https://stats.iihf.com/hydra/389/), [сводка IIHF о финалах](https://www.iihf.com/archive/en/events/2020/wm20/news/17009/top-iihf-men-hockey-moments-of-the-decade).
 3. [МОК: Bolshoy Ice Dome, наследие](https://www.olympics.com/ioc/news/bolshoy-ice-dome) — архивная карточка, доступ прямого открытия ограничен.
 4. [Шайба](SHAYBA_ARENA.md) · [прибрежный кластер](COASTAL_CLUSTER.md).
+
+</details>

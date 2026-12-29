@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Чудо-Красотка: родниковая река и лесное ущелье
 
@@ -23,9 +25,14 @@ status: working
 
 На момент открытия 2023 года публиковался режим 9–20 часов; нынешние часы, тарифы, состояние настилов и доступ после дождей определяются по объявлениям парка. После сильных осадков прогулки в русле опасны; разрешены только оборудованные участки.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 - [Кадастровые сведения СНП, с. 183](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=183).
 - [СНП: открытие комплексов в 2023](https://npsochi.ru/news/berendeevo-tsarstvo-i-chudo-krasotka-gotovy-prinyat-turistov/).
 - [СНП: обращение с отходами, 2024](https://npsochi.ru/news/v-prirode-net-mesta-musoru/).
 - [Правила безопасности СНП](https://npsochi.ru/rules/bezopasnost-v-sochinskom-natsionalnom-parke/).
 - [Волконское ущелье](VOLKONSKOE_GORGE.md) · [Мамедово ущелье](MAMEDOVO_GORGE_BERENDEY.md).
+
+</details>

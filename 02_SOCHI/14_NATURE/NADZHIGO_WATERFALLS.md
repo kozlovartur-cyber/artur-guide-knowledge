@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Наджиго: водопады, ущелье и природная среда Макопсе
 
@@ -26,6 +28,9 @@ status: working
 
 По правилам СНП на 26.12.2026 Наджиго назван местом риска камнепадов. Это не подтверждённое закрытие всего комплекса, но состояние подъездов и режим посещения на эту дату неизвестны. Прогулка возможна только по открытой маркированной тропе, без захода под нависающие уступы, в верхние теснины, на мокрые полки и в русло. Посещение зависит от погоды и распоряжений парка, купание не гарантировано.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -34,3 +39,5 @@ status: working
 - [СНП: ампельные растения](https://npsochi.ru/news/ampelnye_rasteniya_sochinskogo_naconilnogo_parka/) · [безопасность](https://npsochi.ru/rules/bezopasnost-v-sochinskom-natsionalnom-parke/).
 - [Местное описание водотоков, дополнительный ориентир](https://nunataka.ru/vodopady-nadzhigo/).
 - [Аше](ASHE_PSYDAKH_SHAPSUG.md) · [шапсуги](../04_INDIGENOUS_PEOPLES/SHAPSUGS_AND_BLACK_SEA_AULS.md).
+
+</details>

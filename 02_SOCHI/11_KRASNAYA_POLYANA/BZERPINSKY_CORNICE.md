@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Бзерпинский карниз, Табунная и перевал Псеашха
 
@@ -23,6 +25,9 @@ status: working
 
 В районе карниза оборудованы настилы для палаток, места отдыха и домики. Летний маршрут №8а и отдельный зимний №24 имеют разные условия и требуют проверки актуального режима, разрешений и подготовки группы. Участок подхода через Сочинский национальный парк имеет собственные правила. Бзерпинский карниз — самостоятельный горный поход, а не очередная остановка обычной автомобильной экскурсии.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Кавказский заповедник, паспорт маршрута №8а](https://www.kavkazzapoved.ru/routes/no-8a-urochische-medvezhi-vorota-bzerpinskiy-karniz-lager-kholodnyy) — высоты, география, ацангуар и мемориал, режим.
@@ -31,3 +36,5 @@ status: working
 4. [Кавказский заповедник](../14_NATURE/CAUCASUS_RESERVE.md).
 
 - [Панорамный справочник](../18_PANORAMAS/GUIDE_PANORAMAS_SOCHI_AND_KRASNAYA_POLYANA.md), [ацангуары Аибги и региона](../05_MEDIEVAL/AIBGA_ATSANGUARS.md), [высокогорные стоянки каменного века](../01_PREHISTORY/HIGHLAND_STONE_AGE_SITES.md), [перевальные пути](../06_TRADE_ROUTES/BLACK_SEA_AND_MOUNTAIN_TRADE_ROUTES.md).
+
+</details>

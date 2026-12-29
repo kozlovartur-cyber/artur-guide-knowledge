@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -16,6 +17,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Бзыбская крепость и храм: средневековый ансамбль у входа в ущелье
 
@@ -49,6 +51,9 @@ status: working
 
 [Оригинал 1894, с.12–13 и фототипия](https://m.bigenc.ru/vault/9edc8821b49ee5f71d08567014d42954.pdf#page=18), [каталог ГПИБ](https://elib.shpl.ru/ru/nodes/24478-vyp-4-hristianskie-pamyatniki-grafini-uvarovoy-1894). [Государственный реестр, №437](https://ikn.apsny.land/obekty-ikn/bzybskij-khram-gs-no-437) (сверен индексированный фрагмент, полный сайт не открылся). [Саканиа, 2024, с.49–50](https://akademra.org/wp-content/uploads/2024/07/dissertacija-sakania-c-m.pdf#page=49) и Хрушкова 2018 уточняют периодизацию. [«Черноморская железная дорога…», ч.II](https://gagraved.ru/publ/gagrinskie_fotoprogulki/globalnyj_razdel/chernomorskaja_zheleznaja_doroga_ehpopeja_velikogo_stroitelstva_chast_ii/2-1-0-69): фото и реконструкция изменения трассы, не первичный акт о повреждении крепости.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Саканиа С. М. *История распространения христианства в Абхазии по материалам церковной археологии IV–XII вв.* Диссертация, Сухум, 2024. [С. 49–50, рис. 18–19](https://akademra.org/wp-content/uploads/2024/07/dissertacija-sakania-c-m.pdf#page=49). Проверены титул и страницы с обоими храмами.
@@ -56,3 +61,5 @@ status: working
 3. Бжания Д. С. *Исследования археологических памятников Абхазии*. Сухум: Дом печати, 2023, [с. 182](https://abgosmuzei.ru/files/Bzhania_D_Issledovania_arkheolog_pamiatnikov_Abkhazii_2023.pdf#page=182). Проверены текст и титул.
 4. Уварова П. С. (ред.). *Материалы по археологии Кавказа*, вып. IV: «Христианские памятники», М., 1894. [Каталог и цифровая копия ГПИБ](https://elib.shpl.ru/ru/nodes/24478-vyp-4-hristianskie-pamyatniki-grafini-uvarovoy-1894). С.12–13, рис.3, таб. I; оригинальный разворот дополнительно сверён.
 5. Виноградов А. Ю., Белецкий Д. В., 2015, с. 166–178 — библиографическое направление по Саканиа. Полный текст не использовался.
+
+</details>

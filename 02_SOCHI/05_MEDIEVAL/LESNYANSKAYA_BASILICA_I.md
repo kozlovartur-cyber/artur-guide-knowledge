@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -15,6 +16,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Леснянская I базилика — стеклянный сосуд, изменивший историю христианства в Сочи
 
@@ -64,9 +66,14 @@ status: working
 - [Хрушкова, Василиненко, 2012, рис.14, 18](https://www.academia.edu/31701749/Khrushkova_L_and_Vasilinenko_D_Basilica_Lesnoe_1_near_Sochi_in_the_north_eastern_Black_Sea_region_in_G_R_Tsetskhladze_ed_The_Black_Sea_Paphlagonia_and_Phrygia_in_Antiquity_Aspects_of_archaeology_and_ancient_history_BAR_International_Series_2432_Oxford_2012_P_141_152) — фотография купели и восстановленная форма стеклянной колбы. Реконструкция формы не является целой найденной посудой.
 - Научные фотографии и схемы даны ссылками: права на отдельные копии не проверены. Не предлагать гостям искать выходы кладки, снимать грунт или брать камни.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Л.Г. Хрушкова, Д.Э. Василиненко. [Basilica Lesnoe-1 near Sochi in the North-Eastern Black Sea Region](https://www.academia.edu/31701749/Khrushkova_L_and_Vasilinenko_D_Basilica_Lesnoe_1_near_Sochi_in_the_north_eastern_Black_Sea_region_in_G_R_Tsetskhladze_ed_The_Black_Sea_Paphlagonia_and_Phrygia_in_Antiquity_Aspects_of_archaeology_and_ancient_history_BAR_International_Series_2432_Oxford_2012_P_141_152). BAR International Series 2432, Oxford, 2012, с.141–152; ключевые находки и выводы с.146–149.
 2. Л.Г. Хрушкова. [The Monuments of Architecture of the Byzantine Period in the North-Eastern Black Sea Region](https://www.academia.edu/49764519/L_Khrushkova_The_Monuments_of_Architecture_of_the_Byzantine_period_in_the_North_Eastern_Black_Sea_Region_in_Archaeologia_Bulgarica_XXIV_3_2020_pp_65_100). Archaeologia Bulgarica, XXIV, 3, 2020, с.65–100, особенно 68–82.
 3. А.С. Кизилов, К.А. Глазов, Г.В. Требелева. [Средневековые христианские храмы Северо-Восточного Причерноморья. Каталог. Т.III](https://subtropras.ru/wp-content/uploads/2025/10/%D0%A5%D1%80%D0%B0%D0%BC%D1%8B_%D0%A1%D0%BE%D1%87%D0%B8.pdf#page=43). Сочи, ФИЦ СНЦ РАН, 2025, с.43–50, ISBN 978-5-904533-63-2. Полный PDF прочитан в нужных разделах.
 4. [Научная публикация в библиотеке Сочинского национального парка](https://npsochi.ru/upload/iblock/d90/00lqf7zwp65iver4rqq7e23kwim0x39o.pdf#page=13) — данные об исследованиях укреплений и храмов. При расхождении датировок предпочтительно приводить первичные археологические исследования, а не краеведческое обобщение.
+
+</details>

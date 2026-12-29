@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Очамчыра и античный Гиенос: седло, святилище и свинцовый саркофаг
 
@@ -52,6 +54,9 @@ status: working
 
 Дом культуры: фасад и колоннада. 2010; Автор не указан; источник WikiMapia. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [источник](https://commons.wikimedia.org/wiki/File:Ochamchire_House_of_Culture.jpg).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. А.Ю. Скаков, [Очамчирская экспедиция ИА РАН, 2021](https://archaeolog.ru/expeditions/expeditions-2021/ochamchirskaya-arkheologicheskaya-ekspeditsiya-2021) — стратиграфия и саркофаг.
@@ -63,3 +68,5 @@ status: working
 [Абхазский государственный музей](ABKHAZ_STATE_MUSEUM.md) · [Моква](MOKVA_CATHEDRAL.md) · [Илор](ILOR_CHURCH.md) · [Бедия](BEDIA_CATHEDRAL.md) · [Ткуарчал](TKUARCHAL.md).
 
 [Маркульское городище](MARKULA_SETTLEMENT.md) — сравнение с крупным поселением вдали от моря, IV в. до н.э. — XIV в. н.э. · [Цебельда](TSEBELDA_KODORI.md) — сравнение саркофагов и связи с местными археологическими культурами.
+
+</details>

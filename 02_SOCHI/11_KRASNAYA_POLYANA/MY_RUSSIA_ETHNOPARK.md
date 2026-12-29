@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-27'
 status: working
 ---
+-->
 
 # Этнопарк «Моя Россия»
 
@@ -50,6 +52,9 @@ status: working
 
 Внутри работают музейные и ремесленные пространства, экспозиции меняются. По информации оператора от 23 декабря 2026 года вход на территорию свободный, часы работы 10:00–20:00; мастер-классы, музейные пространства и экскурсии могут иметь отдельные условия. Для практической аттестации Сочи это объект №12.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Архитектура Сочи, репортаж А. Аджар 13.02.2014](https://arch-sochi.ru/2014/02/kulturno-etnograficheskiy-tsentr-moya-rossiya/).
 2. [РААСН: Максим Атаянц](https://www.raasn.ru/structure/architecture/staff/person/623); [интервью архитектора](https://spbvedomosti.ru/news/gost_redaktsii/maksim_atayants/); [слова архитектора в прессе 2014](https://veb.ru/common/upload/files/veb/news/review/op20140221.pdf#page=38).
@@ -61,3 +66,5 @@ status: working
 7. Патриархия, 28.10.2026: https://eparchia.patriarchia.ru/article/123607 — чин освящения креста и купола 24.10, основание в сентябре 2024, архитектурный прототип. Подтверждения освящения всего здания нет. Местное сообщение о высоте: https://sochi1.ru/text/religion/2026/10/26/76723985/
 
 - [Роза Долина](ROSA_DOLINA_TOWN_HALL.md) · [Курорты](RESORTS_AND_ALTITUDES.md) · [Олимпиада](../12_OLYMPICS/OLYMPIC_HISTORY_2014.md).
+
+</details>

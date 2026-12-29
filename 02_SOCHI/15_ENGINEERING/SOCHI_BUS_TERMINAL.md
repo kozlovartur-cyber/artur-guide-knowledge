@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Автовокзал Сочи: крыша-волна на Привокзальной площади
 
@@ -27,9 +29,14 @@ status: working
 
 Это самостоятельный автовокзал, не часть [железнодорожного вокзала](../10_SOVIET_SOCHI/RAILWAY_STATION.md). Площадь связана с пешеходным маршрутом по [Навагинской](../10_SOVIET_SOCHI/NAVAGINSKAYA_TRADE_GALLERY.md). Объект действует, внешний осмотр возможен с открытых общественных точек без помех пассажирам; расписание отправлений определяется оператором.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
 - [Градостроительный совет: наследие архитектора Морозова, 2023](https://grad-sochi.ru/2023/06/13/10013/).
 - [Архитектура Сочи: В.М. Морозов, 2022](https://arch-sochi.ru/2022/07/nasledie-arhitektorov-morozov-vyacheslav-mihajlovich/) · [реорганизация Привокзальной площади, 2010](https://arch-sochi.ru/2010/04/gs-23042010/).
 - [Железнодорожный вокзал](../10_SOVIET_SOCHI/RAILWAY_STATION.md) · [Навагинская](../10_SOVIET_SOCHI/NAVAGINSKAYA_TRADE_GALLERY.md).
+
+</details>

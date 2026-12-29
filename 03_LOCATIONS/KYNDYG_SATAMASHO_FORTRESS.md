@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Кындыгская крепость Сатамашо: откуда появилось название Сан-Томмазо
 
@@ -32,6 +34,9 @@ status: working
 
 Кындыгская крепость — не термальный комплекс. Кладка и прибрежные обрывы могут быть неустойчивыми, осмотр только с открытого безопасного участка; подниматься на башни, проникать в руины или собирать археологические предметы нельзя.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. В.А. Чирикба. *Абхазия и итальянские города-государства (XIII–XV вв.)*, СПб., 2020. [Доступный фрагмент электронной копии, л.153](https://abkhazworld.com/aw/Pdf/Abkhazia_and_Italian_city-states_Viacheslav_Chirikba_2020.pdf#page=153) — обсуждение топонимов и архитектурной атрибуции; [авторская публикация](https://www.researchgate.net/publication/341775170_Abkhazia_and_Italian_City-States_13th-15th_Centuries_Essays_on_the_Relationship_Foreword_by_V_Tomelleri_-_St_Petersburg_Aletheia_2020_Abhazia_i_italanskie_goroda-gosudarstva_XIII-XV_vv_Ocerki_vzaimoot).
@@ -40,3 +45,5 @@ status: working
 4. [Sputnik, 21.08.2022](https://sputnik-abkhazia.ru/20220821/faktoriya-u-morya-kak-v-kyndyge-sokhranilas-genuezskaya-krepost-1041049108.html) — популярная история и версии, отдельные археологические детали не подтверждены здесь оригинальными полевыми отчётами.
 
 [Генуэзцы и морская торговля](../01_ABKHAZIA/GENOESE_TRADE.md) · [Кындыг, термальное месторождение](KYNDYG_THERMAL_SPRINGS.md) · [Келасурская стена](KELASUR_WALL.md) · [Очамчыра](OCHAMCHIRA_GYENOS.md).
+
+</details>

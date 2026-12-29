@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Имеретинская набережная: море, инженерная защита и олимпийская история
 
@@ -43,6 +45,9 @@ status: working
 
 Весь береговой участок между устьями составляет около 8 км, но это не гарантированная длина непрерывной прогулки. Доступность отдельных дорожек зависит от временных ограничений и пограничного режима. При шторме опасны волноломы, пирсы и ограждённые участки.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [НИЦ «Морские берега»: Берег Имеретинской низменности, 2018](https://seacoasts.editorum.io/ru/nauka/publications/conference_article/6a9c169832807fdbab877342/bereg-imeretinskoy-nizmennosti-nastoyaschee-i-buduschee/view) — 7,8 км и историческая динамика.
@@ -50,3 +55,5 @@ status: working
 3. [The impact of Sochi – Imeretinsky harbor on coastal processes, 2019](https://journals.eco-vector.com/0869-7809/article/view/16167/ru_RU) — научная статья с сопоставлением профилей.
 4. [Гидротехника, 2012, с.25](https://hydroteh.ru/upload/journals/files/hydroteh_4_29_2012_file_pdf_59_1_1255.pdf#page=25), [Гидротехника, 2013, с.33](https://hydroteh.ru/upload/journals/files/G3_32_2013_file_pdf_56_1_7634.pdf#page=33).
 5. [Арх-Сочи, инженерная защита 2011](https://arch-sochi.ru/2011/02/prodolzhayutsya-rabotyi-po-inzhenernoy-zashhite-imeretinskoy-nizmennosti/amp/); [СНП, 2013, природная низменность и птицы](https://npsochi.ru/upload/iblock/7d0/d033png0zjov8xl43tzq1j0yi37h3bml.pdf#page=1).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Дагомысские корыта — речные чаши Западного Дагомыса
 
@@ -23,6 +25,9 @@ status: working
 
 В официальной новости парка указан тариф отдельного посещения экотропы с 8 июня 2026 года — 400 рублей на человека. Действующие цены и льготы могут меняться. Гладкие камни под водой скользкие, а уровень горной реки после ливня быстро возрастает. Посещение возможно по разрешённой тропе; купание не гарантировано.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -30,3 +35,5 @@ status: working
 2. [СНП: кадастровые сведения 2025, с.178](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=178).
 3. [СНП: мониторинг реинтродукции самшита, 2021](https://npsochi.ru/news/monitoring_reintrodukcionnyh_kultur_samshita_v_dagomysskom_uchastkovom_lesnichestve_sochinskogo_nacionalnogo_parka/).
 4. [СНП: тариф с 8 июня 2026](https://npsochi.ru/news/povyshenie-platy-za-poseshchenie-sochinskogo-natsionalnogo-parka/).
+
+</details>

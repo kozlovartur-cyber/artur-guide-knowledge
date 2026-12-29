@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Кавказский государственный природный биосферный заповедник имени Х.Г. Шапошникова
 
@@ -30,6 +32,9 @@ status: working
 
 Посещение возможно только на официально открытых тропах и по правилам дирекции: https://www.kavkazzapoved.ru/. Наблюдение диких животных не гарантируется. Приближаться к ним, кормить их и искать чувствительные места обитания недопустимо.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -39,3 +44,5 @@ status: working
 4. [Растительность и животный мир — тематический справочник дирекции](https://www.kavkazzapoved.ru/rastitelnyy-i-zhivotnyy-mir).
 
 **Связанные темы:** [Ачишхо](../11_KRASNAYA_POLYANA/ACHISHKHO_KHMELEVSKY_LAKES.md), [Кардывач](../11_KRASNAYA_POLYANA/KARDYVACH_LAKE.md), [олимпийская экология](../12_OLYMPICS/OLYMPIC_ECOLOGY.md), [Мацеста](../09_RUSSIAN_EMPIRE/MATSESTA.md).
+
+</details>

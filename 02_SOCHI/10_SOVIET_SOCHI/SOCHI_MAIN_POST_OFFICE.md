@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Главпочтамт Сочи: советский модернизм и исчезнувший ансамбль
 
@@ -27,6 +29,9 @@ status: working
 
 Г.Х. Назарьян (1918–2006) был ветераном войны, работал в сочинской архитектуре с начала 1960-х годов. Ему принадлежат проекты различных общественных зданий и инфраструктуры здравниц, а также [Завокзальный мемориальный комплекс](ZAVOKZALNY_MEMORIAL.md), открытый в 1985-м. Так творчество одного человека связывает архитектуру мирной жизни курорта с военной памятью. Главпочтамт расположен на прогулочном маршруте между [Навагинской](NAVAGINSKAYA_TRADE_GALLERY.md) и [старыми кварталами](../09_RUSSIAN_EMPIRE/HISTORIC_CITY_QUARTERS.md); его служебные помещения не относятся к экскурсионным пространствам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -34,3 +39,5 @@ status: working
 - [Архитектурная хронология, часть 3](https://arch-sochi.ru/2019/03/1919-2018-100-let-v-istorii-arhitekturyi-goroda-kurorta-sochi-chast-3/).
 - [Г.Х. Назарьян, биографическая публикация 2019](https://arch-sochi.ru/2019/03/arhitektor-nazaryan/) · [историческое фотосравнение 2013](https://arch-sochi.ru/2013/04/fotoputeshestvie-vo-vremeni-v-gorod-sochi/).
 - [Завокзальный мемориал](ZAVOKZALNY_MEMORIAL.md) · [Навагинская](NAVAGINSKAYA_TRADE_GALLERY.md) · [старые кварталы](../09_RUSSIAN_EMPIRE/HISTORIC_CITY_QUARTERS.md).
+
+</details>

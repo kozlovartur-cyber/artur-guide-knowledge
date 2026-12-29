@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # «Шайба» — олимпийский хоккей и Паралимпиада
 
@@ -30,6 +32,9 @@ status: working
 
 Администрация Сириуса сообщает об использовании Шайбы и соседних тренировочных арен Льдинка и Снежинка для подготовки детей и соревнований, включая фестивали адаптивного хоккея. Детский спорт подтверждён и в ретроспективе 2026 года. Так здание, в фундамент которого однажды положили хоккейную шайбу, продолжает служить игре.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [IPC: Sochi 2014 — A look at the venues](https://www.paralympic.org/feature/sochi-2014-look-venues) — символическая закладка.
@@ -37,3 +42,5 @@ status: working
 3. [IPC: финал 15.03.2014](https://www.paralympic.org/news/josh-sweeney-leads-usa-second-straight-sledge-hockey-gold), [паралимпийская сборная России](https://www.paralympic.org/news/russia-s-ice-sledge-hockey-squad-voted-sochi-2014-s-best-team).
 4. [МХЛ: описание арены и детского центра](https://mhl.khl.ru/worldcup/2019/888644/).
 5. [Сириус: адаптивный детский хоккей](https://sirius-ft.ru/news/158), [12 лет после Олимпиады](https://sirius-ft.ru/tpost/dvenadtsat-let-spustya-vspominaem-pervye-zimnie-olimpiyskie-igry-v-rossii).
+
+</details>

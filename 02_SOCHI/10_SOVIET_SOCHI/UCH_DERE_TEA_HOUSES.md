@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Чайные домики Уч-Дере: деревянное зодчество и история приёма гостей
 
@@ -27,6 +29,9 @@ status: working
 
 История домиков связана с развитием чайных хозяйств после 1947 года, с опытами [Кошмана](../09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md) и [культурой краснодарского чая](../14_NATURE/TEA_CULTURE.md). При дегустации различаются типы чайного листа, технологическая обработка и происхождение сырья. Актуальный набор угощений, экскурсионная программа и экспозиция зависят от работы комплекса.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -34,3 +39,5 @@ status: working
 - [«Архитектура Сочи», 06.07.2013](https://arch-sochi.ru/2013/07/chaynyie-domiki-russkiy-duh-na-kavkaze/).
 - [Краеведческая работа о Дагомысском чайсовхозе, материалы опросов 2015, PDF с.23–24](https://www.sochi-schools.ru/cdt-sochi/im/d_134.pdf#page=23).
 - [История чая](../14_NATURE/TEA_CULTURE.md) · [Кошман](../09_RUSSIAN_EMPIRE/SOLOHAUL_KOSHMAN.md) · [Венчагов](../14_NATURE/VENCHAGOV_SOCHI_GARDEN_STYLE.md) · [Сочинский цирк](SOCHI_CIRCUS.md).
+
+</details>

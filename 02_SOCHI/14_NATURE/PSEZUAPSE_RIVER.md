@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Псезуапсе: от горного леса до Лазаревского
 
@@ -21,6 +23,9 @@ status: working
 
 Гидрологический пост Тхагапш учитывается в официальных критериях Южного УГМС; его отметки опасных явлений не являются универсальной высотой безопасного берега. После ливней горная река может быстро меняться, поэтому при паводках осмотр у русла отменяется. Прогулки возможны только на разрешённых участках.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -28,3 +33,5 @@ status: working
 - М.А. Ренева. «Обзор гидронимов Сочинского национального парка», Труды СНП, вып.15, 2023, [табл.1](https://npsochi.ru/upload/iblock/be1/yvakaerqth55qh83nxdfk7spqw01rtum.pdf#page=5).
 - [Южное УГМС, критерии опасных явлений](https://yugmeteo.donpac.ru/export/sites/default/.galleries/docs/criteria.pdf#page=18).
 - [Лазаревское](../09_RUSSIAN_EMPIRE/LAZAREVSKOE_HISTORY.md) · [Тхагапш](../09_RUSSIAN_EMPIRE/TKHAGAPSH_HISTORY.md) · [причерноморские шапсуги](../04_INDIGENOUS_PEOPLES/SHAPSUGS_AND_BLACK_SEA_AULS.md).
+
+</details>

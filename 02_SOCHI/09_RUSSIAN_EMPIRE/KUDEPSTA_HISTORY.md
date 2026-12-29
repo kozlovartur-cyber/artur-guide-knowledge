@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Кудепста: карстовая река, культовый камень и лесной питомник
 
@@ -43,10 +45,19 @@ status: working
 
 Песчаник мегалита отличается от известняков [Воронцовских пещер](../01_PREHISTORY/VORONTSOV_CAVES.md) и [каньонов Псахо](../14_NATURE/PSAKHO_CANYONS.md). В одной долине соединяются карст, древняя археология и история опытного лесоводства. Посещение зависит от открытости и разрешённости троп; камни, деревья и находки нельзя повреждать или перемещать.
 
-**Источники:** [Ренева, Марков 2023](https://npsochi.ru/upload/iblock/d90/00lqf7zwp65iver4rqq7e23kwim0x39o.pdf#page=11), [Набережная, Тильба 2022](https://npsochi.ru/upload/iblock/931/pivyhoo2g4z4jdoi2jcc0dwvoxamro02.pdf#page=7), [кадастровый перечень](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=188), [3D-модель](https://zenodo.org/records/10377966), [Твёрдый](https://budetinteresno.info/toponim/tverdiy/perevod_1410.html). 
+
 
 
 [Гидрография и природно-исторический бассейн Кудепсты](../14_NATURE/KUDEPSTA_RIVER.md), включая разные измерения и научное описание Воронцовского карста.
 
 
 [Кудепстинский лесопарк](../14_NATURE/KUDEPSTA_CORK_FOREST.md): исторические пробковые посадки 1930 и секвойи 1955; предложенный отдельный статус массива не выдавать за действующее постановление.
+
+<details>
+<summary>Источники</summary>
+
+**Связь реки, камня и леса**
+
+**Источники:** [Ренева, Марков 2023](https://npsochi.ru/upload/iblock/d90/00lqf7zwp65iver4rqq7e23kwim0x39o.pdf#page=11), [Набережная, Тильба 2022](https://npsochi.ru/upload/iblock/931/pivyhoo2g4z4jdoi2jcc0dwvoxamro02.pdf#page=7), [кадастровый перечень](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=188), [3D-модель](https://zenodo.org/records/10377966), [Твёрдый](https://budetinteresno.info/toponim/tverdiy/perevod_1410.html).
+
+</details>

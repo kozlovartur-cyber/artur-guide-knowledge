@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Сочи Парк и отель-замок «Богатырь»
 
@@ -43,6 +45,9 @@ status: working
 
 Сочи Парк — отдельный тематический комплекс с билетным входом, не общественный Олимпийский парк. Посещение занимает значительную часть дня. Для аттракционов предусмотрены ограничения возраста, роста и состояния здоровья; зимой некоторые закрываются из-за погоды или технического обслуживания. Действующие билеты, часы и правила публикует оператор.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Оператор, пресс-страница](https://dev.sochipark.ru/cooperation/public-relations/) — 2014, 25 га, концепция.
@@ -50,3 +55,5 @@ status: working
 3. [Интервью генерального директора к юбилею, 2024](https://www.kommersant.ru/doc/6680396) — дата 1 июня 2014; публикация партнёрского проекта, не первичный акт.
 4. [Сообщение к десятилетию Олимпиады, 2024](https://sochistream.ru/novosti/obshhestvo/v-sochi-parke-i-otele-zamke-bogatyr-otmechayut-10-letie-zimnej-olimpiady-131403/) — 7 февраля 2014, начало ограниченной работы.
 5. [Оператор, отель-замок 2025](https://dev.sochipark.ru/about/news/otel-zamok-bogatyr-priznan-luchshey-gostinitsey-siriusa/); [схема и тематические зоны 2024](https://www.sochipark.ru/upload/pdf/dokumenty/reklama-sochi-park.pdf#page=4).
+
+</details>

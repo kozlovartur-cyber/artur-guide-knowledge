@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-27'
 status: working
 ---
+-->
 
 # Змейковские водопады — Дикарка и её притоки
 
@@ -36,9 +38,14 @@ status: working
 
 От Измайловки к входу ведёт дорога по указателю СНП; опубликованный каталог указывает автобус 120 до остановки «Змейка». В нём приводится сезонное расписание 9–16 зимой, 9–19 летом, 9–18 в межсезонье, с поправкой на погоду. Это не гарантия сегодняшнего открытия; режим, транспорт, билет, пригодность тропы для группы и ограничения определяются перед поездкой. При паводках прогулка отменяется, доступен только разрешённый оборудованный маршрут без выхода на скальные полки и в русло.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Официальная карточка СНП](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/zmeykovskie-vodopady?ELEMENT_CODE=zmeykovskie-vodopady&SECTION_CODE=turisticheskie-obekty-natsparka).
 2. [Паспорт СНП (PDF стр.2–3)](https://npsochi.ru/upload/medialibrary/200/hjz09ygh2hzfbuxq5dkn0tf2n31jko21.pdf#page=2) — гидрология, цифры и ограничения.
 3. [Модернизация объектов в 2024](https://npsochi.ru/news/33-vodopada-vodopady-psydakh-i-shapsug-zmeykovskie-vodopady-stoimost-biletov-na-obekty-uvelichitsya-/); [правила СНП](https://npsochi.ru/rules/recreational-site-rules/); [пресс-центр](https://npsochi.ru/press-center/announce/).
 Связи: [Мацеста](../09_RUSSIAN_EMPIRE/MATSESTA.md), [Агура](AGURA_WATERFALLS.md).
+
+</details>

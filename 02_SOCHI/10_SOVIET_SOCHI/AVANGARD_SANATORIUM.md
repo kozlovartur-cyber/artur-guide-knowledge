@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Санаторий «Авангард», дача генерала Куропаткина
 
@@ -31,6 +33,9 @@ status: working
 
 На соседних территориях продолжается эта история большого советского курорта: [санаторий Фрунзе](FRUNZE_SANATORIUM.md), [институт курортологии](KURORTOLOGY_INSTITUTE.md), [Сочи — Мацеста](../../04_ROUTES/SOCHI_CITY_MATSESTA.md). «Авангард» — действующее учреждение; дача и башня не являются гарантированно открытыми для свободного осмотра.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -39,3 +44,5 @@ status: working
 - [Градостроительный совет: наследие Н.В. Миловой](https://grad-sochi.ru/2022/11/08/12894/).
 - [Закон 2564-КЗ](https://docs.cntd.ru/document/444729883); [аннотация приказа 667-кн](https://www.cons.ru/informer-news/17-obzory/novosti-zakonodatelstva-krasnodarskogo-kraya/16261-s-15-po-21-sentyabrya-2021-g); [муниципальный проект](https://sochi.ru/upload/iblock/dc6/dc654f2f290de51945a00430ed47f496.pdf#page=18).
 - [Краеведческий материал о даче](https://www.russian-kurort.ru/blog/dacha-generala-kuropatkina-v-sochi/) — индексированный фрагмент; оригинальная купчая не изучена.
+
+</details>

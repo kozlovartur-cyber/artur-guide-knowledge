@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Каменные мотыжки сочи-адлерского типа: тысячелетия одной формы
 
@@ -54,6 +56,9 @@ status: working
 
 Подлинные предметы представлены в коллекции музея Сочи; самостоятельный поиск и сбор археологических изделий на охраняемых участках недопустимы.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Воронов Ю. Н. Древности Сочи и его окрестностей, 1979. [Век каменной мотыги](https://budetinteresno.info/kraeved/sochi_drev_2_2.htm) · [заключение](https://budetinteresno.info/kraeved/sochi_drev_end.htm) — историография и местные находки.
@@ -62,3 +67,5 @@ status: working
 4. [Музейный предмет, Культура.РФ](https://ar.culture.ru/ru/subject/motyzhki-sochi-adlerskogo-tipa) · [археологическая коллекция музея Сочи](https://www.sochimuseum-history.ru/page/34) — источники для демонстрации, лицензия изображения проверяется отдельно.
 
 [Нижнешиловская стоянка](NIZHNESHILOVSKAYA_SITE.md) · [Археология Имеретинской низменности](../13_SIRIUS/VESELOE_ARCHAEOLOGY.md) · [К указателю Сочи](../README.md).
+
+</details>

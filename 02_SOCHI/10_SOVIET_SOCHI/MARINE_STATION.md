@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Морской вокзал Сочи — порт, который стал символом
 
@@ -72,7 +74,7 @@ status: working
 - В популярных пересказах фигурируют проектные 37,5 м, масса более 50 тонн, премии рабочим по 100–120 рублей, проверка расчётов Академией архитектуры и утверждение о мировом первенстве. Это не установленные архивными оригиналами показатели. Росморпорт в феврале 2026 года указал 36 м как длину шпиля; акт приёмки 1955 года фиксирует отметку его вершины 71 м над уровнем моря. У Натолочной встречается другое число, 72 м; оно не является длиной шпиля.
 - Шпиль установлен в ноябре 1954 года по датированной публикации «Архитектуры Сочи» от 15.12.2025; отделка витража завершилась в 1955-м. Участие Хохлова подтверждается научным исследованием и краеведческими публикациями; точная технология и подробности основаны на позднейших описаниях. Первичного монтажного журнала, чертежей временных подъёмных конструкций и документов о премировании пока не обнаружено.
 
-Источники: [Игорь Сизов, рассказ в «МК на Кубани», 01.09.2020](https://kuban.mk.ru/social/2020/09/01/istorik-rasskazal-o-taynakh-sochinskikh-zdaniysimvolov-kurorta.html); [«Архитектура Сочи», 2014, репортаж «Вести Сочи»](https://arch-sochi.ru/2014/08/na-bashne-morskogo-vokzala-sochi-vosstanavlivayut-trehmetrovyih-ispolinov/amp/); [СОЧИ1.ру, 02.05.2026](https://sochi1.ru/text/gorod/2026/05/02/76398866/) (доступна индексированная публикация); [Росморпорт о реставрации](https://www.rosmorport.ru/news/company/61358/). Не считать повторяющиеся журналистские пересказы независимыми первичными свидетельствами.
+
 
 
 ### Скульптурный компас, дельфины и реставрация
@@ -89,14 +91,6 @@ status: working
 
 
 
-## Источники
-- Порт https://www.morport-sochi.ru/history/ ; Росморпорт https://rosmorport.ru/filials/nvr_seaports/.
-- Архивист В.В. Казуров, 27.03.2024: https://blacksearegion.ru/sochimorport-2-140.html ; юбилейная публикация https://blacksearegion.ru/sochimorvokzal-175.html (различаются 1951/52).
-- Управление культуры https://www.dksochi.ru/gsochi/culture/s-architecture ; краевой ресурс https://kurortkuban.ru/visit/objects/morvokzal-g-sochi/.
-- Охранные документы: [№119-кн от 22.05.2018](https://base.garant.ru/43683714/), [№298-кн от 21.04.2022](https://base.garant.ru/404522958/) — региональная категория; [Росморпорт о реставрации 04.02.2026](https://www.rosmorport.ru/news/company/61358/).
-- Архив [старые пристани](https://blacksearegion.ru/sochimorport-139.html); [Институт наследия, монография](https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=264); [архитектурный каталог](https://archi.ru/projects/russia/1998/morskoi-vokzal-v-sochi); [проект Бурова](https://arch-sochi.ru/2013/09/proekt-morskogo-vokzala-sochi-arhitektora-a-k-burova/); [архитектура и декор](https://arch-sochi.ru/2013/08/morskoy-vokzal-sochi/); [юбилей и реставрация](https://arch-sochi.ru/2025/12/svoj-70-letnij-yubilej-sochinskij-morvokzal-vstrechaet-s-obnovlyonnoj-bashnej/); [Мосфильм](https://www.mosfilm.ru/cinema/films/brilliantovaya-ruka/) и [кинокарта](https://spec.kino-teatr.ru/kinokarta/map/2831/).
-
-
 ## Архивные фотографии
 
 [17 отобранных оригинальных фотографий Морского вокзала и порта (1900–2014)](../../07_MEDIA/SOCHI_MARINE_STATION_PHOTOS.md): подготовка порта, окончание строительства здания, ранние фасады, сквер с фонтаном и гавань с пассажирскими судами. Права на публичную демонстрацию и распространение фотографий проверяются отдельно.
@@ -105,3 +99,19 @@ status: working
 **Связанный большой маршрут Сочи:** [маршрут и хронометраж](../../04_ROUTES/SOCHI_CITY_MATSESTA.md) · [устный сценарий](../../05_GUIDE_SCRIPTS/SOCHI_CITY_MATSESTA.md).
 
 [История Сочинского маяка](../15_ENGINEERING/SOCHI_LIGHTHOUSE.md) — отдельная связанная инженерная история 1874–1891, не путать с башней Морвокзала.
+
+<details>
+<summary>Источники</summary>
+
+## Источники
+- Порт https://www.morport-sochi.ru/history/ ; Росморпорт https://rosmorport.ru/filials/nvr_seaports/.
+- Архивист В.В. Казуров, 27.03.2024: https://blacksearegion.ru/sochimorport-2-140.html ; юбилейная публикация https://blacksearegion.ru/sochimorvokzal-175.html (различаются 1951/52).
+- Управление культуры https://www.dksochi.ru/gsochi/culture/s-architecture ; краевой ресурс https://kurortkuban.ru/visit/objects/morvokzal-g-sochi/.
+- Охранные документы: [№119-кн от 22.05.2018](https://base.garant.ru/43683714/), [№298-кн от 21.04.2022](https://base.garant.ru/404522958/) — региональная категория; [Росморпорт о реставрации 04.02.2026](https://www.rosmorport.ru/news/company/61358/).
+- Архив [старые пристани](https://blacksearegion.ru/sochimorport-139.html); [Институт наследия, монография](https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=264); [архитектурный каталог](https://archi.ru/projects/russia/1998/morskoi-vokzal-v-sochi); [проект Бурова](https://arch-sochi.ru/2013/09/proekt-morskogo-vokzala-sochi-arhitektora-a-k-burova/); [архитектура и декор](https://arch-sochi.ru/2013/08/morskoy-vokzal-sochi/); [юбилей и реставрация](https://arch-sochi.ru/2025/12/svoj-70-letnij-yubilej-sochinskij-morvokzal-vstrechaet-s-obnovlyonnoj-bashnej/); [Мосфильм](https://www.mosfilm.ru/cinema/films/brilliantovaya-ruka/) и [кинокарта](https://spec.kino-teatr.ru/kinokarta/map/2831/).
+
+**Как шпиль подняли изнутри здания: бригада Александра Хохлова**
+
+Источники: [Игорь Сизов, рассказ в «МК на Кубани», 01.09.2020](https://kuban.mk.ru/social/2020/09/01/istorik-rasskazal-o-taynakh-sochinskikh-zdaniysimvolov-kurorta.html); [«Архитектура Сочи», 2014, репортаж «Вести Сочи»](https://arch-sochi.ru/2014/08/na-bashne-morskogo-vokzala-sochi-vosstanavlivayut-trehmetrovyih-ispolinov/amp/); [СОЧИ1.ру, 02.05.2026](https://sochi1.ru/text/gorod/2026/05/02/76398866/) (доступна индексированная публикация); [Росморпорт о реставрации](https://www.rosmorport.ru/news/company/61358/). Не считать повторяющиеся журналистские пересказы независимыми первичными свидетельствами.
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Дагомыс: царское имение, образцовая ферма и гостиничный комплекс
 
@@ -48,7 +50,7 @@ status: working
 
 Связанная история местного растениеводства — [Солохаул](SOLOHAUL_KOSHMAN.md) и [чайные хозяйства](../14_NATURE/TEA_CULTURE.md). Дагомысское царское имение, ранние чайные опыты и гостиничный комплекс представляют разные этапы развития побережья.
 
-**Источники и визуальные материалы:** [УДП РФ](https://udprf.ru/content/federalnoe-gosudarstvennoe-avtonomnoe-uchrezhdenie-ozdorovitelnyy-kompleks-dagomys), [Захарова 2016](https://arch-sochi.ru/2016/07/dom-i-dacha-uspenskogo/), [Костиников 2023](https://sochi1.ru/text/gorod/2023/11/07/72888800/), [музей о комплексе](https://www.sochimuseum-history.ru/blog/5/3125), [оператор, 11.06.1982](https://www.dagomys.ru/novosti/s-dnem-rozhdeniya-ok-dagomys-/), [РАН, конференция](https://new.ras.ru/press-center/k-35-letiyu-dagomysskoy-deklaratsii-paguoshskogo-soveta-obespechit-vyzhivanie-chelovechestva-i-38-y-/). Дореволюционные цветные фотографии Прокудина-Горского представлены в [каталоге Библиотеки Конгресса](https://www.loc.gov/pictures/collection/prok/index/subjects/r/); отдельно проверять точную подпись, дату и доступ.
+
 
 Самостоятельное досье [ОК «Дагомыс»](../10_SOVIET_SOCHI/DAGOMYS_RESORT_COMPLEX.md): проект на 2500 мест, музейная приёмка 1981 и торжественное открытие 11.06.1982 по юбилейной публикации с газетной цитатой; Пагуошская конференция 1988 подтверждена РАН. Не смешивать историю посёлка, удельного имения и гостиничного комплекса.
 
@@ -57,3 +59,12 @@ status: working
 
 
 [Восточный и Западный Дагомыс](../14_NATURE/DAGOMYS_RIVERS.md): география слияния, гидрологические сведения и ихтиофауна; Дагомысские корыта на Западном.
+
+<details>
+<summary>Источники</summary>
+
+**Советский «Город солнца», Интурист и международная наука**
+
+**Источники и визуальные материалы:** [УДП РФ](https://udprf.ru/content/federalnoe-gosudarstvennoe-avtonomnoe-uchrezhdenie-ozdorovitelnyy-kompleks-dagomys), [Захарова 2016](https://arch-sochi.ru/2016/07/dom-i-dacha-uspenskogo/), [Костиников 2023](https://sochi1.ru/text/gorod/2023/11/07/72888800/), [музей о комплексе](https://www.sochimuseum-history.ru/blog/5/3125), [оператор, 11.06.1982](https://www.dagomys.ru/novosti/s-dnem-rozhdeniya-ok-dagomys-/), [РАН, конференция](https://new.ras.ru/press-center/k-35-letiyu-dagomysskoy-deklaratsii-paguoshskogo-soveta-obespechit-vyzhivanie-chelovechestva-i-38-y-/). Дореволюционные цветные фотографии Прокудина-Горского представлены в [каталоге Библиотеки Конгресса](https://www.loc.gov/pictures/collection/prok/index/subjects/r/); отдельно проверять точную подпись, дату и доступ.
+
+</details>

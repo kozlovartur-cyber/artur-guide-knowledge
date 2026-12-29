@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Гагрская колоннада: два года создания и единый ансамбль курорта
 
@@ -35,8 +37,13 @@ status: working
 
 [Архив поздних снимков Гагры](../07_MEDIA/GAGRA_LATER.md) позволяет сравнить внешний вид площади разных лет. Осматривать колоннаду удобно с общедоступной площади; это не означает доступ внутрь аварийного здания театра, а работа фонтана зависит от сезона и обслуживания. Права на публикацию архивных фото проверяются по источникам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Администрация Гагры, виртуальная колоннада](https://gagra.biz/virtualnaya-abhaziya-kolonnada-v-gagre/).
 2. [«Курорт Гагра и перспективы его развития», 1977, с.78 PDF](https://dspace.nplg.gov.ge/bitstream/1234/540500/1/Kurorti_Gagra_Da_Misi_Ganvitarebis_Perspeqtivebi_1977.pdf#page=78) — грузиноязычный исторический текст, перевод дат и фамилий.
 3. [ЭкоГеоПроект, 12.11.2019](https://ecogeoproject.com/ru/o-kompanii/news/329-12-11-2019-vedutsya-vosstanovitelno-remontnye-raboty-v-ramkakh-vtorogo-etapa-kapitalnogo-remonta-kolonnady-v-gagrakh); [июль 2020](https://ecogeoproject.com/ru/o-kompanii/news/333-06-07-2020-prodolzhayutsya-vosstanovitelno-remontnye-raboty-kolonnady-v-g-gagra); [28.12.2020](https://ecogeoproject.com/ru/o-kompanii/news/336-28-12-2020-zaversheny-vosstanovitelno-remontnye-raboty-kolonnady-v-g-gagra).
 Связи: [Гагра](GAGRA.md) · [Гагрипш](GAGRA_GAGRIPSH.md) · [Зимний театр](GAGRA_WINTER_THEATRE.md).
+
+</details>

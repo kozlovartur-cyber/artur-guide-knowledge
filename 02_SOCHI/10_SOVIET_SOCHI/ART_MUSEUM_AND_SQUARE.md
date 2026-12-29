@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Сочинский художественный музей имени Д.Д. Жилинского и Площадь искусств
 
@@ -30,6 +32,9 @@ status: working
 
 По сведениям музея на 25.12.2026, он работает со вторника по воскресенье с 10:00 до 18:00, касса до 17:30, вход платный. Праздничные расписания и временные экспозиции могут отличаться. На музейное посещение — ориентировочно 45–90 минут.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Официальный сайт музея](https://sochiartmuseum.art/), юридическая преемственность, даты и архитектор.
@@ -37,3 +42,5 @@ status: working
 3. [Культура.РФ, карточка музея](https://www.culture.ru/institutes/2844/sochinskii-khudozhestvennyi-muzei-im-dmitriya-dmitrievicha-zhilinskogo), статус федерального памятника, история учреждения.
 4. [МБУ ДО ЦВР, Исторический бульвар, 2019](https://cvr.sochi-schools.ru/wp-content/uploads/2020/05/0-Metodichka_Ekskursiya-Istoricheskij-bulvar.pdf#page=3), разделы «Площадь искусств» и «Художественный музей», сведения на дату разработки.
 5. [Музейная коллекция: Мзымтинский клад](https://www.sochiartmuseum.art/direction/7/), [официальные фотоматериалы](https://www.sochiartmuseum.art/media/photo/), статус экспонирования и реставрация.
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Абхазское княжество 1810–1864: грамота, династия и переход к прямому управлению
 
@@ -49,6 +51,9 @@ status: working
 
 [Лыхны](../03_LOCATIONS/LYKHNY.md) · [Махаджирство](HISTORY_MUHAJIR_DIASPORA.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Присяга Георгия, 23.08.1810](https://www.hrono.ru/dokum/abhaz1810.html) — опубликованный текст документа.
 2. [Историческая справка посольства Абхазии](https://www.emb-abkhazia.ru/respublika_abhaziya/histori/chrono6/) — даты и династия, сопоставлять с научными работами.
@@ -56,3 +61,5 @@ status: working
 4. [A. Saparov, 2014, с.26–27](https://abkhazworld.com/aw/Pdf/From_Conflict_to_Autonomy_in_the_Caucasus_Arsene_Saparov.pdf#page=43).
 5. [Международно-правовые аспекты 1810/1812/1826, 2020](https://journals.eco-vector.com/2072-3164/article/view/531112/ru_RU) — вывод по индексу статьи, полный текст не получен.
 6. [J. Karalidze, 2022](https://yearbook.openjournals.ge/index.php/kly/article/view/6982).
+
+</details>

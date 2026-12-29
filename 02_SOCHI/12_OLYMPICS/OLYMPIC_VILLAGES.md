@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Три олимпийские деревни Сочи-2014: Усадьба, Деревня, Слобода
 
@@ -54,6 +56,9 @@ status: working
 - В современных горных курортных комплексах есть открытые прогулочные зоны и места проживания, но внутренние помещения могут быть частными или закрытыми. Точные сведения о комнатах конкретных чемпионов не установлены.
 - План размещения первоначально менялся по природоохранным соображениям: см. [экология Олимпиады](OLYMPIC_ECOLOGY.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [МОК: справочник Olympic Winter Games Villages, PDF стр.53–54](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/Villages/Reference-document-Olympic-Winter-Games-Villages.pdf#page=53) (сведения доступны в поисковом индексе, прямое открытие не удалось); [МОК 2014, хроника](https://www.olympics.com/ioc/news/highlights-of-the-week-204).
 2. [The Olympic Winter Games in numbers, 2017, PDF стр.18](https://candidatura2026.coni.it/en/files/candidatura/19-olympic-winter-games-in-numbers/file.html#page=18).
@@ -64,3 +69,5 @@ status: working
 6. [«Горки-Город 960», проект мастерской Атаянца](https://arch-sochi.ru/2011/06/gorki-gorod-960-progulka-v-budushhee/); [Архитектура Сочи, строительство медиадеревни, 2012](https://arch-sochi.ru/2012/11/v-gornoy-media-derevne-vedutsya-krovelnyie-rabotyi/).
 7. [IPC, открытие паралимпийских деревень, 1.03.2014](https://www.paralympic.org/news/sochi-2014-paralympic-villages-ready-welcome-athletes).
 8. [IPC, открытие Паралимпийской стены](https://www.paralympic.org/news/paralympic-wall-unveiled-sochi-2014), [церемония открытия Паралимпиады](https://www.paralympic.org/sochi-2014/opening-ceremony).
+
+</details>

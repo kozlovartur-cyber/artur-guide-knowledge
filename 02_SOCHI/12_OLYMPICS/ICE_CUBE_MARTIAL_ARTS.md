@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # «Ледяной куб» — кёрлинг и Академия единоборств
 
@@ -27,9 +29,14 @@ status: working
 
 Сам кёрлинг не исчез: ретроспектива Сириуса 2026 года отмечает шесть дорожек на других площадках и открытие секции в марте 2025 года. Спортивная школа указывает занятия в тренировочном центре. Бывший Ледяной куб теперь служит единоборствам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [World Curling, отчёт 2013–2014, олимпиада](https://worldcurling.org/wp-content/uploads/2019/08/WCF_Annual_Review_13_14.pdf#page=16) — 3000 мест и олимпийские состязания.
 2. [World Curling: результаты мужского турнира](https://results.worldcurling.org/Championship/Details/381) и [женского](https://results.worldcurling.org/championship/Details/382), [Паралимпиада](https://results.worldcurling.org/championship/Details/383).
 3. [World Curling: тестовый турнир 2013](https://results.worldcurling.org/championship/Details/475), [смешанные пары 2015](https://results.worldcurling.org/Championship/Details/530), [годовой отчёт 2014–2015](https://worldcurling.org/wp-content/uploads/2019/08/WCF_Annual_Review_2014_-_2015.pdf#page=23).
 4. [Сириус: Академия единоборств, 17.02.2023](https://sirius-ft.ru/tpost/498), [ретроспектива 2026](https://sirius-ft.ru/tpost/dvenadtsat-let-spustya-vspominaem-pervye-zimnie-olimpiyskie-igry-v-rossii), [спортшкола](https://gymnasium.sirius-ft.ru/sport/contacts/).
+
+</details>

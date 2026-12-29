@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Ачишхо и озёра Хмелевского
 
@@ -35,6 +37,9 @@ status: working
 
 Маршруты к высокогорным озёрам и Ачипсинским водопадам представляют собой самостоятельные горные походы. Официальный маршрут заповедника №13 и сопредельная территория национального парка имеют собственные сезонные условия и режимы доступа. Зимой в автомобильную экскурсию их не включают.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и фотографии
 
 - Б. Д. Цхомария, «Красная Поляна», Краснодарское книжное издательство, 1973, с.50–53 (пользовательский PDF; исторические метеосведения и слёт 1962 года).
@@ -46,3 +51,5 @@ status: working
 - [Кавказский заповедник: исследование озера Зеркального с изображениями](https://www.kavkazzapoved.ru/articles/issledovanie-ozera-zerkalnogo-khmelevskie-ozera).
 - [Маршрут №13](https://www.kavkazzapoved.ru/routes/no-13-k-achipsinskim-vodopadam) · [Сочинский национальный парк](https://npsochi.ru/).
 - [Панорамный справочник](../18_PANORAMAS/GUIDE_PANORAMAS_SOCHI_AND_KRASNAYA_POLYANA.md), [Кардывач](KARDYVACH_LAKE.md), [Кейва](KEYVA_WATERFALL.md), [Ачипсинские водопады](ACHIPSE_WATERFALLS.md), [Юрий Ефремов](YURI_EFREMOV.md).
+
+</details>

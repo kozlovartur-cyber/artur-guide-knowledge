@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Дорога Адлер — Красная Поляна через ущелье Ахцу
 
@@ -95,6 +97,9 @@ status: working
 
 [Воспроизведение инфографики и расчётов](https://www.libo.ru/libo4887.html) · [Радио Свобода, 13.07.2010](https://www.rferl.org/a/Russian_Streets_Paved_With_100_Bills/2098953.html) · [учебное пособие по журналистике, с.54](https://cdn.osce.org/sites/default/files/f/documents/7/d/323001.pdf#page=52) · [научная статья об инфографике Esquire, с.97](https://library.omsu.ru/%D0%B0%D1%80%D1%85%D0%B8%D0%B2%D1%8B/FullText/%D0%9F%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F/2015/%D0%9A%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5%20%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.%202014.%20%E2%84%96%202.pdf#page=97). Старая страница журнала esquire.ru/sochi-road не открывается.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и фотографии
 
 - [Владимир Костиников, сентябрь в истории Сочи, 2022](https://sochi1.ru/text/gorod/2022/09/19/71666810/) — дата освящения и надпись у тоннеля; современный пересказ архивной хроники.
@@ -117,3 +122,5 @@ status: working
 - [Минтранс 22.08.2005](https://mintrans.gov.ru/press-center/news/1357) · [годовой обзор за 2005](https://www.mintrans.gov.ru/press-center/news/128).
 - [Историческая фотогалерея Ахцу](../../07_MEDIA/AHCU_ROAD_PHOTOS.md) · [грот Ахцу](../01_PREHISTORY/AKHTSU_GROTTO.md) · [Кепшинская пещера](../01_PREHISTORY/KEPSHA_CAVE.md) — самостоятельные археологические памятники, не старый дорожный тоннель.
 - [Императорский охотничий дом](../11_KRASNAYA_POLYANA/IMPERIAL_HUNTING_LODGE.md) (газета №348 от 2.12.1901 о собственной подъездной дороге) · [Чвижепсе](../11_KRASNAYA_POLYANA/CHVIZHEPSE_MINERAL_WATERS.md) (розлив воды уже в 1940 г.) · [Мзымта](../14_NATURE/MZYMTA_RIVER.md) · [Краснополянская ГЭС](KRASNAYA_POLYANA_HPP.md).
+
+</details>

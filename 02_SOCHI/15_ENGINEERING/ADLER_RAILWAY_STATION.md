@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -15,6 +16,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Железнодорожный вокзал Адлера: историческая станция и олимпийский узел
 
@@ -32,6 +34,9 @@ status: working
 
 Отсюда зрители отправлялись к морским аренам, аэропорту и в горы. Другие важные сооружения той эпохи — [вокзал «Олимпийский парк», станция «Сириус»](SIRIUS_RAILWAY_STATION.md) и [олимпийская транспортная система](../12_OLYMPICS/OLYMPIC_TRANSPORT.md). Адлерская волнообразная кровля и «птичий» силуэт вокзала прибрежного кластера — самостоятельные архитектурные решения, а [центральный вокзал Сочи](../10_SOVIET_SOCHI/RAILWAY_STATION.md) принадлежит совсем другой эпохе. Посещать можно только открытые общественные зоны вокзала, в соответствии с его действующими правилами; расписание движения поездов зависит от РЖД.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -39,3 +44,5 @@ status: working
 2. [Арх-Сочи 28.10.2013: открытие](https://arch-sochi.ru/2013/10/otkryit-novyiy-zheleznodorozhnyiy-vokzal-v-adlere/amp/), [интервью 2013: подготовка к вводу](https://arch-sochi.ru/2013/09/novyiy-vokzal-v-adlere-gotovitsya-k-vvodu-v-ekspluatatsiyu/), [объяснение конкорса, 2010](https://arch-sochi.ru/2010/11/vokzal-v-adlere-budet-postroen-nad-zheleznoy-drogoy/).
 3. [Библиографическая справка РГУПС, с.38](https://lib.rgups.ru/site/assets/files/5578/vokzaly_skzhd.pdf#page=38) — 1929 и 17.09.2009.
 4. [Олимпийский транспорт](../12_OLYMPICS/OLYMPIC_TRANSPORT.md), [центральный вокзал Сочи](../10_SOVIET_SOCHI/RAILWAY_STATION.md).
+
+</details>

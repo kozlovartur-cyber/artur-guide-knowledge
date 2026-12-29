@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Волконское ущелье — Годлик, дольмен и урочище Два брата
 Практическая аттестация Сочи №21. Лазаревский район, Волконка, Сочинский национальный парк. Сведения проверены 23.12.2026.
@@ -63,15 +65,6 @@ status: working
 
 В современной духовной литературе существует и другая трактовка: Владимир Мегре в цикле об Анастасии представлял дольмены как места сохранения мудрости предков. После выхода его книг к памятникам стали приезжать люди, желающие прикоснуться к этой традиции. Это мировоззренческая версия, а не установленное назначение Волконского монолита. [Подробнее о содержании книг и научном взгляде](../02_DOLMENS/WESTERN_CAUCASUS_DOLMENS.md#дольмены-как-хранители-мудрости-версия-владимира-мегре).
 
-## Источники
-
-1. [СНП: Творение мегалитической эпохи Волконского ущелья, 08.03.2022](https://npsochi.ru/working/istoriko-kulturnoe-nasledie/tvorenie-megaliticheskoy-epokhi-volkonskogo-ushchelya/?ELEMENT_CODE=tvorenie-megaliticheskoy-epokhi-volkonskogo-ushchelya).
-2. [Каталог СНП](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/volkonskiy-dolmen/?ELEMENT_CODE=volkonskiy-dolmen&SECTION_CODE=turisticheskie-obekty-natsparka); [кадастр 2026, PDF стр.180](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=180); [паспорт, фотографии PDF стр.12](https://npsochi.ru/upload/medialibrary/d72/l7bs161f5rvm4ypbl2fub0vuy6ensn36.pdf#page=12).
-3. [Реконструкция СНП 2022](https://npsochi.ru/news/zavershena-rekonstruktsiya-turisticheskogo-obekta-natsparka-volkonskoe-ushchele/).
-4. [ИА РАН: исследования дольменов 2001–2010](https://archaeolog.ru/about/history/expeditions-1990-present/20012010-gg--issledovaniya-dolmennykh-pamyatnikov-zapadnogo-kavkaza); Марковин В.И., 1978 — см. региональный обзор.
-5. [Годлих — словарная статья](https://budetinteresno.info/toponim/godlih___godlikgolieh_.htm), оригинальная книга не сверена; [правила СНП](https://npsochi.ru/rules/recreational-site-rules/).
-
-
 ## Фотоматериалы
 [Волконский дольмен и ущелье: 5 фотографий с атрибуцией](../../07_MEDIA/SOCHI_VOLKONKA_PHOTOS.md).
 
@@ -80,3 +73,16 @@ status: working
 
 
 Смежные самостоятельные природные объекты [Мамедово ущелье и Берендеево царство](MAMEDOVO_GORGE_BERENDEY.md), [Свирское](SVIRSKOE_GORGE.md); не являются частями Волконского ущелья.
+
+<details>
+<summary>Источники</summary>
+
+## Источники
+
+1. [СНП: Творение мегалитической эпохи Волконского ущелья, 08.03.2022](https://npsochi.ru/working/istoriko-kulturnoe-nasledie/tvorenie-megaliticheskoy-epokhi-volkonskogo-ushchelya/?ELEMENT_CODE=tvorenie-megaliticheskoy-epokhi-volkonskogo-ushchelya).
+2. [Каталог СНП](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/volkonskiy-dolmen/?ELEMENT_CODE=volkonskiy-dolmen&SECTION_CODE=turisticheskie-obekty-natsparka); [кадастр 2026, PDF стр.180](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=180); [паспорт, фотографии PDF стр.12](https://npsochi.ru/upload/medialibrary/d72/l7bs161f5rvm4ypbl2fub0vuy6ensn36.pdf#page=12).
+3. [Реконструкция СНП 2022](https://npsochi.ru/news/zavershena-rekonstruktsiya-turisticheskogo-obekta-natsparka-volkonskoe-ushchele/).
+4. [ИА РАН: исследования дольменов 2001–2010](https://archaeolog.ru/about/history/expeditions-1990-present/20012010-gg--issledovaniya-dolmennykh-pamyatnikov-zapadnogo-kavkaza); Марковин В.И., 1978 — см. региональный обзор.
+5. [Годлих — словарная статья](https://budetinteresno.info/toponim/godlih___godlikgolieh_.htm), оригинальная книга не сверена; [правила СНП](https://npsochi.ru/rules/recreational-site-rules/).
+
+</details>

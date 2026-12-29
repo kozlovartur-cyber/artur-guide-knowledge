@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Леснянская II базилика — как трёхнефный храм стал однонефным
 
@@ -55,9 +57,14 @@ status: working
 - [Статья Василиненко и Верещагина 2025, рис.1–3](https://kchgu.ru/wp-content/uploads/2021/07/MIASK23_print-2-1-szhatyj2.pdf#page=137) — рисунки и фото украшений, стеклянного сосуда. Научные изображения оставить ссылками, не копировать без проверки прав.
 - [Архитектура Сочи, 2016](https://arch-sochi.ru/2016/08/novyiy-kurort-sochi-organizuet-marshrut-k-srednevekovyim-hramam/) — исторический проект экскурсионного маршрута; не является подтверждением действующего обслуживания в 2026 г.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Кизилов А.С., Глазов К.А., Требелева Г.В. [Храмы Большого Сочи, каталог, Т.III](https://subtropras.ru/wp-content/uploads/2025/10/%D0%A5%D1%80%D0%B0%D0%BC%D1%8B_%D0%A1%D0%BE%D1%87%D0%B8.pdf#page=50), 2025, с.50–58.
 2. Хрушкова Л.Г. [The Monuments of Architecture of the Byzantine Period in the North-Eastern Black Sea Region](https://www.academia.edu/49764519/L_Khrushkova_The_Monuments_of_Architecture_of_the_Byzantine_period_in_the_North_Eastern_Black_Sea_Region_in_Archaeologia_Bulgarica_XXIV_3_2020_pp_65_100), Archaeologia Bulgarica XXIV, 3, 2020, с.77–82.
 3. Василиненко Д.Э., Верещагин В.В. [Бусинные височные кольца средневизантийского времени из Кавказского Причерноморья](https://kchgu.ru/wp-content/uploads/2021/07/MIASK23_print-2-1-szhatyj2.pdf#page=137), Материалы и исследования по археологии Северного Кавказа, №23, Армавир–Карачаевск, 2025, с.137–147. Прочитана статья, отдельно отмечены авторские гипотезы.
 4. [Хрушкова и Василиненко, 2012](https://www.academia.edu/31701749/Khrushkova_L_and_Vasilinenko_D_Basilica_Lesnoe_1_near_Sochi_in_the_north_eastern_Black_Sea_region_in_G_R_Tsetskhladze_ed_The_Black_Sea_Paphlagonia_and_Phrygia_in_Antiquity_Aspects_of_archaeology_and_ancient_history_BAR_International_Series_2432_Oxford_2012_P_141_152), с.149, рис.20–21.
+
+</details>

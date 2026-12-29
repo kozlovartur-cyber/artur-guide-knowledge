@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Лоо: имя древнего рода, храм, имение Вардане и приморское поселение
 
@@ -40,4 +42,11 @@ status: working
 
 История линии Туапсе — Сочи — Адлер и строительства в начале XX века повлияла на прибрежные поселения. Научные сотрудники СНП связывают перемещение отдельных каменных находок с ранним железнодорожным строительством и изменением склонов, но их первоначальная локализация не доказана. Точный путь перемещения камней пока не установлен. В современной долине железная дорога, пляжи, посёлок и национальный парк сформировали разные варианты экскурсии: исторический храм и природные маршруты не следует посещать без проверки статуса и безопасности.
 
+<details>
+<summary>Источники</summary>
+
+**Железная дорога и курортный посёлок**
+
 **Источники:** [СНП: находки Лоо](https://npsochi.ru/working/istoriko-kulturnoe-nasledie/zagadochnye-pismena-i-drevnie-simvoly-iz-okrestnostey-posyelka-loo/), [Институт наследия 2020](https://heritage-institute.ru/wp-content/uploads/2020/08/kulturnye-landshafty-istoricheskih-poselenij-kak-osobaya-kategoriya-naslediya.pdf#page=240), [Артюхов, 2008](https://djvu.online/file/d9YaDd0FLbk6O), [этнографический очерк](https://www.kavkaz-uzel.eu/articles/236436), [досье храма](../05_MEDIEVAL/LOO_CHURCH.md).
+
+</details>

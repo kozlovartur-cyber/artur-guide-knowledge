@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-27'
 status: working
 ---
+-->
 
 # Храм Нерукотворного Образа Христа Спасителя — олимпийский храм
 
@@ -41,8 +43,13 @@ status: working
 
 Дата закладки 29 августа совпадает с церковным праздником перенесения образа. Современный комплекс создан в византийской архитектурной традиции, однако не является ни древней церковью Весёлого, ни московским храмом Христа Спасителя. Другой сочинский объект, связанный с архитектором Афуксениди, — собор Архангела Михаила. Посещение храма предполагает уважение к богослужению и режиму прихода. Экзаменационный перечень не определяет территориальный допуск: [порядок аттестации](../20_GUIDE_ATTESTATION/PROCEDURE.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [Патриархия, молебен 05.02.2014](https://patriarchia.ru/db/text/3557548).
 2. [ЖМП/Церковный вестник, великое освящение 02.02](https://e-vestnik.ru/news/sochinskiy_moleben_7662/); [сообщение 29.08.2012 о закладке](https://e-vestnik.ru/interviews/olimpiada_duhovnik/).
 3. [Администрация Сириуса, юбилейные выставки и адрес](https://sirius-ft.ru/tpost/k-yubileyu-khrama-nerukotvornogo-obraza-v-siriuse-otkrylis-dve-vystavki).
 4. [Мастерская «Ас-про»](https://aspro.ortox.ru/main-page/); [проект, архитектура и роспись](https://archi.ru/projects/russia/8757/hram-nerukotvornogo-obraza-hrista-spasitelya); [сообщение января 2014](https://arch-sochi.ru/2014/01/v-imeritinskoy-nizmennosti-osvyatili-hram-nerukotvornogo-obraza-hrista-spasitelya/).
+
+</details>

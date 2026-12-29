@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Имеретинский порт — от олимпийской стройки к яхтингу
 
@@ -41,6 +43,9 @@ status: working
 
 Доступ на причалы зависит от правил оператора; обзор гавани возможен с открытых общественных участков побережья.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Минтранс: ввод второй очереди, 02.07.2012](https://mintrans.gov.ru/press-center/news/5269) — первичный официальный отчёт.
@@ -48,3 +53,5 @@ status: working
 3. [Арх-Сочи: завершение строительства грузового порта, 2012](https://arch-sochi.ru/2012/07/zavershilos-stroitelsvo-gruzovogo-porta-imeretinskiy/).
 4. [Подрядчик СоюзГидроТранс: история 2008–2014](https://www.s-hydrotrans.ru/projects/port-sochi-imeretinskiy/), [проектный альбом Морпроекта, 2023, с.5](https://morproekt.ru/attachments/article/182/buklet_list2_2023.pdf#page=5).
 5. [Сириус: передача и перевозка макета Буран в 2017](https://sochisirius.ru/news/1335); [научная статья 2019 о влиянии порта на берег](https://journals.eco-vector.com/0869-7809/article/view/16167/ru_RU).
+
+</details>

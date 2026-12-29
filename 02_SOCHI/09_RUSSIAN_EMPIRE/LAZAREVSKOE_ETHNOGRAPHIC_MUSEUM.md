@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Этнографический музей Лазаревского и дом купца Попандопуло
 
@@ -49,9 +51,14 @@ status: working
 
 Режим филиала, билеты и экскурсии публикуются отдельно от центрального музея. Историческое здание имеет ограничения доступности: карточка Культура.РФ не подтверждает полноценного доступа для посетителей на колясках. Уточнить заранее индивидуальную потребность. Съёмка экспонатов и коммерческая публикация регулируются отдельно.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и связи
 
 - [Музейная история](https://sochimuseum-history.ru/page/61) · [официальные контакты](https://sochimuseum-history.ru/page/65).
 - [Культура.РФ: описание учреждения и здания](https://www.culture.ru/institutes/40948/etnograficheskii-muzei-v-p-lazarevskoe).
 - [Свадебный жезл, музейная публикация](https://sochimuseum-history.ru/blog/5/3500).
 - [Лазаревское](LAZAREVSKOE_HISTORY.md) · [Тхагапш](TKHAGAPSH_HISTORY.md) · [джоры и жезлы](../04_INDIGENOUS_PEOPLES/SHAPSUG_SACRED_OBJECTS.md).
+
+</details>

@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Древняя Мацеста: античное серебро и средневековая гончарная печь
 
@@ -43,6 +45,9 @@ status: working
 
 5 декабря 2024 года приказом администрации Краснодарского края №1552-кн поселение «Мацестинское 1» включили в перечень выявленных объектов культурного наследия; приказ вступил в силу 6 декабря, официально опубликован 12 декабря. Соседнее «Мацестинское поселение» на терренкуре фигурирует в документах отдельно. Осенью 2025 года на XII Анфимовских чтениях в Горячем Ключе (3–6 ноября) в программу включён доклад А. В. Баранюка и С. В. Дубовенко о раскопках средневекового поселения 2024 года; работа напечатана в сборнике на с.160–170 (ISBN 978-5-98813-621-7), но полный текст пока не найден в открытом доступе. СГО также выпустило телесюжет №68 «Древняя гончарная печь в Мацесте». В 2024 году обсуждали создание музея под открытым небом и экскурсионного маршрута «Две реки — одно море». Подтверждения открытия музея на момент проверки не найдено. Археологический участок имеет охранный статус и не предназначен для самостоятельного посещения или сбора черепков.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники и фотографии
 
 - [Воронов Ю. Н. «Древности Сочи и его окрестностей», рис.38 и последующий текст](https://budetinteresno.info/kraeved/sochi_drev_3_2.htm).
@@ -52,3 +57,5 @@ status: working
 - [Интерфакс 25.09.2024](https://www.interfax-russia.ru/south-and-north-caucasus/novosti-municipalitetov/arheologi-nachali-raskopki-na-meste-drevney-pristani-v-uste-reki-macesta-v-sochi) · [Градостроительный совет](https://grad-sochi.ru/2024/09/25/32545/) · [Архитектура Сочи, фотографии находки печи](https://arch-sochi.ru/2024/10/dvojnaya-goncharnaya-pech-najdena-v-raskopkah-na-beregu-morya/) · [«Родина», 04.10.2024](https://rodina-history.ru/2024/10/04/reg-ufo/arheologi-obnaruzhili-unikalnuiu-nahodku-na-poberezhe-v-sochi.html).
 - [Приказ №1552-кн](https://base.garant.ru/411055242/), [программа Анфимовских чтений, с.10](https://felicina.ru/wp-content/uploads/2025/11/programma-anfimovskie-2025.pdf#page=10) · [запись сборника](https://pushkin.kubannet.ru/news/detail.php?ID=238) · [оглавление](https://www.academia.edu/144908967/) · [индекс передач СГО](https://sochigeo.ru/nashsochi).
 - [Фототека Мацесты](../../07_MEDIA/SOCHI_MATSESTA_PHOTOS.md), [Мацеста](../09_RUSSIAN_EMPIRE/MATSESTA.md), [торговые пути](../06_TRADE_ROUTES/BLACK_SEA_AND_MOUNTAIN_TRADE_ROUTES.md), [Сахарная Головка](SUGAR_LOAF_CHURCH.md), [Большой Ахун](AKHUN_CHURCH.md).
+
+</details>

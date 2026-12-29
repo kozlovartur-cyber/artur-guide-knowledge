@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Вокзал «Олимпийский парк» и железнодорожная станция «Сириус»
 
@@ -27,6 +29,9 @@ status: working
 
 Спустя двенадцать лет изменилась и транспортная география в документах. Распоряжением Правительства РФ №196-р от 6 февраля 2026 года железнодорожной станции присвоено название «Сириус». Приказ Росжелдора №182 от 27 февраля 2026 года изменил тарифный перечень: прежнее название «Имеретинский курорт», новое — «Сириус». Здание при этом не переезжало. Сам вокзальный комплекс был известен как «Олимпийский парк»; РЖД в сообщении февраля 2026 года отдельно упоминало работу по его переименованию, завершённость этой административной процедуры не подтверждена. Станцию «Сириус» также нельзя отождествлять с отдельной станцией «Олимпийская деревня» или вокзалом Адлер. При использовании старых схем важны именно актуальные названия в билетах и объявлениях перевозчика.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -34,3 +39,5 @@ status: working
 2. [Официальное сообщение администрации о переименовании](https://sirius.gov.ru/tpost/zheleznodorozhnaya-stantsiya-imeretinskiy-kurort-pereimenovana-v-stantsiyu-sirius), [официальный канал РЖД](https://t.me/s/telerzd/7629).
 3. [Студия 44: авторское портфолио вокзала](https://studio44.ru/project/zheleznodorozhnyj-vokzal-quot-olimpijskij-park-quot/).
 4. [Арх-Сочи: площадь и автовокзал, апрель 2013](https://arch-sochi.ru/2013/04/v-sostave-vokzalnogo-kompleksa-olimpiyskiy-park-vozvodyat-takzhe-avtostantsiyu-i-fontannyiy-kompleks/), [фонтан Каскад, октябрь 2013](https://arch-sochi.ru/2013/10/fontannyiy-kompleks-kaskad-vokzala-olimpiyskiy-park-smontirovan/), [BREEAM, январь 2014](https://arch-sochi.ru/2014/01/vokzal-olimpiyskiy-park-pervyiy-vokzal-v-rossii-sertifitsirovannyiy-po-zelyonyim-standartam-breeam/amp/).
+
+</details>

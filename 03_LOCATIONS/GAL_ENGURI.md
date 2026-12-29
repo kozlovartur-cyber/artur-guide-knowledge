@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Гал (Гали), историческое Мырзакан/Самурзакано и река Ингур
 
@@ -31,6 +33,9 @@ status: working
 
 Ингур и пограничные территории имеют особые режимы доступа. Это историко-географический рассказ, а не обязательная остановка обычной экскурсии из Сочи: поездка возможна только при отдельно подтверждённой законности, доступности и безопасности. Служебные энергетические и закрытые территории не предназначены для свободного осмотра.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Гопия, [«О политической и этнической истории Мырзакана (Самурзакано) в XIX веке», 2022](https://abkhazworld.com/aw/Pdf/political_and_ethnic_history_of_myrzaqan_eng_sukhum_2022.pdf#page=1) — исследовательская позиция.
@@ -39,3 +44,5 @@ status: working
 4. [EU Neighbours East, реконструкция Ингурской ГЭС, 2018](https://euneighbourseast.eu/ru/news/stories/ostanovit-poteri-energii-kapitalnaya-rekonstrukcziya-ingurskoj-gidroelektrostanczii-pri-podderzhke-es/) — исторические сведения и габарит плотины; актуальный статус не проверен.
 
 [Бедия](BEDIA_CATHEDRAL.md) · [Многонациональная история](../01_ABKHAZIA/SOVIET_DEMOGRAPHY.md) · [Гуманитарная история](../01_ABKHAZIA/HISTORY_1992_1994.md).
+
+</details>

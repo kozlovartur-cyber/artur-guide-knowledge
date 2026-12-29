@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Хоста: две горные реки, карст и выход к морю
 
@@ -25,6 +27,9 @@ status: working
 
 Природные условия связаны с [историей Хосты](../09_RUSSIAN_EMPIRE/KHOSTA_HISTORY.md), [Воронцовскими пещерами](../01_PREHISTORY/VORONTSOV_CAVES.md) и [Тисо-самшитовой рощей](YEW_BOXWOOD_GROVE.md). Долины рек, лес, теснины и пляж образуют единый ландшафт, но посещать его можно только по разрешённым маршрутам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 
@@ -33,3 +38,5 @@ status: working
 - [Исследование фототрофов Воронцовской пещеры, 2021, PDF с.47](https://ib.vlsu.ru/fileadmin/kafedry/byology/Konferencii/ERB_2021/EHRB_sbornik_2021_compressed.pdf#page=47).
 - [Исследование устьев, Морской гидрофизический журнал, 2025](https://xn--c1agq7a.xn--p1ai/static/assets/files/2025/05/20250505.pdf#page=6).
 - [Хоста, история](../09_RUSSIAN_EMPIRE/KHOSTA_HISTORY.md) · [Воронцовские пещеры](../01_PREHISTORY/VORONTSOV_CAVES.md) · [Тисо-самшитовая роща](YEW_BOXWOOD_GROVE.md) · [Белые скалы](NAVALISHCHENSKOE_WHITE_ROCKS.md) · [Чёртовы ворота](DEVILS_GATE_KHOSTA.md).
+
+</details>

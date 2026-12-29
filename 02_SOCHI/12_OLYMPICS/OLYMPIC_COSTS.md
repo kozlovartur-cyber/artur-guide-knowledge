@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Сколько стоила Олимпиада в Сочи?
 
@@ -30,6 +32,9 @@ status: working
 
 Получается, Олимпиада была не только огромным спортивным праздником, но и поводом полностью изменить Сочи. Достаточно проехать от Адлера до Красной Поляны по новой дороге, чтобы понять, какого масштаба преобразования произошли в городе всего за несколько лет.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Постановление Правительства РФ №357 от 08.06.2006, первоначальная редакция, два варианта развития Сочи](https://www.kontur-extern.ru/info/normativ/document/1/96538-postanovlenie-pravitelstva-rf-ot-08-06-2006-n-357).
@@ -39,3 +44,5 @@ status: working
 - [МОК о доходах и расходах Оргкомитета](https://www.olympics.com/ioc/news/ioc-executive-board-meeting-kicks-off-with-report-on-sochi-2014-operational-profit), [МОК, оценка PwC 2019](https://www.olympics.com/ioc/news/sochi-2014-from-the-beach-to-the-mountains), [справочник МОК о билетах](https://stillmed.olympics.com/media/Documents/International-Olympic-Committee/IOC-Marketing-And-Broadcasting/IOC-Marketing-Fact-File.pdf#page=27), [маркетинговый отчёт Игр](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Games/Winter-Games/Games-Sochi-2014-Winter-Olympic-Games/IOC-Marketing-and-Broadcasting-Various-files/IOC-Marketing-Report-Sochi-2014.pdf#page=49).
 - [Оценочный доклад МОК 2007](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Documents/Host-City-Elections/XXII-OWG-2014/Report-of-the-IOC-Evaluation-Commission-for-the-XXII-Olympic-Winter-Games-2014.pdf#page=69), [прогноз билетных доходов заявки](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Documents/Host-City-Elections/XXII-OWG-2014/Report-of-the-IOC-Evaluation-Commission-for-the-XXII-Olympic-Winter-Games-2014.pdf#page=18).
 - Дополнительные материалы: [Budzier и Flyvbjerg, исследование 2024](https://arxiv.org/pdf/2406.01714#page=6), [о превышении первоначальной сметы](https://arxiv.org/pdf/2406.01714#page=10); [«Архитектура Сочи», обсуждение наследия в 2010 году](https://arch-sochi.ru/2010/06/nyneshnee-sostoyanie-budutshego-naslediya/amp/); [история дороги Адлер — Красная Поляна](../15_ENGINEERING/ADLER_KRASNAYA_POLYANA_ROAD.md).
+
+</details>

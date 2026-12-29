@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Концертный центр «Сириус» — новая культурная доминанта
 
@@ -36,9 +38,14 @@ status: working
 
 В первом сезоне состоялись концерты классической музыки, оперы, балеты и другие сценические постановки; летом 2026 центр стал основной площадкой Международного фестиваля искусств для детей и молодёжи «Сириус — Роза Хутор». В числе участников были российские и зарубежные коллективы. Действующая афиша публикуется в билетной системе центра.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Администрация Сириуса: от идеи до ввода в эксплуатацию](https://sirius-ft.ru/tpost/ot-idei-do-vvoda-v-ekspluatatsiyu-unikalnogo-kompleksa-kak-stroilsya-kontsertnyy-tsentr-sirius/) — выбор участка, акустический проект, пространства.
 2. [Первое камерное выступление](https://sirius-ft.ru/tpost/akustika-kak-v-sobore-v-kontsertnom-tsentre-sirius-proshlo-pervoe-vystuplenie), [открытие Главной сцены](https://sirius-ft.ru/tpost/krasnoyarskaya-opera-otkryla-glavnuyu-stsenu-siriusa).
 3. [Сириус: итоги пяти лет, дата 03.10.2025](https://www.sirius-ft.ru/tpost/federalnaya-territoriya-sirius-itogi-pervykh-pyati-let-raboty-/), [ретроспектива первого сезона 2026](https://sirius-ft.ru/tpost/kontsertnyy-tsentr-sirius-god-na-vershine-klassicheskoy-stseny/).
 4. [Культура Сириуса](https://www.sirius-ft.ru/culture/).
+
+</details>

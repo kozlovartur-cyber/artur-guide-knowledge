@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Приморский парк и парк имени Фрунзе: два исторических сада старого Сочи
 
@@ -37,6 +39,9 @@ status: working
 
 Современные прогулочные дорожки, Летний и Зимний театры и высокие береговые виды связывают разные исторические слои. При ремонте и неблагоприятной погоде отдельные участки могут закрываться.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - В.В. Бондарь. *Формирование и эволюция пространственно-планировочной структуры дореволюционного Сочи*. Южный филиал Института наследия, 2022, с.13. [PDF](https://www.researchgate.net/profile/Vitaliy-Bondar-3/publication/361567043_Formation_and_Evolution_Space-Planning_Structure_of_Pre-Revolutionary_Sochi/links/62b9d026056dae24e8e75562/Formation-and-Evolution-Space-Planning-Structure-of-Pre-Revolutionary-Sochi.pdf#page=13).
@@ -44,3 +49,5 @@ status: working
 - [Официальное сообщение Сочи, 125-летие в 2024](https://t.me/s/officialsochi/43717).
 - [Архитектура Сочи, 11.04.2024](https://arch-sochi.ru/2024/04/nachalis-raboty-po-blagoustrojstvu-primorskogo-parka/), [история береговых изменений](https://arch-sochi.ru/2010/02/gorodskoy-plyag/).
 - [Зимний театр](../10_SOVIET_SOCHI/WINTER_THEATRE.md) · [Ривьера](RIVIERA_PARK.md) · [Дендрарий](DENDRARIUM.md) · [исторический монумент](ANCHOR_AND_CANNON_MONUMENT.md).
+
+</details>

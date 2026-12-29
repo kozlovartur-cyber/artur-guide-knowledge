@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Зимний театр — театр без собственной труппы
 
@@ -75,7 +77,7 @@ status: working
 При этом пока не найдена оригинальная архивная справка о Тютюнникове, лабораторный протокол 1930-х, строительные ведомости об использовании именно этой партии песка или анализ старой штукатурки. В публикациях фигурирует как собственно золото, так и золото с платиной; 6,5 г/т — пересказ, не независимый результат анализа. Из утверждения о постановлении 1938 года нельзя автоматически вывести наличие золота в стенах. Есть также сообщение о замене старого покрытия в 2005 году, но полный объём замены не установлен без акта реставрации. Содержание драгоценного металла в сегодняшних стенах неизвестно. Любые работы с поверхностью памятника требуют специального разрешения.
 
 
-Источники: [Игорь Сизов, 2020](https://kuban.mk.ru/social/2020/09/01/istorik-rasskazal-o-taynakh-sochinskikh-zdaniysimvolov-kurorta.html); [«Литературная газета» — ссылка на архивную справку](https://lgz.ru/article/srok-godnosti-mifa/); [Сергей Артюхов, публикация протокола 17.03.1938](https://ngkub.ru/obshchestvo/kak-v-sochi-dobyvali-zoloto); [Карелина, Марков, Блоков, 2017, с. 497–498, 502](https://journals.rcsi.science/2312-8143/article/download/335315/310121#page=1), DOI 10.22363/2312-8143-2017-18-4-497-504; [сообщение 09.04.2025 о находке 1939 года](https://sochinews.io/2025/04/09/bolee-85-let-nazad-v-czentre-sochi-nashli-zoloto/); [музей, выставка 8.07.2016](https://www.sochimuseum-history.ru/blog/5/2331); [интервью директора музея о документе 1938 года](https://www.j-izvestiya.ru/2016/07/vystavka-vpervye-rasskazyvayushhaya-o-zolotodobyche-v-sochi-otkrylas-v-muzee-istorii-goroda/20510/).
+
 
 ### Театр без собственной труппы
 Зимний театр изначально создавался для приёма лучших гастролирующих коллективов; по официальной истории СКФО, собственной постоянной труппы театра никогда не было. Это отличает его от большинства театров такого масштаба. В разные годы на сцене выступали Василий Качалов, Любовь Орлова, Фаина Раневская, Давид Ойстрах, Святослав Рихтер, Клавдия Шульженко и Игорь Ильинский. [Официальная история СКФО](https://www.skfo.online/wintertheater/).
@@ -96,14 +98,6 @@ status: working
 
 
 
-## Источники
-- В.В. Казуров, архивное исследование: https://blacksearegion.ru/----100.html (эскиз, инженерия, сроки, акт).
-- Музейный каталог гипсовых моделей (традиционная атрибуция Мухиной, сопоставить с исследованием Злизина): https://ar.culture.ru/ru/subject/modeli-avtorskie-skulptur (1937, атрибуция, фольклор).
-- Управление культуры Сочи: https://www.dksochi.ru/news/1229-den-rozhdeniya-zimnego-teatra ; https://www.dksochi.ru/gsochi/culture/s-concert-halls.
-- СКФО: https://www.skfo.online/wintertheater/ ; брендбук с.14 https://www.skfo.online/wp-content/uploads/2022/04/brandbook-1.pdf#page=14.
-- Музейная хроника вручения награды: https://www.sochimuseum-history.ru/blog/5/3071.
-
-
 ## Фотоархив
 [Зимний театр — 11 оригинальных фотографий и архивные ссылки](../../07_MEDIA/SOCHI_WINTER_THEATRE_PHOTOS.md). В частности, три крупные фотографии фигур фронтона 2018 года помогают сопоставить их сохранившиеся атрибуты с исследованием И. Ю. Злизина; исходное авторство самих скульптур по современным снимкам не устанавливается.
 
@@ -121,3 +115,19 @@ status: working
 
 
 [Фитофантазия](../14_NATURE/FITOFANTAZIYA_GARDEN.md) у театра — отдельный памятник природы, заложенный в 1991 по официальному паспорту, обновлённый в 2017. Связать с [Венчаговым](../14_NATURE/VENCHAGOV_SOCHI_GARDEN_STYLE.md), лауреатом коллективной премии 1979, не переносить дату награды на дату создания уголка.
+
+<details>
+<summary>Источники</summary>
+
+## Источники
+- В.В. Казуров, архивное исследование: https://blacksearegion.ru/----100.html (эскиз, инженерия, сроки, акт).
+- Музейный каталог гипсовых моделей (традиционная атрибуция Мухиной, сопоставить с исследованием Злизина): https://ar.culture.ru/ru/subject/modeli-avtorskie-skulptur (1937, атрибуция, фольклор).
+- Управление культуры Сочи: https://www.dksochi.ru/news/1229-den-rozhdeniya-zimnego-teatra ; https://www.dksochi.ru/gsochi/culture/s-concert-halls.
+- СКФО: https://www.skfo.online/wintertheater/ ; брендбук с.14 https://www.skfo.online/wp-content/uploads/2022/04/brandbook-1.pdf#page=14.
+- Музейная хроника вручения награды: https://www.sochimuseum-history.ru/blog/5/3071.
+
+**Театр с золотым песком и сочинские золотые прииски**
+
+Источники: [Игорь Сизов, 2020](https://kuban.mk.ru/social/2020/09/01/istorik-rasskazal-o-taynakh-sochinskikh-zdaniysimvolov-kurorta.html); [«Литературная газета» — ссылка на архивную справку](https://lgz.ru/article/srok-godnosti-mifa/); [Сергей Артюхов, публикация протокола 17.03.1938](https://ngkub.ru/obshchestvo/kak-v-sochi-dobyvali-zoloto); [Карелина, Марков, Блоков, 2017, с. 497–498, 502](https://journals.rcsi.science/2312-8143/article/download/335315/310121#page=1), DOI 10.22363/2312-8143-2017-18-4-497-504; [сообщение 09.04.2025 о находке 1939 года](https://sochinews.io/2025/04/09/bolee-85-let-nazad-v-czentre-sochi-nashli-zoloto/); [музей, выставка 8.07.2016](https://www.sochimuseum-history.ru/blog/5/2331); [интервью директора музея о документе 1938 года](https://www.j-izvestiya.ru/2016/07/vystavka-vpervye-rasskazyvayushhaya-o-zolotodobyche-v-sochi-otkrylas-v-muzee-istorii-goroda/20510/).
+
+</details>

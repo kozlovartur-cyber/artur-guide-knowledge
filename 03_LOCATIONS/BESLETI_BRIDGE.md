@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-27'
 status: working
 ---
+-->
 
 # Беслетский мост: средневековая инженерия и загадка надписи
 
@@ -55,6 +57,9 @@ cyxymu; [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5). Копи
 
 Daxure; общественное достояние по карточке Commons. Копия уменьшена для просмотра, без кадрирования. — [источник](https://commons.wikimedia.org/wiki/File:Beslet_bridge_inscription.JPG).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. Пачулия В.П., архивный выпуск «Зари Востока», №254, 1958, [с.4, PDF](https://dspace.nplg.gov.ge/bitstream/1234/493625/1/Zaria_Vostoka_1958_N254.pdf#page=4) — проверен текст фрагмента описания арки и обнаружения надписи; часть OCR смешивает колонки, полный текст расшифровки не цитируется.
 2. [Исторический англоязычный сборник, иллюстрация и подпись к Беслетскому мосту](https://rustaveli.org.ge/res/docs/53195757eb78fabe8cc3b048ddb0fb7ee00a9526.pdf#page=217), ссылка на З. Анчабадзе, 1960, с.85. Историографическое прочтение, не собственная эпиграфическая экспертиза.
@@ -64,3 +69,4 @@ Daxure; общественное достояние по карточке Common
 5. [История архитектуры стран Азии и Африки, раздел о мостах](https://east.totalarch.com/node/191) — размеры исторического обмера и описание кладки; [региональный справочник Беслетского моста](https://www.sr.apsny.land/kultura-i-turizm/besletskij-most) — описание, записанное предание и окрестности. [Указ № УП-149 от 12.07.2004, п.17](https://www.minkult.apsny.land/images/docs/Ukaz_spisok%20OIKN.pdf#page=2) — охранный комплекс и широкий диапазон X–XII вв.
 6. [Музейный фотоальбом об Абхазии, с.83–85, Д. Ермаков](https://www.iveriisa.ge/uploads/files/Apkhazeti.pdf#page=44) — два дореволюционных снимка, копии отдельно не сохранены. [Фото надписи, Wikimedia Commons, 2007](https://commons.wikimedia.org/wiki/File:Beslet_bridge_inscription.JPG) — документирование видимого текста в современную эпоху, не доказательство датировки. [Интервью археолога о печи, 22.08.2017](https://sputnik-abkhazia.ru/20170822/arxeolog-o-bashne-pechi-u-besletskogo-mosta-ne-slyshal-chtoby-tela-szhigali-1021701684.html) — не подтверждённая туристическая версия.
 
+</details>

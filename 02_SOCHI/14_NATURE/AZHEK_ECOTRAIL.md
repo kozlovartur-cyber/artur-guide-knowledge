@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -9,6 +10,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Ажек: от долины Сочи к водопадам и древним памятникам
 
@@ -30,8 +32,13 @@ status: working
 
 Длинный маршрут представляет собой отдельную пешую программу, а не остановку автомобильной экскурсии. В лесу используются только разрешённые тропы; при осадках, нестабильных склонах и предупреждениях о медведях посещение зависит от ограничений парка.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Кадастр СНП, с.181](https://npsochi.ru/upload/iblock/32c/ibiqx1x7f4nwzbzdg3k8145lt1x5ud3n.pdf#page=181).
 - [СНП: описание маршрута, 2022](https://npsochi.ru/news/sochinskiy-natsionalnyy-park-rad-privetstvovat-gostey-na-ekotrope-azhek-/), [благоустройство и история визит-центра](https://npsochi.ru/news/-ekotropa-azhek-stanet-udobnee-dlya-turistov-/), [правила ночлега 28.05.2026](https://npsochi.ru/news/turizm-kruglyy-god-no-ne-vezde-i-ne-vsegda/).
 - [Правила безопасности](https://npsochi.ru/rules/bezopasnost-v-sochinskom-natsionalnom-parke/) · [Ореховский водопад](OREKHOVSKY_WATERFALL.md) · [река Сочи](SOCHI_RIVER.md). Доступность конкретного участка перепроверять, особенно зимой, после ливней и при предупреждении о медведях.
+
+</details>

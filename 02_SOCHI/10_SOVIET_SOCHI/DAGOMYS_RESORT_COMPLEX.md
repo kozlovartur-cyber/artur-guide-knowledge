@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -14,6 +15,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Оздоровительный комплекс «Дагомыс»: от удельного имения к международному форуму
 
@@ -31,8 +33,13 @@ status: working
 
 Сравнение с [«Жемчужиной»](ZHEMCHUZHINA_HOTEL.md) даёт представление о масштабах советской гостиничной архитектуры, а [история местного чая](../14_NATURE/TEA_CULTURE.md) напоминает о прежнем сельскохозяйственном облике долины. Другой этап развития города связан с [олимпийским транспортом](../12_OLYMPICS/OLYMPIC_TRANSPORT.md). Историческая музейная выставка включает открытки и фотографии 1980–2020-х. Здание видно с общественных открытых точек; проход в парк и корпуса регулирует учреждение.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Музейная хроника 2022](https://www.sochimuseum-history.ru/blog/5/3125).
 - [Архитектура СССР, 1977, №5](https://science.totalarch.com/magazine/a_ussr/architecture_ussr_1977_05.pdf#page=14).
 - [Официальная история комплекса](https://www.dagomys.ru/hotel/), [официальный перечень подведомственных учреждений](https://udprf.ru/content/federalnoe-gosudarstvennoe-avtonomnoe-uchrezhdenie-ozdorovitelnyy-kompleks-dagomys).
+
+</details>

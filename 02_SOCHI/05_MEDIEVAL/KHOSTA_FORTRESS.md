@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -13,6 +14,7 @@ routes: []
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Хостинская крепость в Тисо-самшитовой роще
 
@@ -56,6 +58,9 @@ status: working
 
 [Древний храм в приморской Хосте](KHOSTA_LOST_CHURCH.md) — другой, утраченный памятник. Башня Ахун и недоказанный храм у Белых скал также не относятся к этой крепости.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Кавказский заповедник, научное обследование 2.02.2023](https://www.kavkazzapoved.ru/news/nauchnye-sotrudniki-obsledovali-odin-iz-samykh-izvestnykh-istoriko-kulturnykh-obektov) — подлинные фотографии, охрана, датировочная версия, регламент показа.
@@ -65,3 +70,5 @@ status: working
 5. [Тисо-самшитовая роща](../14_NATURE/YEW_BOXWOOD_GROVE.md), [Монастырский комплекс](MONASTYR_FORTIFIED_CHURCH.md), [горные и морские торговые пути](../06_TRADE_ROUTES/BLACK_SEA_AND_MOUNTAIN_TRADE_ROUTES.md).
 
 Сверка 25.12.2026.
+
+</details>

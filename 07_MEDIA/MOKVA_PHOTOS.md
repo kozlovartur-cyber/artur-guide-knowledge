@@ -41,6 +41,9 @@
 
 [Атрибуция и контрольные суммы](images/commons/mokva/manifest.json).
 
+<details>
+<summary>Источники</summary>
+
 ### Источники изображений
 
 - [Систематизированная коллекция Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Orthodox_church_of_the_Dormition_in_Mokva).
@@ -49,3 +52,5 @@
 
 
 Архивный снимок 1944–1953 годов не включён в рабочую галерею: храм частично закрыт деревьями. [Резервная карточка](MOKVA_PASTVU.md).
+
+</details>

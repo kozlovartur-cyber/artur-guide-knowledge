@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -10,6 +11,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Абхазское царство IX–X веков: династия, Византия и объединение с владениями Багратидов
 
@@ -35,6 +37,9 @@ status: working
 
 [История от античности до царства](HISTORY_ANTIQUITY_TO_KINGDOM.md) · [Список правителей](RULERS.md) · [Бамбора](../03_LOCATIONS/BAMBORA_TEMPLE.md) · [Заметка о Леонах](RESEARCH_NOTES_LEON_I_II_III.md) · [Пицундский собор](../03_LOCATIONS/PITSUNDA.md) · [Лыхны](../03_LOCATIONS/LYKHNY.md) · [Храм Симона Кананита](../03_LOCATIONS/SIMON_KANANITE_CHURCH.md).
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. А.Ю. Виноградов. «Абхазское царство — опыт политогенеза», Polystoria, [текст и сравнительная таблица](https://id.hse.ru/data/2026/05/19/200634942/Polystoria_Tsari_text_site1.pdf#page=52); [выводы](https://publications.hse.ru/pubs/share/folder/45j5f38fem/202115497.pdf#page=25).
 2. J. Giunashvili. [ABḴĀZ, Encyclopaedia Iranica](https://www.iranicaonline.org/articles/abkaz/).
@@ -42,3 +47,5 @@ status: working
 4. [Виноградов, Белецкий, Бамборский храм, 2012](https://publications.hse.ru/pubs/share/folder/yeffk4lyc4/66443263.pdf#page=1).
 
 [Моквский собор](../03_LOCATIONS/MOKVA_CATHEDRAL.md) — Леон III и рукопись 1300 года; [Бедия](../03_LOCATIONS/BEDIA_CATHEDRAL.md) — Баграт III, золотой потир и дискуссия о датировке пластики; [Илор](../03_LOCATIONS/ILOR_CHURCH.md) — эпиграфика XI века. Датировки правления не равнозначны точным годам основания храмов.
+
+</details>

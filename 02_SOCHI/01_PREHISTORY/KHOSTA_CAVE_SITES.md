@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -12,6 +13,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Хостинские пещеры I и II: древние стоянки в одной речной долине
 
@@ -45,6 +47,9 @@ status: working
 
 Обе стоянки трудно доступны и не являются оборудованными экскурсионными объектами.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Коробков И. И. Разведочные работы в Хостинских пещерах в 1961 году (Черноморское побережье Кавказа). КСИА, вып. 92, 1962, с.44–50. [Начало](https://archaeolog.ru/media/books_ksia/ksia_092.pdf#page=45) · [Хостинская II](https://archaeolog.ru/media/books_ksia/ksia_092.pdf#page=50) · [Хостинская I, выводы](https://archaeolog.ru/media/books_ksia/ksia_092.pdf#page=51). Сверены индексированные фрагменты оригинальных страниц.
@@ -53,3 +58,5 @@ status: working
 4. [Сочинский национальный парк: исследования Л. Н. Соловьёва](https://npsochi.ru/news/issledovatelskaya_deyatelnost_ln_soloveva_na_territorii_sochinskogo_nacionalnogo_parka/) — контекст поисков, сохранности и труднодоступности памятников.
 
 [К указателю Сочи](../README.md).
+
+</details>

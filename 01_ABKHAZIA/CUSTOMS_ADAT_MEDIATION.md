@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -9,6 +10,7 @@ routes: []
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Обычное право, общественное посредничество и старейшины
 
@@ -28,6 +30,9 @@ status: working
 
 А. В. Логинов опубликовал в 2015 году работу об исторических судебных и посреднических институтах Абхазии. В каталоге РУДН доступна библиографическая запись и аннотация; полный текст пока не сверен, поэтому отдельные юридические правила по ней не устанавливаются.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. Р.Ш. Зельницкая. «Трансформация социальных отношений в Абжуйской Абхазии на примере села Джгерда с XIX до XXI в.». [Диссертация, Кунсткамера, с. 125](https://www.kunstkamera.ru/upload/iblock/8bd/yjbzg0riqaril0lh7w2wq3nn6sxi8cgl/zelnickaya_diss.pdf#page=125).
@@ -37,3 +42,5 @@ status: working
 5. [Историческая справка Верховного суда](https://supreme.vs-ra.org/obshchaya-informatsiya/istoricheskaya-spravka-o-verkhovnom-sude) — даты институциональной истории.
 
 [Культура](CULTURE.md) · [Апсуара и гостеприимство](CUSTOMS_APSUARA_HOSPITALITY.md) · [Родовые святыни](CUSTOMS_SACRED_SITES_AND_RELIGION.md) · [Ачандара и Дыдрыпшь-ныха](../03_LOCATIONS/ACHANDARA_DYDRYPSH.md).
+
+</details>

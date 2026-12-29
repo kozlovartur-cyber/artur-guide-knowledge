@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district:
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Псахо: мокрый и сухой каньоны, карст и восстановление леса
 
@@ -28,7 +30,12 @@ status: working
 
 На 25.12.2026 [карточка экологической тропы](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/ekologicheskaya-tropa-kanon-psakho/) указывает короткий официальный маршрут около 300 м; [паспорт, утверждённый в июле 2025 года](https://npsochi.ru/upload/medialibrary/e28/ihy6bhmyngfb7i8iqu3g30d4yzyybdd9.pdf#page=1), описывает познавательную прогулку. Более длинная трасса выходного дня по [сообщению инспекции СНП](https://npsochi.ru/news/kanony-reki-psakho-marshrut-vykhodnogo-dnya?ELEMENT_CODE=kanony-reki-psakho-marshrut-vykhodnogo-dnya) тогда ещё требовала обустройства сложных участков. Общая протяжённость каньонов не означает доступность всех участков. При ливнях, резком повышении воды, риске камнепадов и закрытиях прогулка не проводится; [режим и пропуск](https://npsochi.ru/tickets/propusk/) зависят от объявлений парка. Переходы по руслу, взбирание по стенкам и съезды за пределы разрешённых дорог не входят в оборудованную программу.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 - [Ренева, Марков 2023, с.51–53](https://npsochi.ru/upload/iblock/d90/00lqf7zwp65iver4rqq7e23kwim0x39o.pdf#page=10).
 - [СНП: Псахо река каньонов](https://npsochi.ru/news/psakho-reka-kanonov/?ELEMENT_CODE=psakho-reka-kanonov), [паспорт экотропы 2025](https://npsochi.ru/upload/medialibrary/e28/ihy6bhmyngfb7i8iqu3g30d4yzyybdd9.pdf#page=1), [официальный маршрут](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/ekologicheskaya-tropa-kanon-psakho/).
+
+</details>

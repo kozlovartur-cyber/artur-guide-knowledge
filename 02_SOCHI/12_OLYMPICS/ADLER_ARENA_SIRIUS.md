@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -13,6 +14,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # «Адлер-Арена» — конькобежный стадион, нынешняя «Сириус Арена»
 
@@ -26,8 +28,13 @@ status: working
 
 В 2023 здесь проводили Кубок России по спортивной гимнастике, с 30 сентября по 5 октября 2025 — национальный чемпионат, 14 комплектов наград. На 21–26 апреля 2026 был анонсирован следующий Кубок России (это афиша, не протокол результатов). В карточке спортивной школы 2026 указаны занятия спортивной и художественной гимнастикой, фехтованием, волейболом и другими видами. Историческая ледовая конфигурация теперь уступила место другим спортивным залам.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [ISU: история успехов нидерландских конькобежцев](https://isu-skating.com/en/news/nation-special-the-only-nation-to-earned-maximum-quota-for-beijing-2022-is-the-netherlands/) — 8 из 12 титулов.
 2. [Сириус Арена: юбилейная история](https://sirius-ft.ru/tpost/rp4drbono1-sportivnii-kompleks-sirius-arena-otmecha) — прежний конькобежный стадион, теннис и трансформация.
 3. [Кубок России 2023](https://sirius-ft.ru/tpost/d0yllvvur1-kubok-rossii-po-sportivnoi-gimnastike-to), [итоги чемпионата России 2025](https://sirius-ft.ru/tpost/v-siriuse-podveli-itogi-chempionata-rossii-po-sportivnoy-gimnastike), [анонс 2026](https://sirius-ft.ru/tpost/v-siriuse-soberutsya-silneyshie-gimnasty-rossii/), [спортивная школа](https://gymnasium.sirius-ft.ru/sport/contacts/).
+
+</details>

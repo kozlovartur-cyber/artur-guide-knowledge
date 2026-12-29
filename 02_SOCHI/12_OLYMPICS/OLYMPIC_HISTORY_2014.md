@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сочи
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-29'
 status: working
 ---
+-->
 
 # Сочи-2014: как курорт стал олимпийской столицей
 
@@ -48,6 +50,9 @@ XI зимние Паралимпийские игры состоялись 7–1
 
 МОК расследовал антидопинговые нарушения; следствием стали индивидуальные дисквалификации, апелляции и перераспределение медалей. Даже в 2025 году опубликованы новые корректировки, включая биатлон. Поэтому итоговая медальная таблица отличается от газетных итогов февраля 2014 года; актуальные результаты публикуют МОК и международные федерации, а споры разбирает CAS. Число спортивных площадок зависит от включения тренировочных объектов и площадок церемоний. [6]
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. Olympic Studies Centre, Bid Procedure for the Olympic Winter Games of 2014, обновление апрель 2010, PDF с.3: https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Host-City-Election/Bid-Procedure/Reference-document-Bid-Procedure-for-the-Olympic-Winter-Games-of-2014.pdf#page=3
 2. IOC Evaluation Commission report 2007, PDF с.11, 19–21: https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Documents/Host-City-Elections/XXII-OWG-2014/Report-of-the-IOC-Evaluation-Commission-for-the-XXII-Olympic-Winter-Games-2014.pdf#page=19
@@ -66,3 +71,5 @@ XI зимние Паралимпийские игры состоялись 7–1
 14. Банк России, [дизайн, 15.03.2013](https://www.cbr.ru/press/pr/?file=130315_1700031.htm), [выпуск 30.10.2013](https://cbr.ru/press/pr/?file=131030_090005money-sochi.htm), [тираж](https://www.cbr.ru/press/pr/?file=30122013_180257money-sochi.htm), [первая памятная банкнота](https://www.cbr.ru/press/regevent/?id=1470), [изображения](https://www.cbr.ru/cash_circulation/memorable_banknotes/100rub/).
 
 В Центральном Сочи [Музей спортивной славы](SOCHI_SPORTS_GLORY_MUSEUM.md) открыт 8.06.2010; хранит заявочную книгу, контракт, предметы истории олимпийских и паралимпийских эстафет. Он расположен отдельно от музеев Сириуса.
+
+</details>

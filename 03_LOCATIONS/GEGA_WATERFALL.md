@@ -1,3 +1,4 @@
+<!--
 ---
 region: Абхазия
 district: []
@@ -11,6 +12,7 @@ routes:
 updated: '2026-12-28'
 status: working
 ---
+-->
 
 # Гегский (Черкесский) водопад: вода выходит из самой горы
 
@@ -34,6 +36,9 @@ status: working
 
 Дорога к водопаду — отдельная горная ветка, состояние которой зависит от погоды и правил парка. В пещеру за струёй, под нависающий снег или на подмытые края заходить нельзя; купание в водоёмах и водопадах парка запрещено по объявлению РРНП.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 1. [РРНП, Гегский водопад](https://ritsa-park.ru/index.php/services/dostoprimechatelnosti/118-gegskij-vodopad) — отдельная карточка объекта, размеры и ботаника.
 2. [РРНП, гидрология](https://ritsa-park.ru/index.php/about-us/team/gidrologiya) — бассейн, альтернативная оценка высоты.
@@ -43,3 +48,5 @@ status: working
 5. [Кинокарта](https://spec.kino-teatr.ru/kinokarta/map/1536/) · [Sputnik, 2015](https://sputnik-abkhazia.ru/20151010/1015921659.html) — кинематографическая атрибуция.
 
 Связи: [Бзыбь](BZYB_GORGE.md) · [Юпшарский каньон](YUPSHARA_CANYON.md) · [Рица](RITSA.md) · [Малая Рица](SMALL_RITSA.md).
+
+</details>

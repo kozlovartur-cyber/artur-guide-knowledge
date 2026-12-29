@@ -1,3 +1,4 @@
+<!--
 ---
 region: Сириус
 district: []
@@ -12,6 +13,7 @@ routes:
 updated: '2026-12-26'
 status: working
 ---
+-->
 
 # Главный олимпийский медиацентр — от спортивных трансляций к университету и музеям
 
@@ -37,9 +39,14 @@ status: working
 
 Научно-технологический университет «Сириус» создан Образовательным Фондом «Талант и успех» 1 июля 2019 года, по официальному сайту университета. Он имеет самостоятельную образовательную и исследовательскую функцию, не тождественен детскому Образовательному центру 2015 года. Адрес университета — Олимпийский проспект, 1. Дальнейшие планы отдельного кампуса не означают, что все его здания уже введены.
 
+<details>
+<summary>Источники</summary>
+
 ## Источники
 
 1. [Президентская библиотека: открытие 07.01.2014](https://www.prlib.ru/events/668006), [подготовка вещателей, 2013](https://www.prlib.ru/events/666038).
 2. [Арх-Сочи: открытие Главного медиацентра, 2014](https://arch-sochi.ru/2014/01/v-imeretinskoy-nizmennosti-otkryili-glavnyiy-mediatsentr-olimpiyskih-igr/), [проектирование и строительство, 2012](https://arch-sochi.ru/2012/08/na-stroitelstve-glavnogo-olimpiyskogo-mediatsentra-v-sochi-vedutsya-otdelochnyie-rabotyi/), [ранний замысел использования, 2013](https://arch-sochi.ru/2013/02/glavnyiy-mediatsentr-olimpiadyi-otkroyut-7-yanvarya-2014-goda/).
 3. [Метрополис: проект Главного медиацентра](https://www.metropolis-group.ru/projects/mnogofunktsionalnye-kompleksy/glavnyy-media-tsentr-xxii-zimnikh-olimpiyskikh-igr-i-xi-zimnikh-paralimpiyskikh-igr/).
 4. [Университет: дата создания и статус](https://siriusuniversity.ru/about/?special_version=N), [основные сведения](https://siriusuniversity.ru/sveden/common/).
+
+</details>
