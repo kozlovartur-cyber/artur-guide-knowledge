@@ -10,7 +10,7 @@ category:
 coords: null
 routes:
 - pitsunda_mussera_alakhadzy
-updated: '2026-12-28'
+updated: '2026-12-29'
 status: working
 ---
 
@@ -107,6 +107,8 @@ status: working
 5. «Апсуара», материалы по культовым комплексам Абхазии: https://www.apsuara.ru/portal/node/663
 
 ## Археологические исследования
+
+В «Заре Востока» №183 от 12 августа 1966 г., с.4, заметка «Электрические разведчики» сообщает об успешном опыте экспедиции Института геофизики АН Грузинской ССР: электроразведкой указали место скрытой каменной стены, которое подтвердилось раскопками. Программа включала также другие геофизические методы поиска. Это современное экспедиции газетное сообщение, не итоговый научный отчёт и не заявление о мировом первенстве метода. [Оригинальный номер](https://dspace.nplg.gov.ge/bitstream/1234/506097/1/Zaria_Vostoka_1966_N183.pdf#page=4).
 
 1. Trebeleva, Galina; Glazov, Konstantin; Kizilov, Andrey; Sakania, Suram; Yurkov, Vladlen; Yurkov, Gleb. “Roman Fortress Pitiunt: 3D-Reconstruction of the Monument Based on the Materials of Archaeological Research and Geological Paleoreconstructions.” *Applied Sciences* 11(11), 4814 (2021). https://doi.org/10.3390/app11114814
 2. Trebeleva et al. “Three-Dimensional Reconstruction of the Early Christian Temples of the Roman Fortress of Pitiunt.” *Applied Sciences* 14(11), 4624 (2024). https://doi.org/10.3390/app14114624
