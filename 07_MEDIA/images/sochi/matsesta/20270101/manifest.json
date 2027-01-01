@@ -1,0 +1,30 @@
+{
+  "07_MEDIA/images/sochi/matsesta/20270101/matsesta_early_bathing_1500.jpg": {
+    "title": "Прежнее купание у Мацестинских источников",
+    "source": "https://commons.wikimedia.org/wiki/File:Мацеста_примитивным_способом.jpg",
+    "author": "Matsesta kurort — публикатор; автор исходной фотографии неизвестен",
+    "date": "точная дата съёмки не установлена; цифровая копия 25.08.2012",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1500,
+    "height": 1380,
+    "bytes": 1082625,
+    "sha256": "89a7a29bd4b329285f14d464a9c56a604ac2f1c204314ea93c17b2e11607c62e",
+    "resize": "Новая копия уменьшена с 2014×1853, без обрезки и ретуши; оригинал и подпись сохранены в источнике",
+    "photo": true
+  },
+  "07_MEDIA/images/sochi/matsesta/20270101/zilbert_1926_project.jpg": {
+    "title": "Проектный фасад группы павильонов А. Э. Зильберта",
+    "source": "https://commons.wikimedia.org/wiki/File:Sochi-Matsesta_project_(Zilbert).jpg",
+    "author": "Авраам Эфроимович Зильберт (1903–1941)",
+    "date": "1926",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Sochi-Matsesta_project_(Zilbert).jpg",
+    "width": 2215,
+    "height": 411,
+    "bytes": 368865,
+    "sha256": "bfd3079f7ae439c5a94647f0fe0962b5b4a008e31192191d0b821a853e09c805",
+    "resize": "Исходный цифровой файл Commons без изменений",
+    "photo": false
+  }
+}
