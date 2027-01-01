@@ -1,0 +1,72 @@
+{
+  "07_MEDIA/images/krasnaya_polyana/alpika_history_20270101/alpika_old_chairlift_2007.jpg": {
+    "title": "Старая кресельная дорога «Альпики-Сервис» на заснеженном хребте",
+    "source": "https://commons.wikimedia.org/wiki/File:Krasnaya_Polyana_08.jpg",
+    "author": "Lite (атрибуция Commons)",
+    "date": "опубликовано 16.03.2007, точный день съёмки неизвестен",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1024,
+    "height": 768,
+    "bytes": 393417,
+    "sha256": "d072f40acd4d6b2b77cad4184c1f6082fc48ca25c0d91925814f9a9322b8b888",
+    "resize": "Исходный файл Commons без изменений",
+    "photo": true
+  },
+  "07_MEDIA/images/krasnaya_polyana/alpika_history_20270101/alpika_old_bottom_2007.jpg": {
+    "title": "Прежняя нижняя станция «Альпики-Сервис»",
+    "source": "https://commons.wikimedia.org/wiki/File:Krasnaya_Polyana_09.jpg",
+    "author": "Lite (атрибуция Commons)",
+    "date": "опубликовано 16.03.2007, точный день съёмки неизвестен",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1024,
+    "height": 768,
+    "bytes": 390119,
+    "sha256": "607bf064d54b7b6a8daf6dfef27d9427c6c3d172fe9e792f0eb01c372b09f7ef",
+    "resize": "Исходный файл Commons без изменений",
+    "photo": true
+  },
+  "07_MEDIA/images/krasnaya_polyana/alpika_history_20270101/estosadok_2007_rian.jpg": {
+    "title": "Эсто-Садок до олимпийской стройки",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_145992_Krasnaya_Polyana.jpg",
+    "author": "РИА Новости, архив №145992 / Руслан Кривобок",
+    "date": "28.02.2007",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1024,
+    "height": 684,
+    "bytes": 270231,
+    "sha256": "706e9ef6c7c4dad979a013e4d8f1f43f06531cc15f8c63c23d0dd01c095e2c21",
+    "resize": "Исходный файл Commons без изменений",
+    "photo": true
+  },
+  "07_MEDIA/images/krasnaya_polyana/alpika_history_20270101/alpika_new_bottom_2014.jpg": {
+    "title": "Новая нижняя станция «Альпики-Сервис» после строительства 2013 года",
+    "source": "https://commons.wikimedia.org/wiki/File:AlpicaService.jpg",
+    "author": "Sergei Kazantsev",
+    "date": "25.05.2014",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 322717,
+    "sha256": "fcb268e066eaa6a025404d7215391890958ae1a4065f3a551f59d671dc4a3504",
+    "resize": "Новая копия уменьшена с 4272×2848 до 1600×1067 без кадрирования/ретуши; оригинал в источнике",
+    "photo": true
+  },
+  "07_MEDIA/images/krasnaya_polyana/alpika_history_20270101/alpika_construction_2015.jpg": {
+    "title": "Экскаватор на хребте Аибга во время реконструкции «Альпики-Сервис»",
+    "source": "https://commons.wikimedia.org/wiki/File:Excavator_on_the_Aibga_ridge.JPG",
+    "author": "SKas",
+    "date": "28.08.2015",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 389130,
+    "sha256": "7d2b6545c5b327b4b62bc9c834023572c5b9dde12ecb577e7a05d7807230dd45",
+    "resize": "Новая копия уменьшена с 4272×2848 до 1600×1067 без кадрирования/ретуши; оригинал в источнике",
+    "photo": true
+  }
+}
