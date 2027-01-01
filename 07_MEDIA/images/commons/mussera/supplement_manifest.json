@@ -18,9 +18,10 @@
   "07_MEDIA/images/commons/mussera/ambara_1899.jpg": {
     "source": "https://commons.wikimedia.org/wiki/File:Ambara_church_ruins_in_Abkhazia,_1899.jpg",
     "author": "Неизвестный автор",
-    "date": "1899",
+    "date": "1899 (по карточке Commons; точное издание не подтверждено)",
     "licence": "Public domain",
     "licence_url": null,
-    "sha256": "3a7e3fe4a03eecdeba5f110ab720602f038681bab9d6a7e1db59af9c2eecba2a"
+    "sha256": "3a7e3fe4a03eecdeba5f110ab720602f038681bab9d6a7e1db59af9c2eecba2a",
+    "description": "Репродукция книжной иллюстрации конца XIX века, не оригинальный фотографический отпечаток; связь со съёмкой Кавелина не установлена."
   }
 }
