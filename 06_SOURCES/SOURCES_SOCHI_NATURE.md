@@ -14,6 +14,8 @@
 - [26.12.2026 — речные бассейны, гидронимы и природная среда](#26122026--речные-бассейны-гидронимы-и-природная-среда)
 - [26.12.2026 — природно-культурный пакет: Псахо, монастыри, чай, лесопарк](#26122026--природно-культурный-пакет-псахо-монастыри-чай-лесопарк)
 
+- [02.01.2027 — Ахун и Перемыкинские дачи](#02012027--ахун-и-перемыкинские-дачи)
+
 ## 23.12.2026 — ботаника, Дендрарий, чай и Солохаул
 - Н.М. Гутиева, 2023, №84 с.9–21 https://journal.subtropras.ru/archive/84/1/ DOI 10.31360/2225-3068-2023-84-9-21; О.В. Горизонтова 2021, №77 с.9–15 https://journal.subtropras.ru/upload/ec/d1d/d1dad5e831af65be5e699a6a3919bfd2.pdf#page=1 DOI 10.31360/2225-3068-2021-77-9-15; инвентаризация и научная хроника Дерева Дружбы.
 - Г.А. Солтани, труды СНП вып.14, 2023, с.426 и далее https://npsochi.ru/upload/iblock/192/07qislvo24cjv3n4eqio144xex3kb6th.pdf#page=4 ; СНП https://npsochi.ru/130-let-dendrariy/parku-dendrariy-ispolnyaetsya-130-let/ ; исторические планы https://npsochi.ru/upload/iblock/6ee/h40d99ua5ozd49ty2zi0btp9xfxip0s7.pdf#page=4 ; канатка https://npsochi.ru/news/kanatnaya-doroga-parka-dendrariy-prazdnuet-45-letie ; вилла https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/villa-nadezhda/ .
@@ -74,3 +76,12 @@
 - [Научные материалы СНП, перспективная ООПТ Кудепстинский лесопарк, PDF с.7–8](https://npsochi.ru/upload/iblock/931/pivyhoo2g4z4jdoi2jcc0dwvoxamro02.pdf#page=7), [научная статья по генплану 2025, с.17](https://marhi.ru/AMIT/2025/2kvart25/PDF/15_spirin.pdf#page=17), [перечень созданных ООПТ, постановление 952, 2024](https://base.garant.ru/411188707/de40175ab12d04d68f792b5b742a18fc/). Предложение охраны не считать вступившим в силу отдельным актом.
 
 
+
+## 02.01.2027 — Ахун и Перемыкинские дачи
+
+- [«Правда», 09.07.1936, №187, с.6](https://pravda36.wordpress.com/wp-content/uploads/2018/08/pravda-1936-187.pdf#page=6), В. Верховский, «Гора Ахун»: оригинал страницы визуально сверён; 31 м по газетному округлению, планы почты, телефона, экспозиции, ресторана; не считать все планы реализованными.
+- [Справочник ИТЛ, 1998, с.151](https://imwerden.de/pdf/sistema_ispravitelno-trudovykh_lagerej_v_sssr_1923-1960_spravochnik_1998__ocr.pdf#page=152) — Ахунский ИТЛ, 13.12.1934, 3146 заключённых 01.04.1935; ссылки на ГАРФ, без проверки первичных дел.
+- [СНП, 11.11.2022](https://npsochi.ru/news/prirodno-istoricheskiy-kompleks-akhun-budet-dostupen-dlya-zhiteley-i-gostey-goroda-kurorta-sochi-pos/) — две даты открытия; [СНП, сборник 12.04.2021, с.45–46](https://npsochi.ru/upload/iblock/2a0/ctzk7c06rpu5wvmdolv59iubvemf40gl.pdf#page=45) — опубликованные воспоминания повара Дорохова о Гагарине, не протокол 1961.
+- [Архивное изложение выставки 1913](https://oldenburgskie.ru/oldenburgskie/rus/princ-aleksandr-petrovich-oldeburgskij/info/article-567-russkaja-rivera-vidy-na-urozhaj-1913-goda-kubok-imperatora-poluchil-princ-aleksandr-petrovich-oldeburgskij.html); [общество благоустройства 1915](https://sochi.media/2014/03/14/proekty-kurortov-kotorye-ne-sbylis/); [биография Картавцова, лист 5](https://terijoki.spb.ru/old_dachi/docs/Kartavtsov_bio.pdf#page=5); [ЦБС, лист 11](https://www.library-sochi.ru/pic/f-327.pdf#page=11) — угощение туристов. [Публикация фрагмента Дороватовского](https://sciup.org/bashnja-na-gore-ahun-i-ee-rol-v-izuchenii-i-proektirovanii-turistskogo-140206263) — оригинал книги сейчас недоступен. [Костиников, 2014](https://privetsochi.ru/blog/history/50221.html), [2026](https://sochi1.ru/text/gorod/2026/08/12/76584305/); [Н. Ртищев, 2015](https://sochi.media/2015/04/09/partizanskaya-doroga-na-gore-ahun/) — старые дачи, сады, дорога.
+- [Хан-Гирей, «Черкесские предания», с.298–301](https://drevlit.ru/docs/kavkaz/XIX/1820-1840/Chan-Girej/text4.php) — электронная публикация раннего текста, святилище в верховьях Шахе, не вершина Ахуна; [Агабабян, 2016, с.37–77](https://www.academia.edu/34656419/%D0%9A%D1%83%D0%BB%D1%8C%D1%82_%D0%90%D1%85%D1%8B%D0%BD%D0%B0).
+- [СНП — официальный список](https://npsochi.ru/mesta/turisticheskie-obekty-natsparka/) и [Коммерсантъ, 25.12.2026](https://www.kommersant.ru/doc/9208856) — башня закрыта, реставрация не завершена. [Галерея](../07_MEDIA/SOCHI_AKHUN_PHOTOS.md) — 3 новых фото Commons, 7 исходных изображений сохранены; [манифест](../07_MEDIA/images/sochi/akhun/history_20270102/manifest.json).

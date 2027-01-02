@@ -1,0 +1,44 @@
+{
+  "07_MEDIA/images/sochi/akhun/history_20270102/akhun_restaurant_ruins_2015.jpg": {
+    "title": "Заброшенный ресторан Ахуна: сохранившаяся аркада в тумане",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%B1%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%80%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD_%D0%BD%D0%B0_%D0%90%D1%85%D1%83%D0%BD%D0%B5.jpg",
+    "author": "Илья Бунин",
+    "date": "2015-04-01",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1600,
+    "height": 741,
+    "bytes": 208057,
+    "sha256": "4f8d26951aab212bce1190b5b649d04402a65c49e1d58a2d6ac0357b07537774",
+    "resize": "Копия уменьшена с 7174×3322 до 1600×741 без кадрирования и ретуши; оригинал в источнике",
+    "photo": true
+  },
+  "07_MEDIA/images/sochi/akhun/history_20270102/kvitko_facade_2021.jpg": {
+    "title": "Дача Квитко: входной фасад и каменная лестница",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B0%D1%87%D0%B0_%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%B2%D0%B8%D1%82%D0%BA%D0%BE_%2812%29.jpg",
+    "author": "N 3 14 15 92 65",
+    "date": "2021-09-10",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1600,
+    "height": 1200,
+    "bytes": 581851,
+    "sha256": "4ede22954c758c0bf9d86de350bce79c767e98b32ab7db3b8a05a170cb6b2c3a",
+    "resize": "Копия уменьшена с 4177×3133 до 1600×1200 без кадрирования и ретуши; оригинал в источнике",
+    "photo": true
+  },
+  "07_MEDIA/images/sochi/akhun/history_20270102/kvitko_gallery_2021.jpg": {
+    "title": "Дача Квитко: сводчатая галерея с мозаичным полом",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B0%D1%87%D0%B0_%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%B2%D0%B8%D1%82%D0%BA%D0%BE_%281%29.jpg",
+    "author": "N 3 14 15 92 65",
+    "date": "2021-09-10",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1067,
+    "height": 1600,
+    "bytes": 540357,
+    "sha256": "cba7f7657cd57ea6a63f31c246ccf8e3ba9b5df562b8856216c969ff07a86896",
+    "resize": "Копия уменьшена с 3097×4646 до 1067×1600 без кадрирования и ретуши; оригинал в источнике",
+    "photo": true
+  }
+}
