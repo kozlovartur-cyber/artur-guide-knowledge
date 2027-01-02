@@ -124,5 +124,43 @@
     "width": null,
     "height": null,
     "modified": false
+  },
+  {
+    "name": "Носилов_Константин_Дмитриевич.jpg",
+    "title": "К. Д. Носилов, портрет рубежа XIX–XX веков",
+    "author": "Неизвестный фотограф",
+    "date": "рубеж XIX–XX вв.",
+    "license": "PD-RusEmpire",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-RusEmpire",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D1%81%D0%B8%D0%BB%D0%BE%D0%B2_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%D0%9D%D0%BE%D1%81%D0%B8%D0%BB%D0%BE%D0%B2_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87.jpg",
+    "image_file": "07_MEDIA/images/commons/tsandripsh/nosilov_portrait.png",
+    "bytes": 114868,
+    "git_blob_sha": "4e8b17c7b9e5cef055e3085b93641fdf0636df3e",
+    "sha1": "b5ec01e45c5d9bcab6fca8fd1e10f69f41572060",
+    "sha256": "2e6f59f587c3c0b6a4ab110899add7aaaf8692d934cbcee972f836d0c1d82879",
+    "width": 224,
+    "height": 285,
+    "modified": true,
+    "note": "Архивный портрет, источник Commons указывает Курганское отделение РГО. Копия из веб-просмотра, преобразована в PNG; исходное разрешение сохранено."
+  },
+  {
+    "name": "Памятник_К._Д._Носилову_на_кладбище_пгт._Цандрипш.jpg",
+    "title": "Мемориальный памятник Носилову у стены базилики",
+    "author": "Авача1",
+    "date": "4 мая 2019",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9A._%D0%94._%D0%9D%D0%BE%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D1%83_%D0%BD%D0%B0_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5_%D0%BF%D0%B3%D1%82._%D0%A6%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D0%BF%D1%88.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9A._%D0%94._%D0%9D%D0%BE%D1%81%D0%B8%D0%BB%D0%BE%D0%B2%D1%83_%D0%BD%D0%B0_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5_%D0%BF%D0%B3%D1%82._%D0%A6%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D0%BF%D1%88.jpg",
+    "image_file": "07_MEDIA/images/commons/tsandripsh/nosilov_memorial_2019.jpg",
+    "bytes": 281923,
+    "git_blob_sha": "f96f15e168467055191d6b192588809662c1fd4d",
+    "sha1": "82a8ec43418530766834060f40dc555525a80067",
+    "sha256": "9399480a09dc06b3dd85e515be22842798be1db62b2303eea7fbe87491df253f",
+    "width": 1000,
+    "height": 666,
+    "modified": true,
+    "note": "Уменьшенная копия из веб-просмотра. Показать портрет, карту Арктики и стену базилики; памятник не гарантирует точное место дореволюционной могилы."
   }
 ]
