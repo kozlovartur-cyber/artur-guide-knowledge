@@ -1,0 +1,30 @@
+{
+  "07_MEDIA/images/sochi/hungry_highway/audit_1893_pp80_81.jpg": {
+    "title": "Отчёт за 1893 год, с.80–81: ревизия Голодного шоссе",
+    "source": "https://finlibrary.ru/files/original/5a0211448f1835a1734d131937d301d1ad8e2c2c.pdf#page=42",
+    "author": "Государственный контроль Российской империи",
+    "date": "1894",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 1320,
+    "height": 997,
+    "bytes": 295624,
+    "sha256": "bdc40aedc2de70fab3d7cfa8ca9b0d501e98546095f3bb7c0354583156d766b1",
+    "resize": "Растровое воспроизведение разворота (лист 42 PDF), 120 dpi, без ретуши",
+    "photo": false
+  },
+  "07_MEDIA/images/sochi/hungry_highway/gagra_adler_postcard_pre1917.jpg": {
+    "title": "Шоссе около Гагр в Адлер и Сочи: дореволюционная открытка",
+    "source": "https://commons.wikimedia.org/wiki/File:Шоссе_около_Гагр_в_Адлер_и_Сочи.jpg",
+    "author": "Издание Гагринской фотографии Н-ковъ Юнакъ, И. С. Капкинъ (по карточке Commons)",
+    "date": "до 1917",
+    "license": "Public domain (PD-RusEmpire)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 782,
+    "height": 494,
+    "bytes": 105681,
+    "sha256": "271956cfdb8819236e18934c7f601e5259423342e0b4774cf4742b184ce8669f",
+    "resize": "Оригинальный файл Commons без изменений",
+    "photo": true
+  }
+}

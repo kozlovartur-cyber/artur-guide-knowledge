@@ -7,6 +7,7 @@
 <!-- KB-INDEX:START -->
 - [Дорога Адлер — Красная Поляна через ущелье Ахцу](ADLER_KRASNAYA_POLYANA_ROAD.md)
 - [Железнодорожный вокзал Адлера: историческая станция и олимпийский узел](ADLER_RAILWAY_STATION.md)
+- [Голодное шоссе — как строилась дорога Новороссийск – Сухум](NOVOROSSIYSK_SUKHUM_HIGHWAY.md)
 - [Краснополянская ГЭС](KRASNAYA_POLYANA_HPP.md)
 - [Насосная станция Жолтовского на Новой Мацесте](MATSESTA_ZHOLTOVSKY_PUMP_STATION.md)
 - [Вокзал «Олимпийский парк» и железнодорожная станция «Сириус»](SIRIUS_RAILWAY_STATION.md)

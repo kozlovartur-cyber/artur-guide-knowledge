@@ -1,0 +1,30 @@
+{
+  "07_MEDIA/images/sochi/black_sea/tethys_palaeogene_2023.jpg": {
+    "title": "Тетис и Паратетис в эоцене и олигоцене: научная реконструкция",
+    "source": "https://commons.wikimedia.org/wiki/File:Dire_Straits_FIG_01.jpg",
+    "author": "Dan V. Palcu, Wout Krijgsman",
+    "date": "2023",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1257,
+    "height": 1850,
+    "bytes": 275471,
+    "sha256": "43803c45a8b508c975cbb0a21699c20dcb449e9457f71e00b9e1d31642974b56",
+    "resize": "Уменьшено с 2612×3843 до 1257×1850 без кадрирования",
+    "photo": false
+  },
+  "07_MEDIA/images/sochi/black_sea/paratethys_miocene_2021.webp": {
+    "title": "Паратетис в позднем миоцене: максимальный уровень и обмеление",
+    "source": "https://commons.wikimedia.org/wiki/File:41598_2021_91001_Fig1_HTML.webp",
+    "author": "Dan Valentin Palcu, Irina Stanislavovna Patina, Ionuț Șandric, Sergei Lazarev, Iuliana Vasiliev, Marius Stoica, Wout Krijgsman",
+    "date": "2021",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 1984,
+    "height": 1128,
+    "bytes": 222306,
+    "sha256": "8e471424239aa12694fdb5d106e7db119e0e6e163c7e45e3a05cd98b9d0cc5b6",
+    "resize": "Оригинальный файл Commons, без изменений",
+    "photo": false
+  }
+}

@@ -82,3 +82,7 @@
 - И.Л. Бабич. Языковые проблемы шапсугов современного Причерноморья, 2013. [PDF](https://static.iea.ras.ru/books/yazyk_menshinstv_2013.pdf#page=96). А.Н. Садовой. Традиционная культура и природопользование, Вестник КемГУКИ, 2015, №32. [PDF, с.13 и далее](https://ebooks.kemgik.ru/public/%D0%92%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D0%BA/2015/%D0%92%D0%95%D0%A1%D0%A2%D0%9D%D0%98%D0%9A32.pdf#page=13).
 
 
+
+## 02.01.2027 — Голодное шоссе
+
+- [Досье шоссе Новороссийск — Сухум](../02_SOCHI/15_ENGINEERING/NOVOROSSIYSK_SUKHUM_HIGHWAY.md): Государственный контролёр, отчёт за 1893 г., СПб., 1894, с.76–83, [оригинальный скан с.80–81](https://finlibrary.ru/files/original/5a0211448f1835a1734d131937d301d1ad8e2c2c.pdf#page=42); [«Кавказъ», 1898 №325](https://dspace.nplg.gov.ge/bitstream/1234/291205/1/Kavkaz_1898_N325.pdf#page=2) и [1901 №32](https://upload.wikimedia.org/wikipedia/commons/e/ee/Kavkaz_1901_N32.pdf#page=3); [Туапсинский музей](https://museumtuapse.ru/tuapse/iz-istorii-tuapse/1938/) — различены даты открытия и окончания, оценка числа рабочих и перерасхода.
