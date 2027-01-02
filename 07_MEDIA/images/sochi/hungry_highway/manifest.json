@@ -26,5 +26,37 @@
     "sha256": "271956cfdb8819236e18934c7f601e5259423342e0b4774cf4742b184ce8669f",
     "resize": "Оригинальный файл Commons без изменений",
     "photo": true
+  },
+  "07_MEDIA/images/sochi/hungry_highway/annenkov_nadar_bnf.jpg": {
+    "title": "Михаил Николаевич Анненков — архивный портрет, ателье Надара",
+    "source": "https://commons.wikimedia.org/wiki/File:Annenkoff_(i.e._Annenkov)._G%C3%A9n%C3%A9ral_russe_-_btv1b531634160.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Annenkoff_%28i.e._Annenkov%29._G%C3%A9n%C3%A9ral_russe_-_btv1b531634160.jpg",
+    "author": "Atelier Nadar; Bibliothèque nationale de France, FT 4-NA-238 (22)",
+    "date": "1875–1895",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 751,
+    "height": 1000,
+    "bytes": 172178,
+    "sha256": "b8534c32c27508adfd409fd5fc43b0304c012330a28cea90d0be763064979d2f",
+    "git_blob_sha": "6368c20aaa3e417c2a91a11fe084c9881754b8e7",
+    "resize": "Копия веб-просмотра, уменьшена источником; без ретуши",
+    "photo": true
+  },
+  "07_MEDIA/images/sochi/hungry_highway/tolstoy_begichevka_1892.jpg": {
+    "title": "Л. Н. Толстой с помощниками, Бегичевка",
+    "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_organising_famine_relief_in_Samara,_1891.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Tolstoy_organising_famine_relief_in_Samara%2C_1891.jpg",
+    "author": "П. Ф. Самарин (1831–1901), атрибуция: https://tolstoy.ru/creativity/90-volume-collection-of-the-works/693/ и https://commons.wikimedia.org/wiki/File:Tolstoy1892.jpg",
+    "date": "1892",
+    "license": "Public domain (автор умер в 1901; оригинальная публикация/репродукция дореволюционного фото)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 480,
+    "height": 316,
+    "bytes": 56627,
+    "sha256": "21dbb28eb0c72d1c4cc3d497e1c5b1158b599451972e3bb1629968fc8f9ba3fc",
+    "git_blob_sha": "09baf1e87ea95184b9792634de0033082d6b045a",
+    "resize": "Чистая копия веб-просмотра; другая копия того же снимка содержит водяной знак, не сохранена. Название страницы меньшей копии ошибочно датирует и локализует кадр; идентификация установлена сравнением с фото и атрибуцией Самарина. Не снимок встречи.",
+    "photo": true
   }
 }
